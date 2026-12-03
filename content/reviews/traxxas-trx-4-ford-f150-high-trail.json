@@ -1,0 +1,459 @@
+{
+  "brand": "Traxxas",
+  "brandSlug": "traxxas",
+  "model": "TRX-4 Ford F-150 High Trail Edition",
+  "modelSlug": "trx-4-ford-f150-high-trail",
+  "sku": "92046-4",
+  "type": "Scale trail truck",
+  "use": "Trail driving",
+  "terrain": [
+    "Dry dirt trails",
+    "Rocky paths",
+    "Controlled crawling obstacles"
+  ],
+  "motor": "Brushed",
+  "drive": "4WD",
+  "scale": "1/10",
+  "format": "Assembled RTR; battery and charger separate",
+  "skill": "Trail driver willing to learn gear selection, differential locks and lifted geometry",
+  "title": "Traxxas F-150 High Trail review: the long lifted Ford package",
+  "dek": "Brown 92046-4 combines a factory lift, portals, remote locks and two speeds. Its 336mm wheelbase and separate power basket define the buying decision.",
+  "seo": {
+    "title": "Traxxas TRX-4 F-150 High Trail Review | RC Car King",
+    "description": "Brown 92046-4 F-150 High Trail review covering lifted geometry, portal axles, T-Lock controls, XL-5 HV modes, startup costs and complete trail alternatives."
+  },
+  "price": {
+    "amount": 549.95,
+    "currency": "USD",
+    "basis": "Traxxas US manufacturer vehicle reference · 92046-4",
+    "source": "https://traxxas.com/trx-4-ford-f-150-high-trail-edition-92046-4",
+    "checked": "2026-12-03"
+  },
+  "overview": "A factory-lifted licensed Ford with remote drivetrain choices for varied trail use. Its long wheelbase, raised chassis and separate power equipment suit a deliberate trail purchase.",
+  "purchaseNote": "Our USD 765.95 dry-use planning basket includes separately labeled battery, AC charger, AA and care allowances.",
+  "pros": [
+    "Factory Long Arm Lift Kit with extended GTS shocks",
+    "Portal axles, remote high/low transmission and T-Lock differentials",
+    "Brown Ranger XLT clipless body with detailed trim",
+    "Metal-geared 2075X steering and TQi four-channel controls supplied"
+  ],
+  "cons": [
+    "Drive battery, charger and radio cells cost extra",
+    "Long tall pickup requires careful turn and sidehill planning",
+    "Working LEDs and Link wireless module are optional",
+    "Extra drivetrain actuators and cables add service points"
+  ],
+  "bestFor": [
+    "A driver who specifically wants a lifted 1979 Ford",
+    "Mixed dry trails with room for a 336mm wheelbase",
+    "Learning remote gears and differential engagement"
+  ],
+  "avoidIf": [
+    "You want a complete battery-and-charger box",
+    "Your routes prioritize cramped off-camber turns",
+    "You expect fitted working LEDs"
+  ],
+  "quickSpecs": [
+    [
+      "Exact variant",
+      "92046-4-BRWN · brown"
+    ],
+    [
+      "Motor / ESC",
+      "Titan 550 21T / XL-5 HV"
+    ],
+    [
+      "Axles",
+      "Portals; remote T-Lock"
+    ],
+    [
+      "Transmission",
+      "Remote two-speed"
+    ],
+    [
+      "Wheelbase",
+      "336mm"
+    ],
+    [
+      "Dimensions",
+      "566 × 270 × 275mm"
+    ]
+  ],
+  "specs": [
+    [
+      "Model",
+      "92046-4 · brown F-150"
+    ],
+    [
+      "Scale / drive",
+      "1/10; shaft 4WD"
+    ],
+    [
+      "Motor",
+      "Titan 550 21T reverse-rotation brushed"
+    ],
+    [
+      "ESC",
+      "XL-5 HV"
+    ],
+    [
+      "Radio",
+      "TQi four-channel with 6533 receiver"
+    ],
+    [
+      "Steering servo",
+      "2075X metal-geared digital"
+    ],
+    [
+      "Transmission",
+      "High/low two-speed, remote shifting"
+    ],
+    [
+      "Differentials",
+      "Four-gear; front and rear remote locking"
+    ],
+    [
+      "Axles",
+      "Portal reduction"
+    ],
+    [
+      "Lift",
+      "Factory Long Arm Lift Kit"
+    ],
+    [
+      "Shocks",
+      "Extended 110mm GTS aluminum"
+    ],
+    [
+      "Wheels / tires",
+      "2.2-inch slotted mags / Canyon Trail"
+    ],
+    [
+      "Length / width / height",
+      "566 / 270 / 275mm"
+    ],
+    [
+      "Wheelbase",
+      "336mm"
+    ],
+    [
+      "Listed center clearance",
+      "99mm; different from axle-pumpkin clearance"
+    ],
+    [
+      "Listed weight",
+      "3.33kg"
+    ],
+    [
+      "Battery tray",
+      "159 × 47 × 23/26mm"
+    ],
+    [
+      "Supported power",
+      "Appropriate 6–7-cell NiMH or 2S/3S LiPo per manual"
+    ],
+    [
+      "Supplied drive power",
+      "Battery and charger separate"
+    ],
+    [
+      "Lighting / wireless module",
+      "Optional"
+    ]
+  ],
+  "rating": {
+    "audience": "A scale-trail buyer who wants a lifted licensed Ford and selectable drivetrain",
+    "disclosure": "Research-led buying assessment with five equally weighted categories. Scores describe documented equipment and buyer fit, without physical-test or customer-rating claims.",
+    "dimensions": [
+      {
+        "label": "Scale package",
+        "score": 9,
+        "reason": "Detailed brown Ranger XLT body and an integrated lift establish the exact brief."
+      },
+      {
+        "label": "Trail controls",
+        "score": 9,
+        "reason": "Two gears, selectable locks and five ESC profiles offer documented choices."
+      },
+      {
+        "label": "Geometry fit",
+        "score": 7.5,
+        "reason": "Clearance helps some obstacles while the long raised truck demands appropriate lines."
+      },
+      {
+        "label": "Service support",
+        "score": 8.5,
+        "reason": "Current manual and model-specific parts drawings support its multiple mechanisms."
+      },
+      {
+        "label": "Complete-purchase value",
+        "score": 8,
+        "reason": "USD 765.95 planning cost is reasonable only when this lifted body and equipment suit the buyer."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is a battery included with 92046-4?",
+      "answer": "The current F-150 package requires a separate compatible drive battery and charger, plus four transmitter AA cells."
+    },
+    {
+      "question": "Does the truck include working lights?",
+      "answer": "The body and housings are LED-ready. Working lighting is listed as an optional system."
+    },
+    {
+      "question": "What is the F-150 High Trail wheelbase?",
+      "answer": "Traxxas lists 336mm, with a 566mm overall length."
+    },
+    {
+      "question": "Can I run a LiPo in wet conditions?",
+      "answer": "R02 prohibits LiPo use in wet conditions for this vehicle. Read the battery maker’s limits and the model’s wet-care requirements before planning wet use."
+    },
+    {
+      "question": "How does Crawl Mode differ from Trail Mode?",
+      "answer": "The XL-5 HV’s Trail profile adds neutral drag brake with conventional braking and reverse. Crawl provides hill hold at neutral and immediate reverse. Verify the selected mode before driving."
+    }
+  ],
+  "verdict": "A deliberate buy for lifted-Ford trail driving",
+  "verdictText": "The brown F-150 supplies an integrated scale and control package, with worthwhile remote gears and locks. Choose it when that long lifted truck fits your route, carrying needs and full startup budget.",
+  "sections": [
+    {
+      "id": "overview",
+      "nav": "Buyer fit",
+      "heading": "A long lifted pickup with a useful set of trail controls",
+      "paragraphs": [
+        "The brown TRX-4 F-150 High Trail is for the driver who wants a large, period-style Ford pickup and enjoys choosing a line at walking pace. Its appeal includes the body, lifted stance and the ability to select gears and differential locks from the radio. The chief reservation follows directly from that shape. A 566mm-long pickup with raised suspension asks you to plan turns, crests and side slopes with more care than a compact lower crawler.",
+        "This review covers 92046-4 in brown, recorded as 92046-4-BRWN in the archived exact-product identity. It is the full-size 1/10 TRX-4, with shaft 4WD, portal axles and a factory Long Arm Lift Kit. It is separate from similarly styled TRX-4M trucks and from replacement F-150 bodies. The current manufacturer page and R02 manual establish the package we discuss.",
+        "Paul Onorato’s February 2023 RC Driver announcement identifies the extended wheelbase and factory lift as defining features. That is useful contemporary context for why the Ford exists. Our judgments about trail fit come from the geometry, equipment and ownership requirements, with no claimed driving session or measured rollover angle. Buy it because the long lifted Ford is the vehicle you want to use, after checking the route and power equipment."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "package",
+      "nav": "Package contents",
+      "heading": "The truck is assembled, while the power basket is separate",
+      "paragraphs": [
+        "The stock vehicle supplies the finished F-150 body, Titan 550 21-turn motor, XL-5 HV brushed speed control and TQi four-channel radio system. A metal-geared 2075X servo handles steering, with the drivetrain’s smaller actuators operating the transmission and differential functions. The factory Long Arm Lift Kit is already integrated. You do not need to assemble suspension links or purchase a lift before seeing the intended stance.",
+        "The drive battery and charger are separate, as are four AA transmitter cells. That matters when comparing its USD 549.95 manufacturer vehicle reference with an RTR that includes drive power. The XL-5 HV manual supports appropriate 6- or 7-cell NiMH and 2S or 3S LiPo configurations. Choose one coherent charging and battery arrangement for the intended conditions, using the exact model instructions and battery maker’s limits.",
+        "Lighting details need similar care. The body is LED-ready and the factory photographs show the decorative housings, but working lighting is an optional system. The TQi is Traxxas Link-enabled, while the wireless module is a separate purchase. Count those as later choices if they matter to your plans. The supplied operating features already include enough controls to learn without a phone application or a lighting installation."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "drivetrain",
+      "nav": "Drivetrain",
+      "heading": "Portals, a two-speed transmission and selectable locks",
+      "paragraphs": [
+        "The Titan 550 21T reverse-rotation brushed motor feeds the high/low transmission and shaft-driven axles. Portal reduction moves the wheel output below the main axle centerline, adding clearance under the axle housing. The factory suspension lift raises other parts of the truck as well. Those are two different sources of clearance, which is why one number cannot describe every place the Ford might contact a rock.",
+        "Traxxas lists 99mm center ground clearance and describes more than two inches under the axle pumpkin. Preserve the measuring location when comparing another crawler. A tall center dimension can help the frame cross an obstacle while the differential housing, bumper or long rear overhang encounters something else. A sensible test route includes gradual changes in height so you can see which part of this particular shape reaches the obstacle first.",
+        "The front and rear differentials can run open, with the front locked, or with both locked through T-Lock control. Open differentials let the left and right wheels take different paths through a corner. Locking couples them when the route needs traction. The choice is valuable precisely because the truck also travels along ordinary trail sections. The documented mechanism provides options, while your line and surface still determine whether a chosen setting is helpful."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "controls",
+      "nav": "Radio & modes",
+      "heading": "Learn the switches before a difficult section",
+      "paragraphs": [
+        "The TQi gives the Ford separate transmission and T-Lock switches. R02 identifies the red rocker above the grip for high and low gears. The manual allows an upshift while moving and advises reducing speed before selecting low from high. For low-speed work, use the low gear intended for that job. There is little benefit in asking the motor to struggle against an obstacle in a taller ratio simply because the truck can move that way.",
+        "With T-Lock, the manual directs you to release throttle and let a spinning wheel stop before engaging a lock when stuck. Apply power gently while the mechanism engages. An owner who practices that sequence on easy ground gains more from the supplied actuators than one who discovers the switch while the tires are stalled against a ledge. The manual also explains why unlocked differentials improve steering and reduce driveline strain in ordinary travel.",
+        "The XL-5 HV has five profiles, including Trail and Crawl. Trail adds neutral drag braking to conventional forward, brake and reverse behavior. Crawl uses hill holding at neutral and immediate reverse. That difference changes what your trigger does on a descent, so read and verify the selected mode before climbing. Cruise control is also supplied for steady trail travel. I would leave it for uncomplicated stretches after learning manual throttle control."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "steering",
+      "nav": "Suspension & turning",
+      "heading": "The lift is a complete system with a geometric cost",
+      "paragraphs": [
+        "Traxxas’s Long Arm Lift Kit includes longer links and rod ends, extended GTS shocks, longer shafts and the T-Lock cable arrangements needed by the lift. It is a coordinated factory build. That has a clear purchasing benefit over assembling a tall truck from a collection of uncertain parts. The extended-length 110mm GTS aluminum shocks and axle links are still service items, so identify their High Trail versions when ordering replacements.",
+        "The F-150 uses a front three-link layout with a panhard bar and a triangulated four-link rear. Its steering servo sits in the chassis architecture rather than creating a simplistic one-piece axle assembly. The 2075X’s metal gears and the documented linkage provide a straightforward stock service path. If steering movement becomes asymmetric, check the physical linkage and axle travel before using radio trim to conceal the symptom.",
+        "The 336mm wheelbase helps create the long pickup proportions and gives you more distance between the tire contact points on a climb. It also stretches the space needed to turn and cross a sharp crest. Raising the chassis changes where its mass sits above the tires. Those relationships support a cautious line choice on side slopes. We have no test result establishing a maximum angle, and taller clearance alone cannot establish one."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "terrain",
+      "nav": "Trail fit",
+      "heading": "Favor routes that leave room for the Ford’s proportions",
+      "paragraphs": [
+        "The 2.2-inch wheels and Canyon Trail tires establish the tall-truck appearance and provide more tire radius than a smaller-wheel setup. The wheel diameter is a rim specification. It should stay separate from overall tire diameter when you compare obstacle clearance. Traxxas specifies the tire-and-insert assembly for trail use, while the body, bumpers and wheelbase set other constraints on how the truck meets the ground.",
+        "I would start with dry earth, scattered rocks and a route where the truck can approach obstacles relatively square. Pick a gentle crest first and watch the space below the center of the chassis. A line that puts one front tire much higher than the other asks a different question from a straight climb. Repositioning for a more level approach can be a better use of the hardware than adding throttle with both axles locked.",
+        "Water rules deserve an exact-model reading. R02 expressly prohibits LiPo use in wet conditions and requires keeping the transmitter dry, along with additional wet-run service. Waterproof descriptions of the ESC and servo do not approve every battery or whole-vehicle immersion. Our starting budget assumes a dry-use LiPo plan. A wet trail plan would need its own permitted battery choice and a commitment to the specified maintenance."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "body",
+      "nav": "Body & service",
+      "heading": "The brown Ranger XLT is a significant part of the purchase",
+      "paragraphs": [
+        "The 1979 Ford body includes the Ranger XLT appearance, grille, bumpers, mirrors, wipers and a black roll bar with bright light housings. Brown paint and the long pickup bed give this version a distinct personality in a crowded TRX-4 range. If that body is why you are buying, photograph its condition before a run and consider how the route treats the overhangs and smaller trim pieces.",
+        "Clipless mounting leaves the outside free of traditional posts and gives access to the chassis without loose clips. Wheel wells and floor pans contribute to the scale package and affect how dirt accumulates underneath. When removing the shell, use the indicated release points instead of pulling on a mirror or the roll bar. Clean the catches if they stop seating properly. The model-specific parts list separates the body cage, mounts and trim for repairs.",
+        "Underneath, the portal gearboxes, selectable differentials, transmission and operating cables give you more assemblies to maintain than a permanently locked single-speed trail chassis. That is the ownership price of the radio-controlled options. Keep dirt away from moving linkage and follow the actual service sections after use. A change in shifting or lock engagement is a reason to inspect the mechanism before treating it as a radio-programming issue."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "cost",
+      "nav": "Startup budget",
+      "heading": "Plan around USD 765.95 for a dry-use first basket",
+      "paragraphs": [
+        "The dated US manufacturer vehicle reference is USD 549.95, checked on 3 December 2026. A practical planning example adds USD 80 for an approved, physically fitting 2S LiPo, USD 110 for a compatible AC-powered balance charger including its required input equipment, USD 6 for transmitter cells and USD 20 for battery-care provisions. That produces USD 765.95 before tax and delivery. The additions are editorial allowances, not current offers for named components.",
+        "Before spending those allowances, match the chosen pack’s chemistry, voltage, connector and retention to the manual and the actual tray. The factory lists 159 × 47mm with 23/26mm height positions. A pack that meets an electrical specification may still need a different hold-down arrangement or may not fit at all. For an iD pack, follow Traxxas’s specified charging-system requirements. A battery and charger should be selected together rather than discovered to be incompatible after delivery.",
+        "An existing owner may already have suitable power equipment. Replace the relevant allowances with the documented compatible items you can reuse, leaving radio cells and any missing leads in the calculation. The optional lighting system and wireless module sit outside this basket. So do cosmetic changes and replacement trail accessories. The F-150’s value is clearest when you want its supplied selectable drivetrain and Ford body before adding another list of upgrades."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "alternatives",
+      "nav": "Other trail trucks",
+      "heading": "Compare height, body preference and drivetrain complexity",
+      "paragraphs": [
+        "The TRX-4 Chevrolet K10 High Trail review is the closest complete-vehicle comparison in our archive. It offers the same broad long lifted-pickup idea with a different licensed body. Read both for the actual shape and ownership details, then choose the truck you want to look at and service. A different badge alone gives no basis for claiming better traction or longer motor life.",
+        "The TRX-4 Sport is useful when you want a simpler control and drivetrain brief. Its fixed differential arrangement and single-speed approach remove choices that the F-150 driver actively manages. Those choices can be entertaining on mixed trails, but a buyer who wants to concentrate on line selection may prefer a more direct package. Compare the complete operating cost because neither vehicle’s headline reference automatically covers all power equipment.",
+        "Axial’s SCX10 III Jeep CJ-7 V2 supplies a contrasting straight-axle layout and installed DIG function. It has its own learning curve and power requirements. It is worth considering if your interest is in tight crawler maneuvers and the Jeep body rather than a long lifted Ford. Our exact red-V2 review explains what is installed and what remains optional. These alternatives answer different trail preferences, which is more useful than pretending there is one universal crawling winner."
+      ],
+      "sourceIndexes": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "verdict",
+      "nav": "Buying call",
+      "heading": "Choose the lift because you want to drive a lifted Ford",
+      "paragraphs": [
+        "The F-150 High Trail earns a positive editorial assessment for a buyer who values scale pickup character and varied trail controls. The integrated lift, portals, two-speed gearbox, selectable locks and finished brown body form a coherent stock vehicle. The separate drive-power bill and the need to learn those controls remain central to its value. None of the features removes the geometric consequences of a long tall truck.",
+        "My purchase decision would start with the usual route. Broad dry trails with a few deliberate obstacles give the Ford room to show why its controls exist. A course made entirely of cramped off-camber turns may favor another shape before any mechanical tuning begins. Check the storage length, the carrying weight and the charging location as carefully as the clearance number. Those determine how often this particular truck will get used.",
+        "Buy brown 92046-4-BRWN when its lifted Ranger XLT appearance is part of the experience you want and you will budget the whole operating basket. Compare the Sport for simplicity or a lower, shorter alternative for another kind of obstacle work. Our score covers the documented buying package for that trail driver. It makes no promise about runtime, crash resistance or the steepest slope the truck can negotiate."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Traxxas · 92046-4 F-150 High Trail product, specs and US reference",
+      "url": "https://traxxas.com/trx-4-ford-f-150-high-trail-edition-92046-4",
+      "kind": "Manufacturer product documentation",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "Traxxas · 92046-4 current English manual R02",
+      "url": "https://traxxas.com/media/productattach/C-92046-4/2/92046-4-OM-EN-R02.pdf",
+      "kind": "Manufacturer operation, power and maintenance instructions",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "Paul Onorato, RC Driver · F-150 High Trail announcement, 15 February 2023",
+      "url": "https://www.rcdriver.com/traxxas-trx-4-1979-ford-f-150-ranger-xlt-high-trail/",
+      "kind": "Independent exact-vehicle announcement",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "Traxxas · 92046-4 parts list",
+      "url": "https://traxxas.com/media/productattach/C-92046-4/3/92046-4_parts.pdf",
+      "kind": "Manufacturer parts and body identification",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "RC Car King · TRX-4 Chevrolet K10 High Trail",
+      "url": "https://rccarking.com/traxxas/trx-4-chevrolet-k10-high-trail/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "RC Car King · TRX-4 Sport",
+      "url": "https://rccarking.com/traxxas/trx-4-sport/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "RC Car King · SCX10 III Jeep CJ-7 V2",
+      "url": "https://rccarking.com/axial/scx10-iii-jeep-cj-7-v2/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-03"
+    }
+  ],
+  "status": "published",
+  "vehicleScope": "Complete RC car",
+  "reviewType": "Research-led specification review",
+  "handsOn": false,
+  "power": "Electric",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "publishedAt": "2026-12-03T14:01:19.998Z",
+  "updatedAt": "2026-12-03T14:01:19.998Z",
+  "author": {
+    "name": "The Garage Editor",
+    "role": "RC Car King editorial voice",
+    "note": "Original analysis of the documented exact vehicle package and buyer fit."
+  },
+  "amazon": {
+    "asin": "B0C27SQG7G",
+    "marketplace": "www.amazon.com",
+    "sku": "92046-4",
+    "apiSku": "92046-4-BRWN",
+    "detailPageUrl": "https://www.amazon.com/dp/B0C27SQG7G?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+    "provider": "Amazon Creators API",
+    "verifiedAt": "2026-10-12T23:04:25.467Z",
+    "partnerTag": "coffeedant03-20",
+    "variant": "Brown 92046-4-BRWN complete F-150 High Trail",
+    "identityNote": "Archived identity from 2026-10-12T23:04:25.467Z: Traxxas, part 92046-4-BRWN, model 92046-4. Official family SKU 92046-4; recorded title identifies the reviewed color. Reused without new API, current offer or availability verification."
+  },
+  "image": "reviews/ford-1-20261203.jpg",
+  "imageCaption": "Official brown TRX-4 F-150 High Trail 92046-4. Working lighting is optional.",
+  "imageAlt": "Official brown TRX-4 F-150 High Trail 92046-4. Working lighting is optional.",
+  "imageCredit": {
+    "name": "Traxxas",
+    "url": "https://traxxas.com/media/catalog/product/9/2/92046-4-trx4-ford-f150-high-trail-3qtr-front-brwn_54126504.jpg",
+    "kind": "Official manufacturer photography"
+  },
+  "gallery": [
+    {
+      "image": "reviews/ford-2-20261203.jpg",
+      "alt": "Official rear view of the brown F-150 High Trail.",
+      "caption": "Official rear view of the brown F-150 High Trail.",
+      "source": "https://traxxas.com/media/catalog/product/9/2/92046-4-trx4-ford-f150-high-trail-3qtr-rear-brwn_54126467.jpg",
+      "creditName": "Traxxas"
+    },
+    {
+      "image": "reviews/ford-3-20261203.jpg",
+      "alt": "Official brown F-150 side view, showing the long lifted pickup proportions.",
+      "caption": "Official brown F-150 side view, showing the long lifted pickup proportions.",
+      "source": "https://traxxas.com/media/catalog/product/9/2/92046-4-trx4-ford-f150-high-trail-side-brwn_54126468.jpg",
+      "creditName": "Traxxas"
+    }
+  ],
+  "evidenceNote": "Research-led buying assessment using exact current factory documentation and attributable independent coverage. No physical testing, measured runtime, impact results or customer stars are claimed. Historical affiliate identity retains its original verification timestamp.",
+  "revisionNote": "First published 3 December 2026. Factory USD reference and planning allowances are dated separately from the archived affiliate identity."
+}

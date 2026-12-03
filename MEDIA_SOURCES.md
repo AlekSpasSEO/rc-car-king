@@ -164,3 +164,7 @@ The [media manifest](content/evidence/2026-11-12-review-media.json) credits offi
 ## Weekday reviews · 13 November 2026
 
 The [media manifest](content/evidence/2026-11-13-review-media.json) credits the manufacturer photos of the assembled and painted Tamiya Hornet EVO 58742, the black Traxxas Slash VX3 58434-4-BLK and blue ARRMA Mojave 6S V3 ARA7604V3T1. The Traxxas images were supplied through Superstition Hobbies. The Mojave gallery labels the official battery equipment illustration and the promotional dirt photo.
+
+## 3 December 2026 review batch
+
+Blue Mini Maxx 107154-1, brown F-150 High Trail 92046-4 and black Kraton EXB V6 ARA8708V6T1 each use three official manufacturer photographs. Exact Traxxas/Horizon URLs and SHA-256 hashes are recorded in their dated content/evidence records. These are documented exact variants. No community imagery is used.

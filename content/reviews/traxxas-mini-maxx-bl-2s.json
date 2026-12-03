@@ -1,0 +1,461 @@
+{
+  "brand": "Traxxas",
+  "brandSlug": "traxxas",
+  "model": "Mini Maxx BL-2s",
+  "modelSlug": "mini-maxx-bl-2s",
+  "sku": "107154-1",
+  "type": "Monster truck",
+  "use": "Bashing",
+  "terrain": [
+    "Clear packed dirt",
+    "Suitable short dry grass",
+    "Open off-road areas"
+  ],
+  "motor": "Brushless",
+  "drive": "4WD",
+  "scale": "Mini · manufacturer size class",
+  "format": "Assembled RTR with 2S LiPo and USB-C charger",
+  "skill": "Careful beginner using Training Mode and an appropriate outdoor area",
+  "title": "Traxxas Mini Maxx review: budget the complete 2S package",
+  "dek": "The blue 107154-1 includes a 3500mAh LiPo and USB-C charger. Compact size, direct drive and full-size steering hardware make a distinctive outdoor package.",
+  "seo": {
+    "title": "Traxxas Mini Maxx BL-2s Review | RC Car King",
+    "description": "Blue Mini Maxx 107154-1 reviewed by its stock 2S package, battery limits, direct-drive hardware, terrain fit, startup budget and ownership requirements."
+  },
+  "price": {
+    "amount": 289.95,
+    "currency": "USD",
+    "basis": "Traxxas US manufacturer vehicle reference · blue 107154-1",
+    "source": "https://traxxas.com/mini-maxx-bl-2s-107154-1",
+    "checked": "2026-12-03"
+  },
+  "overview": "A compact outdoor monster truck with its own matched 2S power package. The remaining USB input, model-specific battery restrictions and short wheelbase deserve attention before optional upgrades.",
+  "purchaseNote": "Planning total USD 355.95 before tax/delivery includes labeled USB, AA and battery-care allowances.",
+  "pros": [
+    "3500mAh 2S iD LiPo and 2-amp USB-C charger included",
+    "Shaft 4WD, sealed steel-gear differentials and fixed mesh",
+    "Standard-size 2056 steering servo and oil-filled Ultra Shocks",
+    "Blue painted clipless body on a 345mm-long chassis"
+  ],
+  "cons": [
+    "USB input, cable and four transmitter AA cells remain separate",
+    "R04 prohibits NiMH in this model despite a generic BL-2s table",
+    "No stock center differential or listed TSM",
+    "Compact wheelbase and power still require clear outdoor space"
+  ],
+  "bestFor": [
+    "A portable brushless truck with a supplied drive pack",
+    "A driver willing to start on reduced output",
+    "An owner who values conventional service hardware"
+  ],
+  "avoidIf": [
+    "You need a living-room vehicle",
+    "You plan to fit a full-size pack without checking the 113mm tray",
+    "You want a 3S-ready stock power system"
+  ],
+  "quickSpecs": [
+    [
+      "Exact variant",
+      "107154-1-BLUE · blue"
+    ],
+    [
+      "Motor",
+      "BL-2s 3300Kv sensorless"
+    ],
+    [
+      "Drive",
+      "Direct-drive shaft 4WD"
+    ],
+    [
+      "Battery",
+      "3500mAh 7.4V 2S iD supplied"
+    ],
+    [
+      "Dimensions",
+      "345 × 253 × 137mm"
+    ],
+    [
+      "Wheelbase / clearance",
+      "220mm / 27mm"
+    ]
+  ],
+  "specs": [
+    [
+      "Factory model",
+      "107154-1 · blue"
+    ],
+    [
+      "Motor",
+      "BL-2s 3300Kv sensorless brushless"
+    ],
+    [
+      "ESC",
+      "BL-2s; model requires 2S LiPo"
+    ],
+    [
+      "Radio",
+      "TQ 2.4GHz two-channel"
+    ],
+    [
+      "Servo",
+      "2056 standard size"
+    ],
+    [
+      "Drive",
+      "Shaft-driven 4WD; front/rear steel-gear differentials"
+    ],
+    [
+      "Transmission",
+      "Direct drive; optional center diff separate"
+    ],
+    [
+      "Overall ratio",
+      "9.20:1"
+    ],
+    [
+      "Stock gearing",
+      "20T pinion / 47T spur; 32 pitch"
+    ],
+    [
+      "Length / width / height",
+      "345 / 253 / 137mm"
+    ],
+    [
+      "Wheelbase",
+      "220mm"
+    ],
+    [
+      "Ground clearance",
+      "27mm listed"
+    ],
+    [
+      "Weight",
+      "1.64kg listed"
+    ],
+    [
+      "Tires",
+      "4-inch Sledgehammer with inserts"
+    ],
+    [
+      "Suspension",
+      "Independent double wishbone; oil-filled Ultra Shocks"
+    ],
+    [
+      "Pack bay",
+      "113 × 41 × 22mm"
+    ],
+    [
+      "Supplied drive power",
+      "3500mAh 2S iD LiPo"
+    ],
+    [
+      "Supplied charger",
+      "2-amp USB-C; 2S iD LiPo only"
+    ],
+    [
+      "Needed",
+      "Four AA cells; compatible USB-C input and cable"
+    ]
+  ],
+  "rating": {
+    "audience": "A careful buyer seeking portable brushless outdoor bashing with stock 2S power",
+    "disclosure": "Research-led editorial buying assessment. Five equal category scores describe the documented package, without measured driving results or customer-star data.",
+    "dimensions": [
+      {
+        "label": "Operating package",
+        "score": 9,
+        "reason": "Drive battery and charger supplied, with USB input and AA cells still needed."
+      },
+      {
+        "label": "Mechanical equipment",
+        "score": 8.5,
+        "reason": "Documented steel-gear differentials, fixed mesh and standard-size steering."
+      },
+      {
+        "label": "Learning controls",
+        "score": 8,
+        "reason": "Training Mode is available on a simple TQ system; TSM is absent."
+      },
+      {
+        "label": "Service documentation",
+        "score": 8,
+        "reason": "Exact manual and parts support, with a generic chemistry table requiring care."
+      },
+      {
+        "label": "Purpose-fit value",
+        "score": 8.5,
+        "reason": "A USD 355.95 planning basket suits the stated portable outdoor role."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Does the Mini Maxx include its battery?",
+      "answer": "The stock 107154-1 package includes a 3500mAh 7.4V 2S iD LiPo and a 2-amp USB-C charger."
+    },
+    {
+      "question": "Can I use NiMH in the Mini Maxx?",
+      "answer": "R04 explicitly prohibits NiMH batteries in this vehicle. Follow the model-specific restriction despite the BL-2s family table."
+    },
+    {
+      "question": "Does the stock truck have a center differential?",
+      "answer": "The factory direct-drive arrangement uses a spur gear. Traxxas lists center differential 10760 as a separate option."
+    },
+    {
+      "question": "What USB power does the charger need?",
+      "answer": "R04 specifies at least 10W to operate and at least 20W with QC 3.0 compatibility for full output. Match the instructions to the charger in your box."
+    },
+    {
+      "question": "Is Mini Maxx a 1/10-scale model?",
+      "answer": "Traxxas labels the vehicle Mini. References to 1/10 describe selected components. The listed vehicle length is 345mm."
+    }
+  ],
+  "verdict": "Buy the complete 2S truck for a clear compact outdoor course",
+  "verdictText": "The Mini Maxx has a persuasive included-power package and a well-documented mechanical layout. Choose it for portable outdoor bashing after checking the remaining USB equipment and its model-specific battery rules.",
+  "sections": [
+    {
+      "id": "overview",
+      "nav": "Buyer fit",
+      "heading": "A compact truck for a proper outdoor driving area",
+      "paragraphs": [
+        "The blue Mini Maxx makes sense for someone who wants an assembled brushless monster truck that is easy to carry and already has its drive battery. Its 345mm length is a practical attraction when a full-size Maxx would be awkward to transport or store. The reservation is the combination of real brushless power and a short 220mm wheelbase. Choose it around a clear outdoor driving area and the willingness to learn controlled throttle.",
+        "Traxxas calls this model Mini, so that is the size label used here. The advertised 1/10-scale motor and driveline describe component choices. They do not turn the whole vehicle into a 1/10-scale model. Its listed 253mm width, 137mm height and 1.64kg weight give a more useful idea of what will fit in a carrying bag and how much clear space you need beside a practice lane.",
+        "Our example is blue 107154-1-BLUE. The historical Amazon record uses distributor part TRX107154-1-BLU and model 107154-1, with the title identifying blue. We reuse that documented identity and its original date. Paul Onorato’s October 2024 RC Driver announcement supplies separate launch context for the package. Our buying assessment is based on documentation and package analysis, with no physical Mini Maxx testing."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "package",
+      "nav": "In the box",
+      "heading": "A battery bundle with a separate USB input",
+      "paragraphs": [
+        "The vehicle arrives assembled with its painted clipless body, TQ two-channel radio, BL-2s electronics and 2056 steering servo. Traxxas supplies a 3500mAh 7.4V 2S iD LiPo and a 2-amp USB-C balance charger. Maintenance tools are included. That is a meaningful reduction in the equipment research normally needed for an RTR that comes without drive power, particularly if this is your first Traxxas iD-equipped model.",
+        "The remaining operating items are four AA alkaline transmitter cells, a suitable USB-C power source and cable, plus the charging arrangements specified by the manual. R04 says the source needs at least 10W to operate. For full charger output it specifies a source of at least 20W compatible with QC 3.0, and identifies Traxxas 2912 and 2916 as a suitable adapter and cable. Check the charger supplied with the actual box because Traxxas reserves the right to change its style.",
+        "Those input requirements matter if you plan to take the truck away for a weekend. A USB socket in a car or an old phone adapter may provide a different output from what the charger needs. Decide where the pack will be charged before packing the truck. The included charger is for 2-cell iD LiPo packs. Its presence establishes a stock 2S setup, with no supported 3S completion path implied."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "drivetrain",
+      "nav": "Motor & drive",
+      "heading": "Direct drive keeps the stock mechanical story simple",
+      "paragraphs": [
+        "The stock motor is a sensorless BL-2s 3300Kv unit matched to the BL-2s speed control. A center shaft feeds front and rear sealed steel-gear planetary differentials, with telescoping U-joint shafts taking power to the wheels. The direct-drive arrangement and 32-pitch gearing concentrate the mechanical package around acceleration and everyday bashing. There is no stock center differential to adjust before a first run.",
+        "Traxxas lists an overall drive ratio of 9.20:1 and fixed gear-mesh positioning. R04 shows a 20-tooth stock pinion with a 47-tooth spur, alongside positions for other supported combinations. The important ownership benefit is having a documented motor position when servicing the gears. Changing a pinion still changes the load on the power system. Use the actual manual chart and operating guidance before treating an available hole as approval for a particular surface.",
+        "An optional center differential, part 10760, replaces the standard spur arrangement. That is a distinct tuning purchase for an owner who has identified a reason to alter power distribution. I would evaluate the original truck first. The stock layout already lets you learn how its rearward weight transfer, front-wheel drive and trigger input interact, while preserving a clear baseline for any later change."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "controls",
+      "nav": "First-run controls",
+      "heading": "Use the model’s battery instructions alongside the ESC table",
+      "paragraphs": [
+        "The BL-2s provides Sport, Race and Training profiles. Training reduces forward and reverse output while retaining full braking, giving a new driver a useful way to moderate the initial trigger response. The basic TQ radio keeps the control set straightforward. This package does not list TSM assistance, so plan on learning the truck’s steering and throttle behavior directly.",
+        "One documentation detail deserves attention. The R04 BL-2s specification table gives the controller’s general input range, including NiMH, while an adjacent model-specific warning expressly prohibits NiMH batteries in the Mini Maxx. Follow that vehicle restriction and use the documented 2S LiPo setup. The manual also requires Low-Voltage Detection for LiPo use. An ESC family specification cannot establish that every pack chemistry fits the installed vehicle.",
+        "Read the charger sequence before connecting the supplied pack. R04 requires USB-C input power before the battery connection and explains the resulting error if the order is reversed. After charging and the manufacturer’s control checks, make short straight passes and deliberate stops on clear ground. You can use our return-pass practice guide once the basic inputs feel familiar. Keep any programming and battery-protection decisions tied to this exact radio and controller."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "steering",
+      "nav": "Steering & suspension",
+      "heading": "Large hardware still needs space to turn",
+      "paragraphs": [
+        "The Mini Maxx uses the standard-size 2056 servo, double-shear bellcrank connections and a cam-style servo saver. Standard-size servo packaging is useful for future servicing because the original installation has a recognizable layout and a documented replacement. The saver provides a protective interface between steering loads and the servo. Its existence does not make a bound steering linkage acceptable, so investigate rubbing or restricted motion before adding trim.",
+        "Dual-wishbone suspension and oil-filled Ultra Shocks provide conventional service points at all four corners. Traxxas supplies preload spacers and shock pistons, while the manual explains mounting positions and paired changes across an axle. That gives an owner room to work on ride height and damping after observing the truck on the intended surface. Start from the stock build and record changes so you can return to it.",
+        "The truck is wide relative to its short wheelbase. That footprint helps explain the compact monster-truck brief, but it supplies no measured rollover threshold or turning diameter. On a practice course, allow room to open the turns instead of relying on a full-lock pivot. A controlled circuit is a better initial test of whether you enjoy its proportions than an immediate jump or a tight slalom between hard objects."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "terrain",
+      "nav": "Where it fits",
+      "heading": "Match the tire size to the ground you actually have",
+      "paragraphs": [
+        "Four-inch Sledgehammer tires with foam inserts are central to the Mini Maxx’s purpose. Their open tread and diameter suit a compact outdoor monster truck traveling over dirt and modest surface irregularities. The factory lists 27mm ground clearance, which gives you a concrete reference when looking at stones, roots and raised paving edges. Measure the obstacles in your usual area before assuming the word monster makes every route suitable.",
+        "A smooth hardpack loop lets you see what steering inputs do without repeatedly losing momentum in vegetation. On grass, length, density and moisture change the resistance. Even a large-looking tire can spend a run pushing stems while the motor works hard. Short initial passes and the manual’s temperature and gearing guidance should shape your assessment. We have no measured grass runtime, thermal endurance or obstacle-climbing results for this truck.",
+        "The 30-plus-mph headline is Traxxas’s claim. This review has not reproduced it, and it has little value when deciding whether a crowded garden fits the model. Buy the Mini Maxx for a usable compact bashing space with room for errors. A much smaller indoor car or slow crawler may provide more driving time at home if your only route runs between furniture or a narrow row of plant pots."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "body",
+      "nav": "Access & upkeep",
+      "heading": "Clipless access with familiar mechanical service points",
+      "paragraphs": [
+        "The blue painted shell uses a clipless mount and sits in supporting nerf-bar channels. Removing a finished body without loose clips is convenient when you need the battery or want to inspect the chassis. Check that the latches are fully engaged when reinstalling it. The mount is also a reason to match replacement shells and mounting hardware to Mini Maxx 107154-1 instead of ordering from a familiar-looking larger Maxx.",
+        "Traxxas describes a modular composite chassis with interlocking front and rear bulkheads. The covered driveline and removable gear assembly provide defined access paths for inspection. Before dismantling one end, use the model’s parts list to identify the fasteners and the assembly that actually needs work. Bearing roughness, a loose wheel and damaged gear teeth require different service decisions. The generic pre-run checklist can handle the routine checks without replacing the exact repair drawing.",
+        "Waterproof electronics labels come with the manual’s wet-operation limits and follow-up care. They add no promise that a pack, transmitter or bearing can be ignored after exposure. For this included-LiPo package, keep your first outings dry and read the actual restrictions before considering water. A dry, accessible practice area also makes it easier to spot a loose latch, a tire bead issue or a new sound before it becomes a larger repair."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "cost",
+      "nav": "Startup cost",
+      "heading": "Budget USD 355.95 for a first operating basket",
+      "paragraphs": [
+        "The manufacturer’s US vehicle reference was USD 289.95 on 3 December 2026. Our planning basket adds USD 40 for a suitable USB-C adapter and cable, USD 6 for four alkaline AA cells and USD 20 for battery-care provisions, giving USD 355.95 before tax and delivery. The three additions are editorial allowances. They are not quoted live offers, and the adapter still has to satisfy the supplied charger’s documented input requirements.",
+        "The supplied drive pack, charger, assembled body and radio are already included in the vehicle figure. Avoid adding another pack and desktop charger automatically when comparing this truck with a bare RTR. If you already own a compatible input source and cable, replace the allowance with the actual item you can reuse. Budget any later charging-system change separately from the equipment needed for the first stock run.",
+        "The compact battery bay is listed at 113 × 41 × 22mm. That should make you cautious about using a full-size pack you already own simply because the connector matches. Retention, lead routing and body clearance still matter. Optional lighting, a wheelie bar and the center differential sit outside this starting basket. Each answers a different later preference, so the review’s value score assesses the original complete 2S truck."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "alternatives",
+      "nav": "Other complete cars",
+      "heading": "Choose the kind of compact driving first",
+      "paragraphs": [
+        "The ARRMA Quake GROM is another complete compact monster truck in the archive. Compare its documented brushed package, dimensions and supplied charging arrangements if you want a smaller-system approach to the same broad use. The Mini Maxx’s particular attraction is a compact vehicle built around standard-size BL-2s and steering hardware. That component choice should earn its place in your budget and available driving space.",
+        "The Losi Mini LMT Grave Digger provides a different monster-truck experience with solid axles and a licensed body. It is worth reading if scale appearance and the mechanics of a miniature full-size monster truck matter most. The Mini Maxx’s independent suspension and pickup shell serve another brief. Looking at both complete cars will tell you whether your interest is mostly in the style, the axle layout or fast recreational driving.",
+        "For a longer, more substantial outdoor truck, the Traxxas Maxx review supplies a full-size comparison with its own battery and storage demands. Moving up changes the completion basket and carrying requirements. Moving down to a tabletop car changes where you can drive. I would choose the Mini Maxx only after identifying the middle ground where its included power package and portable chassis are useful."
+      ],
+      "sourceIndexes": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "verdict",
+      "nav": "The call",
+      "heading": "A strong stock package for the right compact outdoor route",
+      "paragraphs": [
+        "The Mini Maxx earns its place through the supplied 2S power package, compact dimensions, straightforward TQ controls and documented driveline. Those are tangible features a buyer can inspect and budget. The published component list also gives an owner a sensible starting point for servicing, especially when the stock motor, radio and steering remain installed. Our research-led rating measures that package for a careful compact-truck buyer.",
+        "I would begin with the included battery, the original gears and Training Mode, then decide whether the usual route really suits the tire size and wheelbase. Read the vehicle-specific NiMH prohibition even if a generic BL-2s table looks familiar. Check the USB input before the first charge. These are small purchasing decisions that determine whether the first day is spent driving or sourcing another piece of equipment.",
+        "Choose blue 107154-1-BLUE if you want this complete portable brushless bashing format and have a clear place to use it. Compare the alternatives if you need very slow indoor driving, a scale solid-axle monster or a larger truck. We have no test-based claim that it survives particular jumps or runs for a particular time. The recommendation rests on the documented stock equipment and a realistic first-run basket."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Traxxas · exact Mini Maxx 107154-1 product and current US reference",
+      "url": "https://traxxas.com/mini-maxx-bl-2s-107154-1",
+      "kind": "Manufacturer product documentation",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "Traxxas · 107154-1 English owner manual R04",
+      "url": "https://traxxas.com/media/productattach/C-107154-1/2/107154-1-OM-EN-R04.pdf",
+      "kind": "Manufacturer operating manual",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "Paul Onorato, RC Driver · Mini Maxx launch announcement, 11 October 2024",
+      "url": "https://www.rcdriver.com/traxxas-mini-maxx-rtr-monster-truck/",
+      "kind": "Independent announcement, no physical test adopted",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "Traxxas · 107154-1 parts list",
+      "url": "https://traxxas.com/media/productattach/C-107154-1/3/107154-1_parts.pdf",
+      "kind": "Manufacturer service documentation",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "RC Car King · ARRMA Quake GROM complete vehicle",
+      "url": "https://rccarking.com/arrma/quake-grom-4x4/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "RC Car King · Losi Mini LMT Grave Digger",
+      "url": "https://rccarking.com/losi/mini-lmt-grave-digger/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "RC Car King · Traxxas Maxx",
+      "url": "https://rccarking.com/traxxas/maxx/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "RC Car King · return-pass driving practice",
+      "url": "https://rccarking.com/guides/rc-car-steering-toward-you-practice/",
+      "kind": "Related driving guide",
+      "checked": "2026-12-03"
+    }
+  ],
+  "status": "published",
+  "vehicleScope": "Complete RC car",
+  "reviewType": "Research-led specification review",
+  "handsOn": false,
+  "power": "Electric",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "publishedAt": "2026-12-03T14:01:19.998Z",
+  "updatedAt": "2026-12-03T14:01:19.998Z",
+  "author": {
+    "name": "The Garage Editor",
+    "role": "RC Car King editorial voice",
+    "note": "Original analysis of the documented exact vehicle package and buyer fit."
+  },
+  "amazon": {
+    "asin": "B0DRW2RWK2",
+    "marketplace": "www.amazon.com",
+    "sku": "107154-1",
+    "apiSku": "TRX107154-1-BLU",
+    "detailPageUrl": "https://www.amazon.com/dp/B0DRW2RWK2?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+    "provider": "Amazon Creators API",
+    "verifiedAt": "2026-10-12T23:04:32.232Z",
+    "partnerTag": "coffeedant03-20",
+    "variant": "Blue 107154-1-BLUE complete Mini Maxx BL-2s",
+    "identityNote": "Archived identity from 2026-10-12T23:04:32.232Z: Traxxas, part TRX107154-1-BLU, model 107154-1. Official family SKU 107154-1; recorded title identifies the reviewed color. Reused without new API, current offer or availability verification."
+  },
+  "image": "reviews/mini-1-20261203.jpg",
+  "imageCaption": "Official blue Mini Maxx BL-2s 107154-1 manufacturer photograph.",
+  "imageAlt": "Official blue Mini Maxx BL-2s 107154-1 manufacturer photograph.",
+  "imageCredit": {
+    "name": "Traxxas",
+    "url": "https://traxxas.com/media/catalog/product/1/0/107154-1-Mini-MAXX-3qtr-Front-BLUE_56949974.jpg",
+    "kind": "Official manufacturer photography"
+  },
+  "gallery": [
+    {
+      "image": "reviews/mini-2-20261203.jpg",
+      "alt": "Official blue Mini Maxx side view, showing its short wheelbase and independent suspension.",
+      "caption": "Official blue Mini Maxx side view, showing its short wheelbase and independent suspension.",
+      "source": "https://traxxas.com/media/catalog/product/1/0/107154-1-Mini-Maxx-Side-View-BLUE_56949952.jpg",
+      "creditName": "Traxxas"
+    },
+    {
+      "image": "reviews/mini-3-20261203.jpg",
+      "alt": "Official front view of the blue Mini Maxx.",
+      "caption": "Official front view of the blue Mini Maxx.",
+      "source": "https://traxxas.com/media/catalog/product/1/0/107154-1-Mini-MAXX-Frontview-BLUE_56949960.jpg",
+      "creditName": "Traxxas"
+    }
+  ],
+  "evidenceNote": "Research-led buying assessment using exact current factory documentation and attributable independent coverage. No physical testing, measured runtime, impact results or customer stars are claimed. Historical affiliate identity retains its original verification timestamp.",
+  "revisionNote": "First published 3 December 2026. Factory USD reference and planning allowances are dated separately from the archived affiliate identity."
+}

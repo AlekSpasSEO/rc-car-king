@@ -1,0 +1,130 @@
+{
+  "date": "2026-12-03",
+  "createdAt": "2026-12-03T14:01:19.998Z",
+  "route": "traxxas/trx-4-ford-f150-high-trail/",
+  "sku": "92046-4",
+  "coreWords": 2075,
+  "identity": {
+    "cache": "output/batch-traxxas-arrma/search-3.json",
+    "at": "2026-10-12T23:04:25.467Z",
+    "asin": "B0C27SQG7G",
+    "brand": "Traxxas",
+    "part": "92046-4-BRWN",
+    "model": "92046-4",
+    "title": "Traxxas TRX-4 Ford F-150 High Trail Edition 1/10 Scale 4X4 Crawler (Brown)",
+    "detailPageUrl": "https://www.amazon.com/dp/B0C27SQG7G?tag=coffeedant03-20&linkCode=osi&th=1&psc=1"
+  },
+  "sources": [
+    {
+      "name": "Traxxas · 92046-4 F-150 High Trail product, specs and US reference",
+      "url": "https://traxxas.com/trx-4-ford-f-150-high-trail-edition-92046-4",
+      "kind": "Manufacturer product documentation",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "Traxxas · 92046-4 current English manual R02",
+      "url": "https://traxxas.com/media/productattach/C-92046-4/2/92046-4-OM-EN-R02.pdf",
+      "kind": "Manufacturer operation, power and maintenance instructions",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "Paul Onorato, RC Driver · F-150 High Trail announcement, 15 February 2023",
+      "url": "https://www.rcdriver.com/traxxas-trx-4-1979-ford-f-150-ranger-xlt-high-trail/",
+      "kind": "Independent exact-vehicle announcement",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "Traxxas · 92046-4 parts list",
+      "url": "https://traxxas.com/media/productattach/C-92046-4/3/92046-4_parts.pdf",
+      "kind": "Manufacturer parts and body identification",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "RC Car King · TRX-4 Chevrolet K10 High Trail",
+      "url": "https://rccarking.com/traxxas/trx-4-chevrolet-k10-high-trail/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "RC Car King · TRX-4 Sport",
+      "url": "https://rccarking.com/traxxas/trx-4-sport/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "RC Car King · SCX10 III Jeep CJ-7 V2",
+      "url": "https://rccarking.com/axial/scx10-iii-jeep-cj-7-v2/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-03"
+    }
+  ],
+  "media": [
+    {
+      "key": "ford-1",
+      "url": "https://traxxas.com/media/catalog/product/9/2/92046-4-trx4-ford-f150-high-trail-3qtr-front-brwn_54126504.jpg",
+      "file": "public/assets/reviews/ford-1-20261203.jpg",
+      "bytes": 278751,
+      "sha256": "321dca1836b706dfe3dd95ca78dac076743bfc42f4632a4d1d62021bd3921fb8"
+    },
+    {
+      "key": "ford-2",
+      "url": "https://traxxas.com/media/catalog/product/9/2/92046-4-trx4-ford-f150-high-trail-3qtr-rear-brwn_54126467.jpg",
+      "file": "public/assets/reviews/ford-2-20261203.jpg",
+      "bytes": 253875,
+      "sha256": "525736755554407d7afaeb20197ac2b419105cf670e888421257fd05fdf3c4db"
+    },
+    {
+      "key": "ford-3",
+      "url": "https://traxxas.com/media/catalog/product/9/2/92046-4-trx4-ford-f150-high-trail-side-brwn_54126468.jpg",
+      "file": "public/assets/reviews/ford-3-20261203.jpg",
+      "bytes": 189420,
+      "sha256": "e1e7769a759d846fe319538e27e78130b7aef924e9fa63173904b07894ab7753"
+    },
+    {
+      "key": "ford-current",
+      "url": "https://traxxas.com/media/productattach/C-92046-4/2/92046-4-OM-EN-R02.pdf",
+      "file": "output/daily-2026-12-03/ford-current.pdf",
+      "bytes": 13274107,
+      "sha256": "5d81591616c11b747f1ae63c7bdeeb0ee8eaf23bf53963a8d74f18763209c261"
+    }
+  ],
+  "facts": {
+    "manual": "92046-4 R02",
+    "geometry": "336mm wheelbase,99mm center clearance distinct from axle-pumpkin clearance.",
+    "controls": "Trail drag brake differs from Crawl hill hold/immediate reverse. Slow before downshift; stop wheelspin before locking.",
+    "limits": "Permitted6–7cellNiMH or2S/3SLiPo as specified. No LiPo in wet conditions.",
+    "budget": "549.95+80pack+110ACcharger+6AA+20care=765.95USD; additions editorial allowances"
+  },
+  "commercial": "No API, credentials, probes or refresh used. Archived exact identities reused without new Amazon price, availability or discounts.",
+  "validation": {
+    "production": "Build and full checker passed,99reviews,26articles,142HTMLpages",
+    "preview": "Default GitHub profile build and checker passed",
+    "browser": [
+      {
+        "name": "ford",
+        "view": "desktop",
+        "width": 1440,
+        "documentWidth": 1425,
+        "hero": true,
+        "gallery": 2,
+        "asin": "B0C27SQG7G",
+        "tag": "coffeedant03-20",
+        "rel": "nofollow sponsored noopener noreferrer",
+        "price": "Check Amazon price"
+      },
+      {
+        "name": "ford",
+        "view": "mobile",
+        "width": 390,
+        "documentWidth": 390,
+        "hero": true,
+        "gallery": 2,
+        "asin": "B0C27SQG7G",
+        "tag": "coffeedant03-20",
+        "rel": "nofollow sponsored noopener noreferrer",
+        "price": "Check Amazon price"
+      }
+    ],
+    "visual": "Desktop1440x1000 and mobile390x844 product boxes visually inspected; official images, ratings, buy/skip fit and check-price fallback readable; FAQs expand."
+  }
+}

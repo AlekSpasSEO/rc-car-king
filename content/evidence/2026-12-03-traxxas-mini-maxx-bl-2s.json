@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-03",
+  "createdAt": "2026-12-03T14:01:19.998Z",
+  "route": "traxxas/mini-maxx-bl-2s/",
+  "sku": "107154-1",
+  "coreWords": 2030,
+  "identity": {
+    "cache": "output/batch-traxxas-arrma/search-5.json",
+    "at": "2026-10-12T23:04:32.232Z",
+    "asin": "B0DRW2RWK2",
+    "brand": "Traxxas",
+    "part": "TRX107154-1-BLU",
+    "model": "107154-1",
+    "title": "Traxxas Mini Maxx Brushless 4X4 Monster Truck (Blue)",
+    "detailPageUrl": "https://www.amazon.com/dp/B0DRW2RWK2?tag=coffeedant03-20&linkCode=osi&th=1&psc=1"
+  },
+  "sources": [
+    {
+      "name": "Traxxas · exact Mini Maxx 107154-1 product and current US reference",
+      "url": "https://traxxas.com/mini-maxx-bl-2s-107154-1",
+      "kind": "Manufacturer product documentation",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "Traxxas · 107154-1 English owner manual R04",
+      "url": "https://traxxas.com/media/productattach/C-107154-1/2/107154-1-OM-EN-R04.pdf",
+      "kind": "Manufacturer operating manual",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "Paul Onorato, RC Driver · Mini Maxx launch announcement, 11 October 2024",
+      "url": "https://www.rcdriver.com/traxxas-mini-maxx-rtr-monster-truck/",
+      "kind": "Independent announcement, no physical test adopted",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "Traxxas · 107154-1 parts list",
+      "url": "https://traxxas.com/media/productattach/C-107154-1/3/107154-1_parts.pdf",
+      "kind": "Manufacturer service documentation",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "RC Car King · ARRMA Quake GROM complete vehicle",
+      "url": "https://rccarking.com/arrma/quake-grom-4x4/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "RC Car King · Losi Mini LMT Grave Digger",
+      "url": "https://rccarking.com/losi/mini-lmt-grave-digger/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "RC Car King · Traxxas Maxx",
+      "url": "https://rccarking.com/traxxas/maxx/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "RC Car King · return-pass driving practice",
+      "url": "https://rccarking.com/guides/rc-car-steering-toward-you-practice/",
+      "kind": "Related driving guide",
+      "checked": "2026-12-03"
+    }
+  ],
+  "media": [
+    {
+      "key": "mini-1",
+      "url": "https://traxxas.com/media/catalog/product/1/0/107154-1-Mini-MAXX-3qtr-Front-BLUE_56949974.jpg",
+      "file": "public/assets/reviews/mini-1-20261203.jpg",
+      "bytes": 230100,
+      "sha256": "f115645db7c957e304e90a2a895a264708fc7e2b1b8cfedfb7cbbdaa0856f721"
+    },
+    {
+      "key": "mini-2",
+      "url": "https://traxxas.com/media/catalog/product/1/0/107154-1-Mini-Maxx-Side-View-BLUE_56949952.jpg",
+      "file": "public/assets/reviews/mini-2-20261203.jpg",
+      "bytes": 183599,
+      "sha256": "99e3a772937de09e5c5d5b6a772b02b53e442aaca554260fe6bd9549b849a532"
+    },
+    {
+      "key": "mini-3",
+      "url": "https://traxxas.com/media/catalog/product/1/0/107154-1-Mini-MAXX-Frontview-BLUE_56949960.jpg",
+      "file": "public/assets/reviews/mini-3-20261203.jpg",
+      "bytes": 214849,
+      "sha256": "ef64c9b3fbf8629312d4700d4c9b322d4874f22315c333815a1e7cb46e156fd8"
+    }
+  ],
+  "facts": {
+    "manual": "107154-1 R04",
+    "limits": "Model-specific NiMH prohibition overrides generic BL-2s chemistry table. Use documented2SLiPo. Supplied2S-only charger needs10W minimum USB input;20W QC3.0 for full output.",
+    "budget": "289.95+40USB input allowance+6AA+20care=355.95USD",
+    "gearing": "R04 printedp23 visually rendered. White-cell legend identifies20T/47T as stock factory gearing.18T is another chart option. Text extraction alone loses the legend."
+  },
+  "commercial": "No API, credentials, probes or refresh used. Archived exact identities reused without new Amazon price, availability or discounts.",
+  "validation": {
+    "production": "Build and full checker passed,99reviews,26articles,142HTMLpages",
+    "preview": "Default GitHub profile build and checker passed",
+    "browser": [
+      {
+        "name": "mini",
+        "view": "desktop",
+        "width": 1440,
+        "documentWidth": 1425,
+        "hero": true,
+        "gallery": 2,
+        "asin": "B0DRW2RWK2",
+        "tag": "coffeedant03-20",
+        "rel": "nofollow sponsored noopener noreferrer",
+        "price": "Check Amazon price"
+      },
+      {
+        "name": "mini",
+        "view": "mobile",
+        "width": 390,
+        "documentWidth": 390,
+        "hero": true,
+        "gallery": 2,
+        "asin": "B0DRW2RWK2",
+        "tag": "coffeedant03-20",
+        "rel": "nofollow sponsored noopener noreferrer",
+        "price": "Check Amazon price"
+      }
+    ],
+    "visual": "Desktop1440x1000 and mobile390x844 product boxes visually inspected; official images, ratings, buy/skip fit and check-price fallback readable; FAQs expand."
+  }
+}

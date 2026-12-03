@@ -1,0 +1,458 @@
+{
+  "brand": "ARRMA",
+  "brandSlug": "arrma",
+  "model": "Kraton 6S EXB V6",
+  "modelSlug": "kraton-6s-exb-v6",
+  "sku": "ARA8708V6T1",
+  "type": "Monster truggy",
+  "use": "Bashing",
+  "terrain": [
+    "Dirt",
+    "Gravel",
+    "Suitable short grass",
+    "Open off-road areas"
+  ],
+  "motor": "Brushless",
+  "drive": "4WD",
+  "scale": "1/8",
+  "format": "Assembled RTR; battery and charger separate",
+  "skill": "Experienced large-vehicle basher with suitable space and LiPo equipment",
+  "title": "ARRMA Kraton 6S EXB V6 review: decide what the upgrades buy",
+  "dek": "Black ARA8708V6T1 supplies a 7075-T6 chassis package, Firma power and SLT3 radio. Budget drive power and compare the installed EXB hardware carefully.",
+  "seo": {
+    "title": "ARRMA Kraton 6S EXB V6 Review | RC Car King",
+    "description": "Exact ARA8708V6T1 Kraton EXB V6 review covering installed upgrades, SLT3 controls, power requirements, servo-source conflict, startup budget and alternatives."
+  },
+  "price": {
+    "amount": 829.99,
+    "currency": "USD",
+    "basis": "Horizon Hobby US manufacturer vehicle reference · ARA8708V6T1",
+    "source": "https://www.horizonhobby.com/product/1-8-kraton-6s-exb-4x4-rtr-brushless-speed-truck/ARA8708V6.html",
+    "checked": "2026-12-03"
+  },
+  "overview": "A large premium RTR for an experienced basher who wants the installed EXB mechanical package. Its size, separate drive-power purchases and service demands need to fit the intended venue.",
+  "purchaseNote": "The USD 1,129.99 illustrative first basket includes labeled 4S pack, AC charger and battery-care allowances. Radio AA cells are supplied.",
+  "pros": [
+    "7075-T6 chassis plate and towers with aluminum bulkheads and braces",
+    "Firma 4074 2050Kv and 150A Smart V2 system installed",
+    "Separate SLT3 radio and SR315 receiver",
+    "Clipless shell, documented differential tuning and supplied radio cells"
+  ],
+  "cons": [
+    "Substantial battery and charger cost beyond the vehicle reference",
+    "596 × 466mm footprint demands a suitable venue and storage",
+    "S665 torque labeled 20kg on the product page and 18KG in the manual",
+    "This SLT3/SR315 V6 package does not supply an AVC receiver"
+  ],
+  "bestFor": [
+    "An experienced owner seeking factory-installed EXB hardware",
+    "Open dirt, gravel and suitable short-grass bashing",
+    "Someone prepared for large-pack charging and mechanical service"
+  ],
+  "avoidIf": [
+    "You need a complete power-and-charger bundle",
+    "You expect the older EXB’s AVC package",
+    "Your only venue is a small garden path"
+  ],
+  "quickSpecs": [
+    [
+      "Exact model",
+      "ARA8708V6T1 · black"
+    ],
+    [
+      "Motor / ESC",
+      "4074 2050Kv / Firma 150A V2"
+    ],
+    [
+      "Radio / receiver",
+      "SLT3 / SR315"
+    ],
+    [
+      "Power",
+      "Supported 4S or 6S arrangements"
+    ],
+    [
+      "Wheelbase",
+      "377mm"
+    ],
+    [
+      "Footprint",
+      "596 × 466mm"
+    ]
+  ],
+  "specs": [
+    [
+      "Exact SKU",
+      "ARA8708V6T1"
+    ],
+    [
+      "Scale / drivetrain",
+      "1/8; shaft 4WD"
+    ],
+    [
+      "Motor",
+      "Spektrum Firma 4074 2050Kv, SPMXSM1700"
+    ],
+    [
+      "ESC",
+      "Firma 150A Smart V2, SPMXSE2150; page lists B5.12 firmware"
+    ],
+    [
+      "Radio",
+      "SLT3 2.4GHz"
+    ],
+    [
+      "Receiver",
+      "SR315; separate from ESC"
+    ],
+    [
+      "Servo",
+      "S665 metal-geared digital; 20kg page / 18KG manual conflict"
+    ],
+    [
+      "Servo horn",
+      "25T aluminum"
+    ],
+    [
+      "Differentials",
+      "Front, center and rear; documented plate tuning"
+    ],
+    [
+      "Chassis / towers",
+      "7075-T6 aluminum"
+    ],
+    [
+      "Bulkheads / braces",
+      "Red-anodized aluminum"
+    ],
+    [
+      "Length / width / height",
+      "596 / 466 / 216mm"
+    ],
+    [
+      "Wheelbase",
+      "377mm"
+    ],
+    [
+      "Manual listed weight",
+      "5.66kg"
+    ],
+    [
+      "Tray maximum",
+      "158 × 48 × 70mm"
+    ],
+    [
+      "Supported battery configurations",
+      "2 × 2S or 1 × 4S; 2 × 3S or 1 × 6S"
+    ],
+    [
+      "Battery requirement",
+      "5000mAh 50C minimum; manual also recommends 100C"
+    ],
+    [
+      "Connectors",
+      "EC5 / IC5 per manual"
+    ],
+    [
+      "Tires",
+      "dBoots Copperhead 2"
+    ],
+    [
+      "Completion",
+      "Drive battery arrangement, compatible charger and charging provisions"
+    ],
+    [
+      "Supplied extras",
+      "Four AA cells, basic tools and loop wire"
+    ]
+  ],
+  "rating": {
+    "audience": "An experienced basher seeking installed EXB upgrades and a large 4S/6S RTR",
+    "disclosure": "Research-led editorial buying assessment with five equal category scores. These ratings concern the documented package for the stated buyer and contain no measured durability or speed score.",
+    "dimensions": [
+      {
+        "label": "Installed mechanical package",
+        "score": 9,
+        "reason": "Identifiable alloy upgrades and metal driveline equipment distinguish the EXB."
+      },
+      {
+        "label": "Electronics layout",
+        "score": 8.5,
+        "reason": "Developed Firma power with separate SLT3/SR315 components; no AVC supplied."
+      },
+      {
+        "label": "Setup and service range",
+        "score": 8.5,
+        "reason": "Detailed exploded assemblies and differential tuning support an involved owner."
+      },
+      {
+        "label": "Source clarity",
+        "score": 7,
+        "reason": "A useful manual and exact SKU coexist with conflicting S665 torque labels."
+      },
+      {
+        "label": "Complete-purchase value",
+        "score": 8,
+        "reason": "The USD 1,129.99 planning total suits a buyer who needs these particular installed upgrades."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is ARA8708V6T1 an EXB roller?",
+      "answer": "It is a complete assembled radio-equipped RTR with motor, ESC and steering installed. Drive batteries and charger are separate."
+    },
+    {
+      "question": "Does the Kraton EXB V6 have AVC?",
+      "answer": "This SKU lists the SLT3 transmitter and SR315 receiver. Keep it separate from earlier EXB packages that supplied AVC."
+    },
+    {
+      "question": "Can I start on 4S?",
+      "answer": "The factory manual supports one 4S or two 2S packs, as well as specified 6S arrangements. Meet its size, rating, wiring and charging requirements."
+    },
+    {
+      "question": "Is the S665 an 18kg or 20kg servo?",
+      "answer": "The manual labels the S665 18KG and the current product page calls it 20kg. We retain both labels and recommend verifying the actual-voltage specification if torque matters to your purchase."
+    },
+    {
+      "question": "What is included in the startup estimate?",
+      "answer": "The USD 1,129.99 example uses the USD 829.99 vehicle reference, USD 140 pack allowance, USD 140 charger allowance and USD 20 battery-care allowance before tax and delivery."
+    }
+  ],
+  "verdict": "Pay for the EXB equipment when it answers a clear need",
+  "verdictText": "The black V6 EXB offers a developed mechanical upgrade package for an experienced large-vehicle owner. Settle the drive-power budget, available space and exact SKU before paying its premium over the standard Kraton.",
+  "sections": [
+    {
+      "id": "overview",
+      "nav": "Buyer fit",
+      "heading": "Buy the EXB when its installed hardware matters to you",
+      "paragraphs": [
+        "The black Kraton 6S EXB V6 is a substantial purchase for an experienced recreational basher who wants its upgraded mechanical package installed from the factory. The attraction is the combination of 7075-T6 chassis hardware, aluminum bulkheads and braces, a 2050Kv motor and 150A electronics in a complete radio-equipped truck. The reservation is the full investment. Drive batteries and a charger sit outside the USD 829.99 vehicle reference, and this 466mm-wide machine needs an appropriate open area.",
+        "The exact model is ARA8708V6T1. That suffix matters because the older ARA8708T1 AVC-equipped EXB and the ARA106053 roller appear in searches for similar names. This V6 supplies an SLT3 transmitter and SR315 receiver, with the motor and ESC already installed. A photo of a black EXB or a general claim about Kraton electronics does not identify all three products as the same package.",
+        "Greg Vogel’s March 2025 RC Driver feature explicitly names ARA8708V6T1 and documents the V6 release. His visit to two driving locations is independent coverage, while the results remain his. Our score is a research-led assessment of the stock equipment and buying requirements. We have not measured speed, completed jumps or compared crash outcomes between the EXB and a standard Kraton."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "package",
+      "nav": "What is supplied",
+      "heading": "An RTR chassis with the heavy power purchases still ahead",
+      "paragraphs": [
+        "The V6 EXB supplies the black painted body, assembled chassis, Firma 4074 2050Kv motor and Firma 150A Smart V2 ESC. The listed controller firmware is B5.12. SLT3 radio equipment, an SR315 receiver, S665 steering servo and aluminum servo horn are included. The manual also identifies four AA cells, basic tools, a battery loop wire and optional differential tuning plates among the supplied items.",
+        "Completion requires an appropriate hardcase LiPo arrangement, a compatible balance charger and the charging provisions required by the instructions. The manual lists two 2S or one 4S pack, or two 3S or one 6S pack. Its minimum is 5000mAh and 50C, with a separate recommendation for 100C. Keep pack size, configuration and connector requirements together when choosing power. A charger supporting six cells does not identify a battery that physically fits the truck.",
+        "For a first purchase, the included AA cells and hand tools save some small additions. They do not remove the large cost of high-current drive power and a useful charging setup. If you already own suitable equipment, check it against the V6 requirements rather than assuming compatibility from another 6S truck. The parts and electronics supplied in the box form the starting point for this review’s value judgment."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "drivetrain",
+      "nav": "EXB mechanics",
+      "heading": "Three differentials and a defined tuning path",
+      "paragraphs": [
+        "The 2050Kv brushless motor feeds a 4WD shaft system with front, center and rear differentials. Metal outdrives, gearbox internals and steel shafts are part of the factory description. A center differential allows front and rear drive speeds to vary under load, making it a real tuning element in how the truck distributes power. Its presence is especially relevant when comparing a large truggy-format basher with a simpler direct-drive compact truck.",
+        "The manual provides a dedicated center-differential maintenance sequence and identifies a 100,000cSt fill in that service illustration. Its exploded drawings also show limited-slip effect options and the supplied front/rear plate set. These are mechanical tuning choices, with different effects from a radio throttle limit. Read the matching assembly drawing before altering a plate stack or refilling a unit, and record what came out of your own vehicle.",
+        "EXB equipment includes a 7075-T6 aluminum chassis plate and shock towers, with red-anodized aluminum bulkheads and braces. Those are documented material and construction differences a buyer can identify. They establish an upgrade package, without establishing a number of impacts it will survive. A landing that bends a shaft or damages a mount still needs diagnosis against the V6 drawing. The alloy name alone cannot provide an ownership-cost forecast."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "controls",
+      "nav": "Electronics & setup",
+      "heading": "The V6 radio is SLT3 with SR315",
+      "paragraphs": [
+        "The SLT3 gives the owner steering and throttle controls plus a documented throttle-limit function. The SR315 is a separate receiver, so the radio and speed control remain distinct parts of the electronics layout. This matters when reading older EXB reviews that discuss AVC. The listed V6 package does not supply an AVC receiver, and our assessment includes no claim of stock AVC assistance.",
+        "Use the original manual’s startup, steering, neutral and brake checks with the installed components. Begin on reduced throttle in an area that comfortably accommodates the truck. A transmitter output limit is a control setting. It does not convert an unsuitable pack configuration into an approved one, set a guaranteed ground speed or promise a particular stopping distance. Keep the initial drive short enough to notice a mechanical problem before committing to a longer run.",
+        "The included loop wire exists for the documented single-pack wiring arrangement. Use the factory diagram for its placement instead of improvising an adapter or bridging a connector. A two-pack plan also needs attention to pack compatibility and charging as specified by the equipment makers. This is a good reason to decide on the entire power system before paying for the vehicle, especially if your current charger was bought for a much smaller model."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "steering",
+      "nav": "Steering & suspension",
+      "heading": "Read the S665 identity alongside the conflicting torque labels",
+      "paragraphs": [
+        "Horizon’s current product page lists the S665 as a 20kg waterproof metal-geared digital servo. The V6 manual’s kit overview labels that same S665 part as 18KG. We preserve the discrepancy rather than selecting a figure that makes the truck look better. The installed servo identity, aluminum horn and 25-tooth spline are more useful service information. For a torque-critical replacement decision, verify the S665 specifications at the actual supplied voltage.",
+        "Large oil-filled shocks sit on EXB aluminum towers, with the independent suspension giving each wheel its own travel. Springs, damping and ride height can be worked on systematically once you understand the original build. The long arms and broad stance are central to the truggy-style footprint. Before changing several settings, make sure the four corners move freely and that tire or body interference is not creating the symptom you are trying to tune.",
+        "The wheels impose substantial steering loads on rough ground. A new servo or more steering travel cannot solve every case of a truck pushing wide. Entry speed, tire contact and the chosen surface need consideration too. The EXB’s equipment is attractive because it supplies a developed mechanical starting point. Buyers who mainly want a set-and-forget small garden vehicle are paying for a size and tuning range they may have little opportunity to use."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "terrain",
+      "nav": "Where to drive",
+      "heading": "A 466mm-wide basher needs a generous venue",
+      "paragraphs": [
+        "The manual lists 596mm length, 466mm width, 216mm height and a 377mm wheelbase, with a 5.66kg listed weight. Those dimensions should be part of the purchase decision before a speed claim. Check the vehicle’s storage shelf, carrying arrangement and the width of the routes you intend to use. A path that feels roomy with a compact GROM can become a narrow corridor for a Kraton EXB.",
+        "ARRMA identifies dirt, gravel and short grass as intended surfaces. The Copperhead 2 tires and large independent suspension are equipment choices for that broad off-road role. Local grass density and surface grip still alter the load and behavior. Inspect the route for hard edges and people entering from the side. I would learn the stock setup on a clear open circuit before using a ramp, with enough room to stop after a missed line.",
+        "The current product headline gives a 65-plus-mph claim, while the manual cover also advertises a higher single-pass figure. Those figures describe manufacturer-marketed conditions and are not this review’s results. Gearing, pack configuration and the specified conditions must accompany any speed plan. The review’s recommendation does not depend on achieving either number. The useful question is whether this vehicle’s size and power system fit the kind of bashing you can do regularly."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "body",
+      "nav": "Access & maintenance",
+      "heading": "Quick chassis access helps a mechanically busy truck",
+      "paragraphs": [
+        "The black V6 shell uses a clipless quick-release retention system. That makes repeated access to batteries, connectors and the center of the chassis easier than managing separate body clips at every stop. Confirm that the catches are fully engaged before driving. The high-downforce-style rear wing and broad tires also take space in a carrying bag, so judge portability with the body and wing installed.",
+        "The factory emphasizes reinforced hubs with dual rubber-shielded inner bearings in the V6 update. Bearings, drive joints and wheel attachment hardware remain practical inspection points after a rough run. The manual separates center differential, front/rear assemblies and other service operations. Use those sections to localize a symptom. A rough wheel-end bearing and a center-differential noise can travel through the same chassis but require very different access.",
+        "Wet-condition maintenance is a further ownership commitment. ARRMA’s manual distinguishes the protected electronics from the rest of the vehicle and gives post-run care for metal parts and drivetrain assemblies. A premium EXB build still needs that work after permitted exposure. Our initial plan assumes dry use. An owner who dislikes cleaning and checking a large vehicle should consider that routine before treating the alloy components as a shortcut to maintenance-free driving."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "cost",
+      "nav": "Full startup cost",
+      "heading": "Plan approximately USD 1,129.99 before tax and delivery",
+      "paragraphs": [
+        "The US manufacturer vehicle reference was USD 829.99 on 3 December 2026. Our illustrative starting basket adds USD 140 for an appropriate single 4S hardcase LiPo, USD 140 for a compatible AC balance charger with its required input and charging connections, and USD 20 for battery-care provisions. Total planning cost is USD 1,129.99 before tax and delivery. These additions are editorial allowances, not live quotes for a particular battery or charger.",
+        "That example starts on a supported 4S configuration. It is not a claim that a 4S pack alone turns a large high-power truck into a suitable first RC car. Match the eventual purchase to the manual’s 5000mAh, 50C minimum, connector arrangement and 158 × 48 × 70mm maximum tray envelope. Check lead routing, retention and the body as part of the fit. Allowance amounts should be replaced with actual compatible component quotes before checkout.",
+        "If you already own a matching 4S or paired-pack setup and a suitable charger, the reuse calculation can make the EXB much easier to justify. If you need all the equipment, compare that complete bill with the standard Kraton and another vehicle size. The included radio cells are counted as supplied. Extra packs, chargers for quicker turnaround and replacement wear items belong in a later ownership budget, separate from the first operating basket."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "alternatives",
+      "nav": "Other complete bashers",
+      "heading": "Compare installed EXB content with a simpler purchase",
+      "paragraphs": [
+        "The standard Kraton 6S V6 review is the obvious first comparison. It shares the broad 1/8 4WD monster-truggy purpose, while this EXB adds a specific set of chassis and assembly upgrades. Make a list of the installed EXB parts that matter to your driving before paying the premium. Planned use can justify the package, but a vague assumption that the more expensive truck is always the better fit cannot.",
+        "The Talion 6S V6 is another complete vehicle in the archive for someone drawn to a long, wide off-road format. Compare its actual body, tires and chassis specifications for the venue you have. A prepared dirt course, a bumpy open field and a ramp area ask different things of the same power class. Our reviews provide package and geometry information, with no shared track test that could establish a universal handling ranking.",
+        "The Traxxas Maxx takes a different vehicle shape and charging ecosystem into the comparison. It is worth considering if carrying dimensions and the style of monster truck appeal more than the EXB’s material specification. All three require careful completion and a suitable area. If the realistic driving venue is compact, read a smaller complete-truck review before choosing among large vehicles whose power and footprint you cannot regularly use."
+      ],
+      "sourceIndexes": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "verdict",
+      "nav": "The call",
+      "heading": "A purposeful premium for an experienced open-space basher",
+      "paragraphs": [
+        "The V6 EXB earns its score from identifiable installed equipment, a separate radio layout and a detailed mechanical service path. It is a credible package for an owner who already understands large LiPo-powered bashers and wants those upgrades together. The high first-purchase bill, large footprint and ongoing maintenance are substantial reservations. They are part of owning this exact truck, even if its black and red finish looks ready for anything.",
+        "I would buy it after settling on compatible drive power and identifying which EXB components make a difference to the planned use. I would also retain the factory build as a baseline before changing differential plates, oil or gearing. The manual supplies enough adjustments that an owner can easily change more than one variable at once. A deliberate first few sessions will tell you which adjustment has a real purpose on your route.",
+        "Choose ARA8708V6T1 for its complete installed EXB format, with the USD 1,129.99 planning basket in view. Compare the standard V6 if the extra material and assemblies do not solve a need you can name. Confirm the current S665 specifications if the conflicting torque labels affect your decision. Our recommendation is conditional on the buyer, equipment and venue, with every performance claim remaining attributable to its source."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Horizon Hobby · ARA8708V6T1 product, EXB features and US reference",
+      "url": "https://www.horizonhobby.com/product/1-8-kraton-6s-exb-4x4-rtr-brushless-speed-truck/ARA8708V6.html",
+      "kind": "Manufacturer exact-product documentation",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "ARRMA · ARA8708V6 multilingual instruction manual",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/Manuals/ARA8708V6_MANUAL_ML.pdf",
+      "kind": "Manufacturer operating requirements, service and exploded views",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "Greg Vogel, RC Driver · NEW Kraton 6S EXB, 11 March 2025",
+      "url": "https://www.rcdriver.com/new-arrma-kraton-6s-exb/",
+      "kind": "Independent exact-V6 feature and video; physical results remain the source’s",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "RC Car King · standard Kraton 6S V6",
+      "url": "https://rccarking.com/arrma/kraton-6s-v6/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "RC Car King · Talion 6S V6",
+      "url": "https://rccarking.com/arrma/talion-6s-exb-v6/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "RC Car King · Traxxas Maxx",
+      "url": "https://rccarking.com/traxxas/maxx/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-03"
+    }
+  ],
+  "status": "published",
+  "vehicleScope": "Complete RC car",
+  "reviewType": "Research-led specification review",
+  "handsOn": false,
+  "power": "Electric",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "publishedAt": "2026-12-03T14:01:19.998Z",
+  "updatedAt": "2026-12-03T14:01:19.998Z",
+  "author": {
+    "name": "The Garage Editor",
+    "role": "RC Car King editorial voice",
+    "note": "Original analysis of the documented exact vehicle package and buyer fit."
+  },
+  "amazon": {
+    "asin": "B0DXFBFYDG",
+    "marketplace": "www.amazon.com",
+    "sku": "ARA8708V6T1",
+    "apiSku": "ARA8708V6T1",
+    "detailPageUrl": "https://www.amazon.com/dp/B0DXFBFYDG?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+    "provider": "Amazon Creators API",
+    "verifiedAt": "2026-10-12T23:05:01.328Z",
+    "partnerTag": "coffeedant03-20",
+    "variant": "Black ARA8708V6T1 Kraton EXB V6 complete RTR",
+    "identityNote": "Archived identity from 2026-10-12T23:05:01.328Z: ARRMA, part ARA8708V6T1, model ARA8708V6. Official family SKU ARA8708V6T1; recorded title identifies the reviewed color. Reused without new API, current offer or availability verification."
+  },
+  "image": "reviews/kraton-1-20261203.jpg",
+  "imageCaption": "Official black ARA8708V6T1 Kraton EXB V6, the assembled radio-equipped truck.",
+  "imageAlt": "Official black ARA8708V6T1 Kraton EXB V6, the assembled radio-equipped truck.",
+  "imageCredit": {
+    "name": "ARRMA / Horizon Hobby",
+    "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw5c6beaab/Images/ARA/ARA8708V6_A1_98UASAYS.jpg",
+    "kind": "Official manufacturer photography"
+  },
+  "gallery": [
+    {
+      "image": "reviews/kraton-2-20261203.jpg",
+      "alt": "Official black and red Kraton EXB V6 product photograph.",
+      "caption": "Official black and red Kraton EXB V6 product photograph.",
+      "source": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dwf236493e/Images/ARA/ARA8708V6_A2_98UASAYS.jpg",
+      "creditName": "ARRMA / Horizon Hobby"
+    },
+    {
+      "image": "reviews/kraton-3-20261203.jpg",
+      "alt": "Official factory detail photograph of the Kraton EXB V6 assembly.",
+      "caption": "Official factory detail photograph of the Kraton EXB V6 assembly.",
+      "source": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw9c32e760/Images/ARA/ARA8708V6_A12_98UASAYS.jpg",
+      "creditName": "ARRMA / Horizon Hobby"
+    }
+  ],
+  "evidenceNote": "Research-led buying assessment using exact current factory documentation and attributable independent coverage. No physical testing, measured runtime, impact results or customer stars are claimed. Historical affiliate identity retains its original verification timestamp.",
+  "revisionNote": "First published 3 December 2026. Factory USD reference and planning allowances are dated separately from the archived affiliate identity."
+}

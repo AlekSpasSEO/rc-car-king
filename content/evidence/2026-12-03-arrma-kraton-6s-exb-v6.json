@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-03",
+  "createdAt": "2026-12-03T14:01:19.998Z",
+  "route": "arrma/kraton-6s-exb-v6/",
+  "sku": "ARA8708V6T1",
+  "coreWords": 2081,
+  "identity": {
+    "cache": "output/batch-traxxas-arrma/search-12.json",
+    "at": "2026-10-12T23:05:01.328Z",
+    "asin": "B0DXFBFYDG",
+    "brand": "ARRMA",
+    "part": "ARA8708V6T1",
+    "model": "ARA8708V6",
+    "title": "ARRMA 1:8 Kraton 6S EXB Ready to Run, Clipless Body, Basher Monster Truck RC Remote Controlled, Powerful and Stable with Brushless Motor, Battery and Charger Not Included, Black, ARA8708V6T1",
+    "detailPageUrl": "https://www.amazon.com/dp/B0DXFBFYDG?tag=coffeedant03-20&linkCode=osi&th=1&psc=1"
+  },
+  "sources": [
+    {
+      "name": "Horizon Hobby · ARA8708V6T1 product, EXB features and US reference",
+      "url": "https://www.horizonhobby.com/product/1-8-kraton-6s-exb-4x4-rtr-brushless-speed-truck/ARA8708V6.html",
+      "kind": "Manufacturer exact-product documentation",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "ARRMA · ARA8708V6 multilingual instruction manual",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/Manuals/ARA8708V6_MANUAL_ML.pdf",
+      "kind": "Manufacturer operating requirements, service and exploded views",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "Greg Vogel, RC Driver · NEW Kraton 6S EXB, 11 March 2025",
+      "url": "https://www.rcdriver.com/new-arrma-kraton-6s-exb/",
+      "kind": "Independent exact-V6 feature and video; physical results remain the source’s",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "RC Car King · standard Kraton 6S V6",
+      "url": "https://rccarking.com/arrma/kraton-6s-v6/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "RC Car King · Talion 6S V6",
+      "url": "https://rccarking.com/arrma/talion-6s-exb-v6/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "RC Car King · Traxxas Maxx",
+      "url": "https://rccarking.com/traxxas/maxx/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-03"
+    }
+  ],
+  "media": [
+    {
+      "key": "kraton-1",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw5c6beaab/Images/ARA/ARA8708V6_A1_98UASAYS.jpg",
+      "file": "public/assets/reviews/kraton-1-20261203.jpg",
+      "bytes": 191631,
+      "sha256": "2fe37e0860f624539de7c29b75aa36415208dd2cfad076895549c52199916a73"
+    },
+    {
+      "key": "kraton-2",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dwf236493e/Images/ARA/ARA8708V6_A2_98UASAYS.jpg",
+      "file": "public/assets/reviews/kraton-2-20261203.jpg",
+      "bytes": 163941,
+      "sha256": "855f7d35dfdf9f95ccdec0f87335b98d752ca959479135e8de3c13fada0b964b"
+    },
+    {
+      "key": "kraton-3",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw9c32e760/Images/ARA/ARA8708V6_A12_98UASAYS.jpg",
+      "file": "public/assets/reviews/kraton-3-20261203.jpg",
+      "bytes": 280395,
+      "sha256": "8e706622665cdd79f097a9d93ab9be3c5c3eb59672ef17ef21a2b4c461139445"
+    }
+  ],
+  "facts": {
+    "manual": "ARA8708V6",
+    "conflict": "S66520kg on product page versus18KG in manual; retain conflict.",
+    "identity": "SLT3/SR315 V6T1 RTR distinct from older AVC and roller packages.",
+    "limits": "5000mAh50C minimum;100C recommended;158x48x70mm max tray.",
+    "budget": "829.99+140single4S+140ACcharger+20care=1129.99USD; additions editorial allowances"
+  },
+  "commercial": "No API, credentials, probes or refresh used. Archived exact identities reused without new Amazon price, availability or discounts.",
+  "validation": {
+    "production": "Build and full checker passed,99reviews,26articles,142HTMLpages",
+    "preview": "Default GitHub profile build and checker passed",
+    "browser": [
+      {
+        "name": "kraton",
+        "view": "desktop",
+        "width": 1440,
+        "documentWidth": 1425,
+        "hero": true,
+        "gallery": 2,
+        "asin": "B0DXFBFYDG",
+        "tag": "coffeedant03-20",
+        "rel": "nofollow sponsored noopener noreferrer",
+        "price": "Check Amazon price"
+      },
+      {
+        "name": "kraton",
+        "view": "mobile",
+        "width": 390,
+        "documentWidth": 390,
+        "hero": true,
+        "gallery": 2,
+        "asin": "B0DXFBFYDG",
+        "tag": "coffeedant03-20",
+        "rel": "nofollow sponsored noopener noreferrer",
+        "price": "Check Amazon price"
+      }
+    ],
+    "visual": "Desktop1440x1000 and mobile390x844 product boxes visually inspected; official images, ratings, buy/skip fit and check-price fallback readable; FAQs expand."
+  }
+}
