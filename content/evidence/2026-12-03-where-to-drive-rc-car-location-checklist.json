@@ -1,0 +1,83 @@
+{
+  "article": "where-to-drive-rc-car-location-checklist",
+  "checked": "2026-12-03",
+  "calendarWeek": "2026-11-30/2026-12-06",
+  "coreWords": 1989,
+  "archiveIntent": "Assess the driving site before a session: access, visible usable space, surface/configuration fit, conditions, control checks and recovery. Separate from the grass guide, vehicle inspection checklist and compact-car buying list.",
+  "findings": [
+    {
+      "sku": "58234-8",
+      "sourceIndexes": [
+        0
+      ],
+      "verified": "Exact manual excludes public roads and crowded/congested use, requires safety margins and visibility, and limits supplied optional top-speed gearing to paved use. No general gearing change is prescribed."
+    },
+    {
+      "sku": "107154-1",
+      "sourceIndexes": [
+        1
+      ],
+      "verified": "R04 discusses visibility, higher-speed distance, space around the model, separate wet-use maintenance and battery suitability, TQ transmitter water limitation, and stopping a stuck motor. Exact manual PDF downloaded and read on this date for the review batch."
+    },
+    {
+      "sku": "ARA8708V6",
+      "sourceIndexes": [
+        2
+      ],
+      "verified": "English safety and wet-use sections require maintenance and exclude salt-water contact including water on salt-covered roads. No universal wet-operating permission or service procedure is inferred. Exact manual PDF downloaded and read on this date for the review batch."
+    },
+    {
+      "topic": "Independent context",
+      "sourceIndexes": [
+        3
+      ],
+      "verified": "RC Driver original episode description discusses considering surfaces and locations together. Only description-level context is cited; no unviewed video observations or tests are claimed."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Traxxas · Slash 58234-8 owner’s manual R00, pages 4, 17–18 and 22–23",
+      "url": "https://traxxas.com/media/productattach/C-58234-8/2/58234-8-om-en-r00.pdf",
+      "kind": "Manufacturer location precautions, radio checks and exact-model gearing conditions",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "Traxxas · Mini Maxx 107154-1 owner’s manual R04, pages 4, 17–18 and 21–22",
+      "url": "https://traxxas.com/media/productattach/C-107154-1/2/107154-1-OM-EN-R04.pdf",
+      "kind": "Manufacturer visibility, operating, wet-condition and recovery instructions",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "ARRMA · ARA8708V6 multilingual instruction manual, English safety and wet-condition sections",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/Manuals/ARA8708V6_MANUAL_ML.pdf",
+      "kind": "Manufacturer site precautions, salt-water exclusions and wet-condition maintenance",
+      "checked": "2026-12-03"
+    },
+    {
+      "name": "RC Driver · Where Can You Drive Your RC Car? Get Into RC episode 017",
+      "url": "https://www.youtube.com/watch?v=JVqXxLPkPR0",
+      "kind": "Independent publisher’s episode description, 22 September 2017; context on matching surfaces and locations",
+      "checked": "2026-12-03"
+    }
+  ],
+  "editorialDecisions": [
+    "Original non-buying numbered article; no product picks, ratings, direct buying links or prices.",
+    "Original accessible conceptual map and six-row quick comparison; no fabricated photography.",
+    "Current-week quota checked after main sync; no listicle exists for 30 November–6 December before this record.",
+    "Current production deployment matches main ada547efcddcaee781f8824fc76fc2211e6f2baa before new content."
+  ],
+  "verificationPlan": [
+    "Production and GitHub preview build/check",
+    "Desktop and mobile visual inspection",
+    "Exact commit successful Cloudflare deployment",
+    "Production and preview check:live for 2026-12-03"
+  ],
+  "validation": {
+    "checkedAt": "2026-12-03T14:22:30.164Z",
+    "production": "npm run build and npm run check passed; 99 reviews, 27 articles, 143 pages and 142 sitemap URLs",
+    "preview": "npm run build and npm run check passed with the preserved GitHub origin/base path",
+    "desktop": "1440 x 1000 inspected: heading, original diagram, six-row comparison, sources and expanded FAQ",
+    "mobile": "390 x 844 inspected: readable heading, diagram, table scroll region, expanded FAQ and source links; no page-level horizontal overflow",
+    "output": "Ignored output/listicle-2026-12-03 contains screenshots and measured browser QA"
+  }
+}

@@ -27,6 +27,7 @@ Current reviews cover complete cars and body-inclusive kits. Editorial ratings d
 ## Guides and listicles
 - [Guides](https://alekspasseo.github.io/rc-car-king/guides/)
 - [Listicles](https://alekspasseo.github.io/rc-car-king/listicles/)
+- [6 checks before choosing where to drive your RC car](https://alekspasseo.github.io/rc-car-king/listicles/where-to-drive-rc-car-location-checklist/): Choose an RC driving spot by checking access, space, surface, weather, control and recovery, with exact Mini Maxx, Slash and Kraton manual examples.
 - [How to steer an RC car when it comes back toward you](https://alekspasseo.github.io/rc-car-king/guides/rc-car-steering-toward-you-practice/): Learn to steer an RC car on return passes with slow, offset driving drills. Check direction, choose a clear practice lane and separate mistakes from faults.
 - [6 checks before you buy a used RC car](https://alekspasseo.github.io/rc-car-king/listicles/used-rc-car-inspection-checklist/): Buying a used RC car? Check the chassis, drivetrain, battery and radio, request a useful demo, and compare what it costs to get the exact car running.
 - [How to clean and dry an RC car after a wet run](https://alekspasseo.github.io/rc-car-king/guides/rc-car-after-wet-run/): Clean and dry an electric RC car after wet grass or mud. Check the manual, find trapped moisture, inspect bearings and know when the car needs service.
