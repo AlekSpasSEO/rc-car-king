@@ -1,0 +1,161 @@
+{
+  "review": "traxxas-maxx-slash",
+  "checked": "2026-12-04",
+  "coreWords": 2001,
+  "publishedAt": "2026-12-04T12:00:42.239Z",
+  "identity": {
+    "archivedSource": "output/batch-traxxas-arrma/search-5.json",
+    "provider": "Amazon Creators API",
+    "originalCheckedAt": "2026-10-12T23:04:32.232Z",
+    "asin": "B0DG5Z9N8P",
+    "brand": "Traxxas",
+    "part": "102076-4-BLUE",
+    "model": "102076-4",
+    "variant": "Blue 102076-4-BLUE complete Maxx Slash",
+    "note": "Archived Traxxas part 102076-4-BLUE and model 102076-4 match the current official blue variant and base model. Reused with the original verification timestamp; no current retail or offer claim."
+  },
+  "findings": [
+    "Exact blue 102076-4, 2000Kv sensorless VXL-6s shaft 4WD, 2090 servo, 674x363x245mm and 394mm wheelbase from current manufacturer.",
+    "R02 documents matched 2S/3S pairs, the supplied single-4S adapter, NiMH exclusion and Training Mode. Battery/charger/4 AAs extra.",
+    "Scale labels differ: current spec table 1/8, ProductGroup description 1/10, early RC Driver photo article 1/7. Internal-ratio label 11.38 differs from manual calculation factor 5.69; no calculated final ratio given.",
+    "USD 699.95 current manufacturer reference; USD 1,080.95 total uses explicitly labeled completion allowances."
+  ],
+  "sources": [
+    {
+      "name": "Traxxas · Maxx Slash 102076-4 current product, blue variant and US reference",
+      "url": "https://traxxas.com/maxx-slash-102076-4",
+      "kind": "Manufacturer product documentation",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "Traxxas · 102076-4 English owner’s manual R02",
+      "url": "https://traxxas.com/media/productattach/C-102076-4/2/102076-4-om-en-r02.pdf",
+      "kind": "Manufacturer exact operating and service instructions",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "Greg Vogel, RC Driver · Maxx Slash Photo Gallery, 4 March 2024",
+      "url": "https://www.rcdriver.com/traxxas-maxx-slash-photo-gallery/",
+      "kind": "Independent stock-platform photo coverage; no images republished",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "Greg Vogel, RC Driver · Ultimate Project Build, 5 August 2024",
+      "url": "https://www.rcdriver.com/traxxas-maxx-slash-ultimate-project-build/",
+      "kind": "Independent modified project; optional equipment separated from stock",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "RC Car King · Maxx complete vehicle",
+      "url": "https://rccarking.com/traxxas/maxx/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "RC Car King · Mojave 6S V3 complete vehicle",
+      "url": "https://rccarking.com/arrma/mojave-6s-v3/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "RC Car King · Slash XL-5",
+      "url": "https://rccarking.com/traxxas/slash-2wd-xl-5/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "RC Car King · choosing a driving location",
+      "url": "https://rccarking.com/listicles/where-to-drive-rc-car-location-checklist/",
+      "kind": "Related site-selection checklist",
+      "checked": "2026-12-04"
+    }
+  ],
+  "manuals": [
+    {
+      "file": "maxx-manual.pdf",
+      "sha256": "6f6d14e47c8593056a4e92b0a754ce06469f5899b6b5763e1a3b3b3702117737"
+    }
+  ],
+  "media": [
+    {
+      "key": "maxx",
+      "url": "https://traxxas.com/media/catalog/product/1/0/102076-4-maxxslash-3qtr-front-blue_53699775.jpg",
+      "alt": "Official blue Maxx Slash 102076-4 viewed from the front quarter.",
+      "image": "reviews/maxx-1-20261204.jpg",
+      "bytes": 280001,
+      "checked": "2026-12-04",
+      "sha256": "70e2431bc18d4ee8a000e5f867d63b2501771291805e5cf61f83636abd65ee61"
+    },
+    {
+      "key": "maxx",
+      "url": "https://traxxas.com/media/catalog/product/1/0/102076-4-maxxslash-side-blue_53699776.jpg",
+      "alt": "Official side view of the blue Maxx Slash short-course body.",
+      "image": "reviews/maxx-2-20261204.jpg",
+      "bytes": 184125,
+      "checked": "2026-12-04",
+      "sha256": "58e907357ec82108419a22cf1ff9632a30f56c3fc409db69b590df65041fb41f"
+    },
+    {
+      "key": "maxx",
+      "url": "https://traxxas.com/media/catalog/product/1/0/102076-4-maxxslash-chassis-3qtr-front_53699778.jpg",
+      "alt": "Official Maxx Slash chassis photograph with its body removed.",
+      "image": "reviews/maxx-3-20261204.jpg",
+      "bytes": 245951,
+      "checked": "2026-12-04",
+      "sha256": "b07e6e38a45f66ba1cd9fd10cfadb70f81b4639b32fa1eb269d9e3a93454a543"
+    }
+  ],
+  "publicationChecks": {
+    "beforeWriting": "Main matched successful production3249f85e6506d0fc9cb1804442fdfd30f32f175b; today0 reviews; only three slots used",
+    "api": "No credentials opened and no API/offer refresh call; historical exact identities reused under the shared eligibility gate",
+    "required": [
+      "Production/preview build and check",
+      "Desktop/mobile review and image inspection",
+      "Matching successful Cloudflare commit",
+      "Production/preview check:live for2026-12-04"
+    ]
+  },
+  "validation": {
+    "checkedAt": "2026-12-04T12:03:27.542Z",
+    "production": "npm run build and npm run check passed:102 reviews,28 articles,147 pages,146 sitemap URLs",
+    "preview": "npm run build and npm run check passed under the preserved GitHub preview profile",
+    "browser": [
+      {
+        "viewport": "desktop",
+        "width": 1440,
+        "scrollWidth": 1425,
+        "officialImages": 3,
+        "quickSpecs": 6,
+        "scoreCategories": 5,
+        "visibleFaqs": 6,
+        "affiliateAsin": "B0DG5Z9N8P",
+        "priceFallback": "Check Amazon price",
+        "table": {
+          "client": 848,
+          "full": 848,
+          "left": 0,
+          "focusable": true
+        }
+      },
+      {
+        "viewport": "mobile",
+        "width": 390,
+        "scrollWidth": 390,
+        "officialImages": 3,
+        "quickSpecs": 6,
+        "scoreCategories": 5,
+        "visibleFaqs": 6,
+        "affiliateAsin": "B0DG5Z9N8P",
+        "priceFallback": "Check Amazon price",
+        "table": {
+          "client": 348,
+          "full": 530,
+          "left": 182,
+          "focusable": true
+        }
+      }
+    ],
+    "visual": "Desktop product boxes and official photos inspected; mobile purchase boxes, budget prose and expanded FAQ inspected. No page-level overflow.",
+    "api": "No Amazon credentials, token, catalog or refresh operations performed; exact archived item identities retained."
+  }
+}

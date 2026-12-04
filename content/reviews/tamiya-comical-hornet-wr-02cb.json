@@ -1,0 +1,528 @@
+{
+  "brand": "Tamiya",
+  "brandSlug": "tamiya",
+  "model": "Comical Hornet WR-02CB",
+  "modelSlug": "comical-hornet-wr-02cb",
+  "sku": "58666",
+  "status": "published",
+  "vehicleScope": "Complete RC car",
+  "reviewType": "Research-led specification review",
+  "handsOn": false,
+  "power": "Electric",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "The Garage Editor",
+    "role": "RC Car King editorial voice",
+    "note": "Original analysis of the exact documented vehicle and completion package. Independent driving belongs to the named publication; this is not a physical test."
+  },
+  "evidenceNote": "Research-led buying assessment grounded in exact manufacturer documentation, attributable independent context and dated reference costs. No measured speed, runtime, crash results or customer stars are claimed. The affiliate identity is reused from its original archived API record; current seller, availability and offers have not been reverified.",
+  "revisionNote": "First published 4 December 2026. Static USD references and editorial planning allowances are distinguished from live offers.",
+  "type": "Wheelie buggy",
+  "use": "Bashing",
+  "terrain": [
+    "Smooth open pavement",
+    "Clear compact dirt",
+    "Modest off-road surfaces"
+  ],
+  "motor": "Brushed",
+  "drive": "RWD",
+  "scale": "1/10 · stylized proportions",
+  "format": "Body-inclusive assembly kit",
+  "skill": "Beginner builder with patient body-finishing and radio setup",
+  "title": "Tamiya Comical Hornet review: build the WR-02CB for character",
+  "dek": "Kit 58666 pairs a preassembled 540 gearbox with long-arm independent suspension, oil dampers and a body you finish. Budget the radio, servo and round-case pack.",
+  "seo": {
+    "title": "Tamiya Comical Hornet 58666 Review | RC Car King",
+    "description": "Comical Hornet 58666 assessed as a complete WR-02CB body-inclusive kit: 540 motor, CVA shocks, wheelie bar, battery fit, regional ESC caveat and startup budget."
+  },
+  "price": {
+    "amount": 253,
+    "currency": "USD",
+    "basis": "Tamiya USA published MSRP reference for 58666; not its separate sale-price field",
+    "source": "https://www.tamiyausa.com/shop/-road-buggies/rc-comical-hornet/",
+    "checked": "2026-12-04"
+  },
+  "overview": "A characterful wheelie buggy for a builder who wants suspension assembly, body finishing and simple rear-drive mechanics. The short chassis and bubble tires define its purpose; racing pace and a finished RTR package belong to other choices.",
+  "purchaseNote": "USD 504 illustrative US-MSRP-based completion basket; add a separate ESC allowance if the actual regional kit omits one.",
+  "verdict": "Choose it for the build and the deliberately exaggerated character",
+  "verdictText": "Comical Hornet 58666 suits a builder who wants a supplied body, an approachable preassembled transmission and a playful short-wheelbase buggy. Confirm the actual ESC package, round-case battery fit and finishing supplies before comparing its cost with an RTR.",
+  "pros": [
+    "Supplied Hornet-inspired polycarbonate body, wing and driver",
+    "540 motor and gearbox preassembled in WR-02CB package",
+    "Four independent suspension corners with CVA oil dampers",
+    "Adjustable wheelie-bar arrangement and distinctive two-piece wheels"
+  ],
+  "cons": [
+    "Radio, servo, compatible battery/charger and paint remain separate",
+    "US ESC inclusion differs from generic chassis-manual inventory",
+    "Round-case stick pack required; square packs do not fit",
+    "Plastic bushings and stylized proportions should suit the buyer’s purpose"
+  ],
+  "bestFor": [
+    "A first or relaxed second body-inclusive RC kit",
+    "Builders who enjoy a driver figure and classic Hornet graphics",
+    "Playful rear-drive sessions on proportionate open ground"
+  ],
+  "avoidIf": [
+    "You want a completed body and installed radio today",
+    "You are selecting a conventional competition buggy",
+    "You plan around an unverified square hardcase pack"
+  ],
+  "quickSpecs": [
+    [
+      "Exact kit",
+      "58666 · Comical Hornet"
+    ],
+    [
+      "Chassis / drive",
+      "WR-02CB / rear-wheel drive"
+    ],
+    [
+      "Motor",
+      "540 brushed; preassembled gearbox"
+    ],
+    [
+      "Suspension",
+      "Independent double wishbone / CVA oil"
+    ],
+    [
+      "Size / wheelbase",
+      "356 × 244 × 191mm / 170mm"
+    ],
+    [
+      "Completion",
+      "Radio, servo, round pack, charger and paint"
+    ]
+  ],
+  "specs": [
+    [
+      "Exact kit",
+      "58666 · Comical Hornet"
+    ],
+    [
+      "Chassis / drive",
+      "WR-02CB / rear-wheel drive"
+    ],
+    [
+      "Motor",
+      "540 brushed; preassembled gearbox"
+    ],
+    [
+      "Suspension",
+      "Independent double wishbone / CVA oil"
+    ],
+    [
+      "Size / wheelbase",
+      "356 × 244 × 191mm / 170mm"
+    ],
+    [
+      "Completion",
+      "Radio, servo, round pack, charger and paint"
+    ],
+    [
+      "Body",
+      "Hornet-inspired polycarbonate shell and rear wing"
+    ],
+    [
+      "Wheels / tires",
+      "Two-piece orange/white wheels; bubble tires"
+    ],
+    [
+      "Front tires",
+      "46mm wide / 95mm diameter; rib pattern"
+    ],
+    [
+      "Rear tires",
+      "56mm wide / 98mm diameter; round block"
+    ],
+    [
+      "Chassis material",
+      "ABS monocoque"
+    ],
+    [
+      "Differential",
+      "Three-bevel gear differential"
+    ],
+    [
+      "Stock reduction",
+      "18.3:1; chassis manual stock 18T pinion"
+    ],
+    [
+      "Damping",
+      "CVA Mini oil-filled units"
+    ],
+    [
+      "Bearings",
+      "Stock plastic bushings"
+    ],
+    [
+      "Wheelie bar",
+      "Supplied; documented alternate mounting arrangement"
+    ],
+    [
+      "Manufacturer weight",
+      "Approx. 1270g excluding RC gear and battery, Japanese specification"
+    ],
+    [
+      "US ESC listing",
+      "TBLE-02S listed; confirm actual box/region before purchasing"
+    ],
+    [
+      "Battery fit",
+      "7.2V round-case stick pack; square case excluded by Tamiya USA"
+    ],
+    [
+      "Finish",
+      "PS polycarbonate paint for shell; appropriate plastic paint for detail parts"
+    ]
+  ],
+  "rating": {
+    "audience": "A patient beginner or returning builder seeking a playful body-inclusive kit",
+    "disclosure": "Research-led editorial buying assessment with five equally weighted categories. Scores judge documented equipment and buyer fit; they are not measured performance results or customer ratings.",
+    "dimensions": [
+      {
+        "label": "Build approach",
+        "score": 8.5,
+        "reason": "The supplied preassembled motor/gearbox reduces one early assembly task."
+      },
+      {
+        "label": "Chassis equipment",
+        "score": 8,
+        "reason": "Independent suspension and CVA dampers offer a concrete assembly and setup project."
+      },
+      {
+        "label": "Character and finish",
+        "score": 9,
+        "reason": "Body, wing, driver and two-piece wheels deliver a distinctive complete build."
+      },
+      {
+        "label": "Purchase clarity",
+        "score": 7,
+        "reason": "Round-pack fit and the regional ESC inventory need explicit confirmation."
+      },
+      {
+        "label": "Purpose-fit value",
+        "score": 8,
+        "reason": "The USD 504 MSRP-based example suits a build-focused buyer more than a cheapest-first-run comparison."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is the Comical Hornet the original Hornet chassis?",
+      "answer": "No. Kit 58666 uses WR-02CB with independent double-wishbone suspension. The original Hornet and Hornet EVO are separate products."
+    },
+    {
+      "question": "Does 58666 include a body?",
+      "answer": "Yes. The exact product includes a Hornet-inspired polycarbonate body and rear wing, plus a driver figure and markings. The generic WR-02CB chassis manual’s body-separate note is not the 58666 box inventory."
+    },
+    {
+      "question": "Is an ESC included?",
+      "answer": "Tamiya USA lists a TBLE-02S in its 58666 specification; the shared chassis manual labels the ESC separately. Confirm the actual regional box contents and installed controller’s instructions before budgeting."
+    },
+    {
+      "question": "Will a square hardcase battery fit?",
+      "answer": "Tamiya USA specifically requires a round-type stick pack and says square-shaped packs will not fit. Connector compatibility alone is insufficient."
+    },
+    {
+      "question": "Do I build the gearbox?",
+      "answer": "The WR-02CB package provides the gearbox with 540 motor attached. The manual still includes transmission service drawings for later work."
+    },
+    {
+      "question": "Are the wheels green?",
+      "answer": "Tamiya USA has a green-wheel sentence in shared descriptive copy, but its exact 58666 bullet and Japanese product photos show orange and white. This review uses the Hornet-specific orange/white specification."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Tamiya USA · 58666 exact kit, US ESC inventory and MSRP",
+      "url": "https://www.tamiyausa.com/shop/-road-buggies/rc-comical-hornet/",
+      "kind": "Manufacturer exact regional product documentation",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "Tamiya Japan · 58666 original dimensions, stock hardware and official photos",
+      "url": "https://www.tamiya.com/japan/products/58666/index.html",
+      "kind": "Manufacturer exact kit specifications",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "Tamiya · WR-02CB chassis manual linked from the 58666 US product",
+      "url": "https://www.tamiyausa.com/media/files/wr02cbml-1069-f783.pdf",
+      "kind": "Manufacturer assembly and service drawings; shared chassis inventory distinguished",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "Tamiya · Comical Hornet 58666 body supplement",
+      "url": "https://cdn.simba-dickie-group.de/downloads/300058666/300058666_Comical_Hornet_Beiblatt.pdf",
+      "kind": "Manufacturer exact body finishing and mounting instructions",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "RC Driver via TamiyaBlog · Fun Buggy Blitz, 19 March 2019",
+      "url": "https://tamiyablog.com/2019/03/fun-buggy-blitz-tamiya-wr-02cb-comical-hornet-grasshopper-with-options-video-review-by-rc-driver/",
+      "kind": "Independent episode description; optioned Grasshopper separated from stock Hornet",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "RC Car King · original Hornet complete kit",
+      "url": "https://rccarking.com/tamiya/hornet/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "RC Car King · Hornet EVO 58742",
+      "url": "https://rccarking.com/tamiya/hornet-evo-58742/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "RC Car King · Lunch Box complete kit",
+      "url": "https://rccarking.com/tamiya/lunch-box-2005/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "nav": "The brief",
+      "heading": "A Hornet-inspired build with its own chassis identity",
+      "paragraphs": [
+        "Choose Comical Hornet 58666 when the build, the driver figure and the exaggerated proportions are a large part of the appeal. The WR-02CB puts a short-wheelbase rear-drive buggy under a Hornet-inspired shell, with large rounded tires and a wheelie bar. It is an assembly project that produces a complete-looking character vehicle. The kit suits a patient beginner or returning hobbyist who wants to finish a body and learn the mechanical layout. Someone wanting to open a box and immediately drive a fully installed radio system should compare a completed RTR package first.",
+        "This is neither the original Hornet chassis nor Hornet EVO under different paint. The WR-02CB uses independent double-wishbone suspension at all four corners and CVA oil dampers, with a preassembled transmission supplied to simplify one stage of the build. Its published 170mm wheelbase is deliberately short relative to its 356mm overall length. That proportion belongs to the character of the vehicle. We have not driven it or measured its wheelie behavior. The assessment below explains what the documented design gives a builder, what still needs purchasing and where it differs from a conventional buggy project."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "package",
+      "nav": "Kit inventory",
+      "heading": "The body is supplied; the radio installation is your project",
+      "paragraphs": [
+        "Tamiya’s exact 58666 product pages identify a Hornet-inspired polycarbonate body, rear wing, stickers, driver figure, two-piece wheels, tires and the WR-02CB chassis components. The 540 brushed motor arrives attached to the preassembled gearbox. The supplied shell still needs trimming, painting and detailing, so the finished manufacturer photographs show the result of that work rather than an out-of-box painted model. Keep this complete kit identity separate from the generic chassis manual’s note about a separately required body. The Hornet-specific supplement and product inventory settle what the 58666 body-inclusive package contains.",
+        "The regional electronics inventory needs equal care. Tamiya USA lists a TBLE-02S ESC in its 58666 specification, while the shared chassis manual treats speed control as separately supplied equipment. A standard two-channel radio, steering servo, compatible drive battery and charger still need planning. Confirm the actual box contents with the seller before relying on the US ESC entry, and follow the instructions for the controller actually received. An old product description does not establish every later regional pack-in change. Our completion example therefore states its US-listed-ESC assumption and retains a separate conditional allowance if that assumption does not match the sale."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "drivetrain",
+      "nav": "Motor and transmission",
+      "heading": "The preassembled gearbox makes the early build more approachable",
+      "paragraphs": [
+        "The WR-02CB’s preassembled gearbox and attached 540 motor remove one detailed transmission assembly task from the first build. You still assemble and install the rest of the car under the manual, and should check that each completed stage moves as intended before proceeding. The rear wheels are driven through a three-bevel gear differential. That is a straightforward rear-drive layout with a different purpose from a crawler’s locked axles. Its ease of understanding is part of the appeal for a builder who wants to see how the car works without beginning with an entirely unassembled transmission.",
+        "Tamiya publishes an 18.3:1 stock reduction, and the linked chassis manual’s service page identifies the standard 18-tooth pinion and an alternative 20-tooth arrangement. Those are model-specific assembly positions, not an invitation to pick a motor or battery by a speed calculation. The gearbox service drawings remain useful even though the unit arrives built. Keep the stock motor and gear arrangement while learning the completed car, then identify a concrete reason before changing it. The original package uses plastic bushings according to the US specification. That is an ownership feature to understand, rather than proof that a full upgrade basket is necessary before the first run."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "controls",
+      "nav": "Your radio installation",
+      "heading": "Choose equipment that fits the WR-02CB installation space",
+      "paragraphs": [
+        "The kit gives the builder responsibility for choosing and installing the radio equipment. The chassis manual recommends a standard servo and small receiver and ESC, with drawings showing the servo’s required physical envelope. Read those dimensions and the mounting arrangement before buying a servo on torque figures alone. The layout has to accommodate the horn, linkage movement and wiring as well as the servo case. A large receiver or a bundle of excess wire can turn an apparently compatible electronics purchase into an awkward installation under this compact body.",
+        "Follow the chosen transmitter, receiver and ESC instructions together with the chassis assembly sequence. Servo centering before horn installation matters because the remaining mechanical geometry is built around that position. The supplied kit does not establish a gyro or adjustable driving-assistance system, so do not budget one as a required first-run component. The US-listed TBLE-02S is also not evidence that every aftermarket motor or battery chemistry is permitted. Our example remains with the supplied 540 and a manufacturer-specified round-case 7.2V pack. Any change needs the exact installed controller’s current limits and the vehicle’s physical fit checked separately."
+      ],
+      "sourceIndexes": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "steering",
+      "nav": "Suspension and wheels",
+      "heading": "Oil dampers and long arms are a real part of the build",
+      "paragraphs": [
+        "The Comical Hornet combines long suspension arms with oil-filled CVA Mini dampers and several mounting positions. Building those four corners is a meaningful introduction to links, pivot movement and damper assembly. It also distinguishes this kit from the original Hornet’s rear suspension arrangement. Use the supplied oil and assembly instructions as the baseline, then compare like corners before changing anything. A corner that binds should be investigated as an assembly problem before it becomes a reason to choose another spring or oil. This review offers no measured damping result or preferred race setup.",
+        "The orange and white wheels use a two-piece construction, with rib-pattern front bubble tires and round-block rears. Tamiya’s Japanese figures list 95mm front and 98mm rear diameter, making the exaggerated tire shape a significant part of the finished look. The front rib pattern and rear block pattern serve different positions; keep the manual’s assembly orientation straight. One shared sentence on the US page describes green wheels, but the Hornet-specific bullet and exact product photographs show orange and white. We follow those exact 58666 references and preserve the conflict instead of quietly giving the Hornet another kit’s colors."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "terrain",
+      "nav": "Driving purpose",
+      "heading": "Plan playful open-ground use around the short wheelbase",
+      "paragraphs": [
+        "Tamiya’s intent is apparent in the wheelie bar, rounded tires and compact wheelbase. A clear paved patch or modest compact-dirt area is a plausible place to learn the finished car, keeping the surface and available room proportionate to it. The rear wheelie-bar arrangement can be changed under the instructions, but we have no measured recommendation for a preferred angle. Begin with the documented baseline and controlled acceleration. A wheelie-oriented layout remains an RC vehicle that needs room for steering, braking and recovery, rather than a reason to choose a crowded pavement.",
+        "RC Driver’s 2019 episode featured the Comical Hornet and an optioned Comical Grasshopper. Its description and feature timeline establish relevant independent coverage of 58666, while its driving and modified Grasshopper remain the publication’s own work. We do not borrow a handling score from that video. The useful editorial comparison is between a character build and a conventional buggy: if regular club racing, precise tuning or a particular class is your goal, ask the club about suitable complete kits before purchasing. The Comical Hornet is most persuasive when its distinctive build and playful shape are the reason you want it.",
+        "Also read the weight basis before comparing this kit with an assembled truck. Tamiya Japan’s approximately 1270g figure excludes the radio equipment and drive battery, so it is not the ready-to-drive weight of your finished build. Your chosen servo, controller, pack and finishing work complete that object. Use the actual assembled car when deciding on storage support and carrying arrangements. Leave room for the rear wing, driver and wheelie bar instead of judging fit from the short wheelbase alone. This is a practical reason to check the full 356 × 244 × 191mm published envelope and the finished accessories together. That distinction also keeps comparisons with quoted RTR weights honest."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        4
+      ]
+    },
+    {
+      "id": "body",
+      "nav": "Body and care",
+      "heading": "Finish the shell and hard details as separate materials",
+      "paragraphs": [
+        "The Hornet supplement provides the trimming, mounting and painting instructions for this particular shell and wing. The outer shape is polycarbonate, while the driver and other hard details require their appropriate separate finishing approach. Tamiya lists PS-5 Black for the shell; follow the paint and supplement instructions for preparation and application. Allocate a deliberate work session for that stage rather than treating it as a last-minute obstacle to driving. The finished graphics and driver are a large part of what makes this kit attractive, and are worth planning before the chassis is complete.",
+        "Take care with body holes and clearances under the exact supplement. A generic WR-02 body is not automatically interchangeable: the Hornet sheet explicitly identifies its WR-02CB fit and excludes several other WR-02 variants. That is a useful reminder that a common family name can hide different mounting and body arrangements. Keep the body supplement with the chassis manual for later service. The standard maintenance routine also needs access to bushings, wheel retention, suspension pivots and the rear transmission. Body finishing is a separate skill, but it should leave the completed vehicle straightforward to inspect and maintain."
+      ],
+      "sourceIndexes": [
+        0,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "cost",
+      "nav": "Complete budget",
+      "heading": "A USD 504 MSRP-based example for a genuinely new builder",
+      "paragraphs": [
+        "Tamiya USA showed a USD 253.00 MSRP for 58666 when checked on 4 December 2026. We use that labeled manufacturer reference rather than its separate sale-price field. Our illustration adds USD 80 for a two-channel radio/receiver, USD 25 for a suitable servo, USD 30 for a round-case 7.2V pack, USD 60 for compatible charging, USD 20 for finishing supplies, USD 30 for basic tools and USD 6 for transmitter cells. That totals USD 504 before tax and delivery. Completion figures are editorial allowances, and actual compatible quotes may change the comparison.",
+        "The example assumes the US-listed ESC is supplied. If the actual regional box omits it, add an illustrative USD 40 controller allowance and verify the chosen unit’s fit and limits, giving a conditional USD 544 basket. Builders who already own suitable tools, radio equipment or charging can replace those allowances with the items they will reuse. Tamiya’s explicit battery-fit restriction remains essential: use a round-type stick pack, because square-shaped packs do not fit this compartment. An existing connector or suitable voltage alone cannot make the wrong battery case fit. Do that inventory before deciding that the kit’s vehicle reference is the whole purchase."
+      ],
+      "sourceIndexes": [
+        0,
+        2
+      ],
+      "table": {
+        "caption": "Illustrative USD completion basket · 4 December 2026 · US-listed ESC assumed",
+        "columns": [
+          "Item",
+          "Basis",
+          "USD"
+        ],
+        "rows": [
+          [
+            "58666 kit",
+            "Checked Tamiya USA MSRP",
+            "253.00"
+          ],
+          [
+            "Radio and receiver",
+            "Editorial allowance",
+            "80.00"
+          ],
+          [
+            "Steering servo",
+            "Editorial allowance; physical fit required",
+            "25.00"
+          ],
+          [
+            "Round-case 7.2V pack",
+            "Editorial allowance",
+            "30.00"
+          ],
+          [
+            "Compatible charging",
+            "Editorial allowance",
+            "60.00"
+          ],
+          [
+            "Finishing supplies",
+            "Editorial allowance",
+            "20.00"
+          ],
+          [
+            "Basic tools",
+            "Editorial allowance",
+            "30.00"
+          ],
+          [
+            "Transmitter cells",
+            "Editorial allowance",
+            "6.00"
+          ],
+          [
+            "Planning total",
+            "Before tax/delivery",
+            "504.00"
+          ],
+          [
+            "If regional kit omits ESC",
+            "Conditional additional allowance",
+            "40.00"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternatives",
+      "nav": "Other complete kits",
+      "heading": "Three different ways to pursue a classic-looking project",
+      "paragraphs": [
+        "The original Hornet is the natural comparison for someone whose real goal is the familiar low buggy silhouette and original-style rear-drive layout. Its own kit review explains that package and the equipment still required. Hornet EVO offers another route to a Hornet-themed build, with a different revised chassis and suspension brief. Choose among them by the mechanism and finished proportions you want to assemble. The Comical kit’s preassembled transmission, bubble tires and 170mm wheelbase should be positive reasons for the choice rather than surprises discovered after ordering a Hornet name.",
+        "Tamiya’s Lunch Box is another complete body-inclusive kit for a buyer drawn to wheelie-oriented character rather than a conventional racing buggy. It brings its own body material, chassis and completion decisions, so compare complete baskets on the same basis. If the building and finishing stages sound like costs to avoid rather than activities to enjoy, step outside the kit shortlist and consider a finished RTR. The strongest value in 58666 is the combination of its mechanical build and deliberately stylized result. Paying for a kit and immediately outsourcing every interesting stage would change that value argument."
+      ],
+      "sourceIndexes": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "verdict",
+      "nav": "The call",
+      "heading": "The character and the assembly process justify the shortlist",
+      "paragraphs": [
+        "Comical Hornet 58666 has a clear identity as a body-inclusive WR-02CB project: supplied 540 transmission unit, independent suspension, oil dampers, two-piece wheels and a Hornet-inspired body to finish. Our editorial categories reward the approachable starting point and the complete visual character. Purchase clarity scores lower because the actual ESC inventory and round-pack fit require explicit checks. We are evaluating the documented package for a patient builder. There is no implied lap test, wheelie-distance measurement or long-term reliability score behind the number.",
+        "I would choose it for someone who will enjoy identifying the suspension components, assembling the dampers and finishing the driver as much as driving the completed model. Confirm the regional contents, plan the compatible round pack and reserve time for the exact body supplement. Keep the stock motor and transmission while learning what the vehicle does on its usual ground. Choose a different complete car if a race-class requirement or immediate out-of-box running defines the purchase. For the right builder, the Comical Hornet’s exaggerated appearance is supported by a specific, understandable chassis rather than being only a name and a shell."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "image": "reviews/hornet-2-20261204.jpg",
+  "imageAlt": "Official Tamiya Comical Hornet 58666 shown assembled and painted; body and kit require finishing.",
+  "imageCaption": "Official Tamiya Comical Hornet 58666 shown assembled and painted; body and kit require finishing.",
+  "imageCredit": {
+    "name": "Tamiya",
+    "url": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/5/58666/58666_4c1.jpg",
+    "kind": "Official manufacturer photography"
+  },
+  "gallery": [
+    {
+      "image": "reviews/hornet-3-20261204.jpg",
+      "alt": "Official rear-quarter view of the assembled and painted Comical Hornet; finishing is part of the kit project.",
+      "caption": "Official rear-quarter view of the assembled and painted Comical Hornet; finishing is part of the kit project.",
+      "source": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/5/58666/58666_4c2.jpg",
+      "creditName": "Tamiya"
+    },
+    {
+      "image": "reviews/hornet-1-20261204.jpg",
+      "alt": "Official Tamiya promotional scene of the finished Comical Hornet; this is manufacturer imagery, not our driving demonstration.",
+      "caption": "Official Tamiya promotional scene of the finished Comical Hornet; this is manufacturer imagery, not our driving demonstration.",
+      "source": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/5/58666/58666_1.jpg",
+      "creditName": "Tamiya"
+    }
+  ],
+  "amazon": {
+    "asin": "B07NBVXW6J",
+    "marketplace": "www.amazon.com",
+    "sku": "58666",
+    "apiSku": "TAM58666",
+    "detailPageUrl": "https://www.amazon.com/dp/B07NBVXW6J?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+    "provider": "Amazon Creators API",
+    "verifiedAt": "2026-10-12T23:04:54.492Z",
+    "partnerTag": "coffeedant03-20",
+    "variant": "58666 Comical Hornet WR-02CB body-inclusive assembly kit",
+    "identityNote": "Archived TAMIYA part/model TAM58666 identifies manufacturer kit58666 with WR-02CB and Hornet body. TAM is the recorded distributor-style prefix, not another model. US-listed ESC inclusion is distinguished from regional box confirmation; original verification date retained with no current retail claim."
+  },
+  "updatedAt": "2026-12-04T12:00:42.239Z",
+  "publishedAt": "2026-12-04T12:00:42.239Z"
+}

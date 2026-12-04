@@ -1,0 +1,166 @@
+{
+  "review": "arrma-gorgon-grom-4x4",
+  "checked": "2026-12-04",
+  "coreWords": 2004,
+  "publishedAt": "2026-12-04T12:00:42.239Z",
+  "identity": {
+    "archivedSource": "output/batch-traxxas-arrma/search-14.json",
+    "provider": "Amazon Creators API",
+    "originalCheckedAt": "2026-10-12T23:05:08.940Z",
+    "asin": "B0FY3WRQWY",
+    "brand": "ARRMA",
+    "part": "ARA2130T2",
+    "model": "ARA2130T2",
+    "variant": "Original red ARA2130T2 Gorgon GROM 4X4 brushed RTR package",
+    "note": "Archived exact ARRMA part/model ARA2130T2 identifies the original red Gorgon GROM. The current ARA2130 family page features Freedom Flyer; original documents and photos establish this reviewed package. No newer package, fresh API verification, current seller or availability is claimed."
+  },
+  "findings": [
+    "Original manual page 12 lists ARA2130T1/T2/T3, 380 28T ARA390305 motor, SLT2, SPMXSE2625RX, SX110, 1400mAh 2S IC2 pack, Mini USB-C charger/cable and 4 AAs.",
+    "Page 13 visually inspected: compatible mains USB power adapter not supplied, recommended 20W+ QC2.0/3.0 input and warning against computer/laptop USB ports. Page 19 2S LiPo input and combined electronics; page 20 SLT2 controls.",
+    "Original tech pack visually inspected: 13T/61T standard gears and indexed chart, enclosed drivetrain and exact original parts.",
+    "Current manufacturer family redirects to Freedom Flyer, retaining original Gorgon manual/tech pack. No FF hardware transferred. Eds RC original red vehicle provides labeled USD169.99 reference and dimensions; startup USD214.99 uses estimates.",
+    "Independent RC Driver episode description features green T1. Only launch/package context attributed; no physical results copied to red T2."
+  ],
+  "sources": [
+    {
+      "name": "ARRMA · original ARA2130 Gorgon GROM multilingual manual",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw2d61c4b8/Manuals/ARA2130_MANUAL_ML.pdf",
+      "kind": "Manufacturer original package and operating instructions",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "ARRMA · original ARA2130 technical pack",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw70df9a26/Manuals/ARA2130_TECH_PACK.pdf",
+      "kind": "Manufacturer original exploded views and motor-position chart",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "Eds RC · original red ARA2130T2 vehicle and USD reference",
+      "url": "https://www.edsrc.com/products/1-16-gorgon-grom-4x4-rtr-brushed-monster-truck-red",
+      "kind": "Independent first-party hobby retailer; labeled price and dimensions reference",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "Horizon Hobby · current ARA2130 family page and retained original documents",
+      "url": "https://www.horizonhobby.com/product/arrma-1-16-freedom-flyer-grom-4x4-rtr-brushed-monster-truck-battery-and-charger-included/ARA2130.html",
+      "kind": "Manufacturer family-page identity change; newer hardware not transferred",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "RC Driver · Wish Granted! New Arrma Gorgon Grom, 30 September 2025",
+      "url": "https://www.youtube.com/watch?v=T0yXVBJ18A0",
+      "kind": "Independent episode description; green T1 featured, no driving results adopted",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "RC Car King · Quake GROM complete vehicle",
+      "url": "https://rccarking.com/arrma/quake-grom-4x4/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "RC Car King · Typhon GROM MEGA",
+      "url": "https://rccarking.com/arrma/typhon-grom-mega-380/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "RC Car King · Mini Maxx BL-2s",
+      "url": "https://rccarking.com/traxxas/mini-maxx-bl-2s/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-04"
+    }
+  ],
+  "manuals": [
+    {
+      "file": "gorgon-manual.pdf",
+      "sha256": "12fb39c8ef817114dfa59712ed030b5fcd9eee6e1f71f28fb3412bbf576d8d7c"
+    },
+    {
+      "file": "gorgon-tech.pdf",
+      "sha256": "3e0c797eb4227cf37fe7d30516bde947ba221e6f1781bfb3da5c707967b9c274"
+    }
+  ],
+  "media": [
+    {
+      "key": "gorgon",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/Images/ARA/ARA2130T2_A0_DAWDCFI2.jpg",
+      "alt": "Official red ARRMA Gorgon GROM ARA2130T2 product photograph.",
+      "image": "reviews/gorgon-1-20261204.jpg",
+      "bytes": 391708,
+      "checked": "2026-12-04",
+      "sha256": "80269d507c4a4daf6b0cef81f1be92b95d9c26e913e64aaeaca5443d049aa4ba"
+    },
+    {
+      "key": "gorgon",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/Images/ARA/ARA2130T2_A9_DAWDCFI2.jpg",
+      "alt": "Official side view of the original red Gorgon GROM ARA2130T2.",
+      "image": "reviews/gorgon-2-20261204.jpg",
+      "bytes": 321826,
+      "checked": "2026-12-04",
+      "sha256": "a40fc64d2478811588a44d3f4ca0951407994df9edfd3394751f97765b252f32"
+    },
+    {
+      "key": "gorgon",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/Images/ARA/ARA2130T2_A6_DAWDCFI2.jpg",
+      "alt": "Official rear-quarter view of the original red Gorgon GROM ARA2130T2.",
+      "image": "reviews/gorgon-3-20261204.jpg",
+      "bytes": 334503,
+      "checked": "2026-12-04",
+      "sha256": "3a891f89cfb93cdb7dadc3ac98c09a47e8409eea36a657938b18c7ca3d425445"
+    }
+  ],
+  "publicationChecks": {
+    "beforeWriting": "Main matched successful production3249f85e6506d0fc9cb1804442fdfd30f32f175b; today0 reviews; only three slots used",
+    "api": "No credentials opened and no API/offer refresh call; historical exact identities reused under the shared eligibility gate",
+    "required": [
+      "Production/preview build and check",
+      "Desktop/mobile review and image inspection",
+      "Matching successful Cloudflare commit",
+      "Production/preview check:live for2026-12-04"
+    ]
+  },
+  "validation": {
+    "checkedAt": "2026-12-04T12:03:27.545Z",
+    "production": "npm run build and npm run check passed:102 reviews,28 articles,147 pages,146 sitemap URLs",
+    "preview": "npm run build and npm run check passed under the preserved GitHub preview profile",
+    "browser": [
+      {
+        "viewport": "desktop",
+        "width": 1440,
+        "scrollWidth": 1425,
+        "officialImages": 3,
+        "quickSpecs": 6,
+        "scoreCategories": 5,
+        "visibleFaqs": 6,
+        "affiliateAsin": "B0FY3WRQWY",
+        "priceFallback": "Check Amazon price",
+        "table": {
+          "client": 848,
+          "full": 848,
+          "left": 0,
+          "focusable": true
+        }
+      },
+      {
+        "viewport": "mobile",
+        "width": 390,
+        "scrollWidth": 390,
+        "officialImages": 3,
+        "quickSpecs": 6,
+        "scoreCategories": 5,
+        "visibleFaqs": 6,
+        "affiliateAsin": "B0FY3WRQWY",
+        "priceFallback": "Check Amazon price",
+        "table": {
+          "client": 348,
+          "full": 530,
+          "left": 182,
+          "focusable": true
+        }
+      }
+    ],
+    "visual": "Desktop product boxes and official photos inspected; mobile purchase boxes, budget prose and expanded FAQ inspected. No page-level overflow.",
+    "api": "No Amazon credentials, token, catalog or refresh operations performed; exact archived item identities retained."
+  }
+}

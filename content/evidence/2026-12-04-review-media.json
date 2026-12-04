@@ -1,0 +1,104 @@
+{
+  "checked": "2026-12-04",
+  "images": [
+    {
+      "key": "maxx",
+      "url": "https://traxxas.com/media/catalog/product/1/0/102076-4-maxxslash-3qtr-front-blue_53699775.jpg",
+      "alt": "Official blue Maxx Slash 102076-4 viewed from the front quarter.",
+      "image": "reviews/maxx-1-20261204.jpg",
+      "bytes": 280001,
+      "checked": "2026-12-04",
+      "sha256": "70e2431bc18d4ee8a000e5f867d63b2501771291805e5cf61f83636abd65ee61",
+      "review": "traxxas-maxx-slash",
+      "credit": "Traxxas"
+    },
+    {
+      "key": "maxx",
+      "url": "https://traxxas.com/media/catalog/product/1/0/102076-4-maxxslash-side-blue_53699776.jpg",
+      "alt": "Official side view of the blue Maxx Slash short-course body.",
+      "image": "reviews/maxx-2-20261204.jpg",
+      "bytes": 184125,
+      "checked": "2026-12-04",
+      "sha256": "58e907357ec82108419a22cf1ff9632a30f56c3fc409db69b590df65041fb41f",
+      "review": "traxxas-maxx-slash",
+      "credit": "Traxxas"
+    },
+    {
+      "key": "maxx",
+      "url": "https://traxxas.com/media/catalog/product/1/0/102076-4-maxxslash-chassis-3qtr-front_53699778.jpg",
+      "alt": "Official Maxx Slash chassis photograph with its body removed.",
+      "image": "reviews/maxx-3-20261204.jpg",
+      "bytes": 245951,
+      "checked": "2026-12-04",
+      "sha256": "b07e6e38a45f66ba1cd9fd10cfadb70f81b4639b32fa1eb269d9e3a93454a543",
+      "review": "traxxas-maxx-slash",
+      "credit": "Traxxas"
+    },
+    {
+      "key": "gorgon",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/Images/ARA/ARA2130T2_A0_DAWDCFI2.jpg",
+      "alt": "Official red ARRMA Gorgon GROM ARA2130T2 product photograph.",
+      "image": "reviews/gorgon-1-20261204.jpg",
+      "bytes": 391708,
+      "checked": "2026-12-04",
+      "sha256": "80269d507c4a4daf6b0cef81f1be92b95d9c26e913e64aaeaca5443d049aa4ba",
+      "review": "arrma-gorgon-grom-4x4",
+      "credit": "ARRMA / Horizon Hobby"
+    },
+    {
+      "key": "gorgon",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/Images/ARA/ARA2130T2_A9_DAWDCFI2.jpg",
+      "alt": "Official side view of the original red Gorgon GROM ARA2130T2.",
+      "image": "reviews/gorgon-2-20261204.jpg",
+      "bytes": 321826,
+      "checked": "2026-12-04",
+      "sha256": "a40fc64d2478811588a44d3f4ca0951407994df9edfd3394751f97765b252f32",
+      "review": "arrma-gorgon-grom-4x4",
+      "credit": "ARRMA / Horizon Hobby"
+    },
+    {
+      "key": "gorgon",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/Images/ARA/ARA2130T2_A6_DAWDCFI2.jpg",
+      "alt": "Official rear-quarter view of the original red Gorgon GROM ARA2130T2.",
+      "image": "reviews/gorgon-3-20261204.jpg",
+      "bytes": 334503,
+      "checked": "2026-12-04",
+      "sha256": "3a891f89cfb93cdb7dadc3ac98c09a47e8409eea36a657938b18c7ca3d425445",
+      "review": "arrma-gorgon-grom-4x4",
+      "credit": "ARRMA / Horizon Hobby"
+    },
+    {
+      "key": "hornet",
+      "url": "https://d7z22c0gz59ng.cloudfront.net/japan_contents/img/usr/item/5/58666/58666_1.jpg",
+      "alt": "Official Tamiya Comical Hornet 58666 shown assembled and painted.",
+      "image": "reviews/hornet-1-20261204.jpg",
+      "bytes": 195822,
+      "checked": "2026-12-04",
+      "sha256": "95dbd1ebfb76116ece24ce705a6eb14c1b9bd45851fdffe626d7053fcbcc9140",
+      "review": "tamiya-comical-hornet-wr-02cb",
+      "credit": "Tamiya"
+    },
+    {
+      "key": "hornet",
+      "url": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/5/58666/58666_4c1.jpg",
+      "alt": "Official detail view of the finished Comical Hornet body and wheels.",
+      "image": "reviews/hornet-2-20261204.jpg",
+      "bytes": 167658,
+      "checked": "2026-12-04",
+      "sha256": "9a242d667fb487aa727f71d75e1f8a551fbc5807a2fd78d8e84ab1e951fbae07",
+      "review": "tamiya-comical-hornet-wr-02cb",
+      "credit": "Tamiya"
+    },
+    {
+      "key": "hornet",
+      "url": "https://d7z22c0gz59ng.cloudfront.net/cms/img/usr/item/5/58666/58666_4c2.jpg",
+      "alt": "Official Comical Hornet rear-quarter detail view.",
+      "image": "reviews/hornet-3-20261204.jpg",
+      "bytes": 160260,
+      "checked": "2026-12-04",
+      "sha256": "e338bd40e1c4e6885bf1cad535d0aaea238149a376ee37a1bab208ffcea1c61d",
+      "review": "tamiya-comical-hornet-wr-02cb",
+      "credit": "Tamiya"
+    }
+  ]
+}

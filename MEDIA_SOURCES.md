@@ -168,3 +168,7 @@ The [media manifest](content/evidence/2026-11-13-review-media.json) credits the 
 ## 3 December 2026 review batch
 
 Blue Mini Maxx 107154-1, brown F-150 High Trail 92046-4 and black Kraton EXB V6 ARA8708V6T1 each use three official manufacturer photographs. Exact Traxxas/Horizon URLs and SHA-256 hashes are recorded in their dated content/evidence records. These are documented exact variants. No community imagery is used.
+
+## 4 December 2026 review batch
+
+The [dated media manifest](content/evidence/2026-12-04-review-media.json) credits nine official photographs for blue Maxx Slash102076-4, original red Gorgon GROM ARA2130T2 and Comical Hornet58666. Gorgon images come directly from Horizon original-image URLs and match the original manual rather than the later Freedom Flyer. Tamiya captions identify the assembled/painted kit and the promotional scene. No community photos or invented demonstrations are used.

@@ -1,0 +1,499 @@
+{
+  "brand": "Traxxas",
+  "brandSlug": "traxxas",
+  "model": "Maxx Slash",
+  "modelSlug": "maxx-slash",
+  "sku": "102076-4",
+  "status": "published",
+  "vehicleScope": "Complete RC car",
+  "reviewType": "Research-led specification review",
+  "handsOn": false,
+  "power": "Electric",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "The Garage Editor",
+    "role": "RC Car King editorial voice",
+    "note": "Original analysis of the exact documented vehicle and completion package. Independent driving belongs to the named publication; this is not a physical test."
+  },
+  "evidenceNote": "Research-led buying assessment grounded in exact manufacturer documentation, attributable independent context and dated reference costs. No measured speed, runtime, crash results or customer stars are claimed. The affiliate identity is reused from its original archived API record; current seller, availability and offers have not been reverified.",
+  "revisionNote": "First published 4 December 2026. Static USD references and editorial planning allowances are distinguished from live offers.",
+  "type": "Short-course truck",
+  "use": "Bashing",
+  "terrain": [
+    "Open packed dirt",
+    "Appropriate rough off-road areas",
+    "Clear paved areas"
+  ],
+  "motor": "Brushless",
+  "drive": "4WD",
+  "scale": "1/8 · manufacturer specification table",
+  "format": "Assembled RTR · battery and charger separate",
+  "skill": "Experienced outdoor basher with space for a 674mm truck",
+  "title": "Traxxas Maxx Slash review: size the truck and the power budget",
+  "dek": "Blue 102076-4 combines a 2000Kv 6S-capable system, belted tires and Maxx-style modular construction. The full purchase goes well beyond the truck.",
+  "seo": {
+    "title": "Traxxas Maxx Slash Review: 102076-4 | RC Car King",
+    "description": "Blue Maxx Slash 102076-4 assessed by its 2000Kv power system, 674mm size, TSM, belted tires, separate power equipment and full startup planning."
+  },
+  "price": {
+    "amount": 699.95,
+    "currency": "USD",
+    "basis": "Traxxas US manufacturer vehicle reference · blue 102076-4",
+    "source": "https://traxxas.com/maxx-slash-102076-4",
+    "checked": "2026-12-04"
+  },
+  "overview": "A large recreational short-course truck for an owner who already understands powerful electric RC. Its low chassis, belted tires and service layout are attractive; carrying space and a complete charging basket decide the purchase.",
+  "purchaseNote": "Illustrative USD 1,080.95 first-run basket before tax/delivery; completion figures are editorial allowances.",
+  "verdict": "Buy the big short-course format with a complete power plan",
+  "verdictText": "Choose blue 102076-4 for a large independent-suspension short-course basher with documented modular access and adjustable assistance. Compare smaller trucks when storage, running space or the separate battery/charger spend is the limiting factor.",
+  "pros": [
+    "2000Kv brushless motor with VXL-6s and documented 4S/6S routes",
+    "5.3-inch belted Maxx SC tires and keyed 17mm hexes",
+    "Painted clipless reinforced body and accessible battery door",
+    "TQi radio, TSM and documented Training Mode"
+  ],
+  "cons": [
+    "Drive batteries, compatible charger and four AA cells extra",
+    "674mm length and 4.69kg published weight demand space",
+    "Bluetooth module is optional despite Link-enabled radio",
+    "Scale and ratio labels vary across source descriptions"
+  ],
+  "bestFor": [
+    "Experienced drivers wanting large short-course recreational use",
+    "Owners who will budget a matched battery/charger system",
+    "A buyer prioritizing modular service and reinforced body mounting"
+  ],
+  "avoidIf": [
+    "Your regular route suits only a compact 1/10 truck",
+    "You need the drive battery and charger in the box",
+    "You are buying for a club class without checking its rules"
+  ],
+  "quickSpecs": [
+    [
+      "Exact variant",
+      "102076-4-BLUE · painted blue"
+    ],
+    [
+      "Power system",
+      "Velineon 2000Kv / VXL-6s"
+    ],
+    [
+      "Drivetrain",
+      "Shaft 4WD / torque-biasing center drive"
+    ],
+    [
+      "Size",
+      "674 × 363 × 245mm"
+    ],
+    [
+      "Wheelbase / weight",
+      "394mm / 4.69kg published"
+    ],
+    [
+      "Completion",
+      "LiPo system, charger and 4 AAs extra"
+    ]
+  ],
+  "specs": [
+    [
+      "Exact variant",
+      "102076-4-BLUE · painted blue"
+    ],
+    [
+      "Power system",
+      "Velineon 2000Kv / VXL-6s"
+    ],
+    [
+      "Drivetrain",
+      "Shaft 4WD / torque-biasing center drive"
+    ],
+    [
+      "Size",
+      "674 × 363 × 245mm"
+    ],
+    [
+      "Wheelbase / weight",
+      "394mm / 4.69kg published"
+    ],
+    [
+      "Completion",
+      "LiPo system, charger and 4 AAs extra"
+    ],
+    [
+      "Scale caveat",
+      "Manufacturer spec table 1/8; some other descriptions differ"
+    ],
+    [
+      "Battery arrangements",
+      "Two identical 2S or 3S LiPos; documented single 4S route"
+    ],
+    [
+      "Battery bay",
+      "181 × 56 × 45mm published"
+    ],
+    [
+      "Battery connectors",
+      "Traxxas High-Current iD; single-4S adapter supplied"
+    ],
+    [
+      "Motor type",
+      "Four-pole sensorless brushless"
+    ],
+    [
+      "Steering servo",
+      "2090 digital high-torque"
+    ],
+    [
+      "Radio",
+      "TQi 2-channel / 6533 TSM receiver"
+    ],
+    [
+      "Dampers",
+      "Threaded aluminum-body GT-Maxx"
+    ],
+    [
+      "Tires",
+      "5.3-inch belted Maxx SC"
+    ],
+    [
+      "Wheel hex",
+      "Keyed 17mm"
+    ],
+    [
+      "Body",
+      "Painted clipless shell with internal reinforcement"
+    ],
+    [
+      "Chemistry",
+      "LiPo only; NiMH prohibited by exact manual"
+    ],
+    [
+      "Speed claim",
+      "70+mph requires two 3S packs and optional gearing; not tested here"
+    ]
+  ],
+  "rating": {
+    "audience": "An experienced owner wanting a large recreational short-course truck",
+    "disclosure": "Research-led editorial buying assessment with five equally weighted categories. Scores judge documented equipment and buyer fit; they are not measured performance results or customer ratings.",
+    "dimensions": [
+      {
+        "label": "Mechanical specification",
+        "score": 9,
+        "reason": "Belted tires, steel gearing, torque-biasing center drive and modular construction are documented."
+      },
+      {
+        "label": "Control options",
+        "score": 8.5,
+        "reason": "TSM and Training Mode help adjust the stock controls; Bluetooth costs extra."
+      },
+      {
+        "label": "Service access",
+        "score": 8.5,
+        "reason": "Clipless shell, battery door and modular drawings support routine inspection."
+      },
+      {
+        "label": "Completion package",
+        "score": 6.5,
+        "reason": "The assembled truck still needs a substantial separate power and charging purchase."
+      },
+      {
+        "label": "Purpose-fit value",
+        "score": 8,
+        "reason": "Strong fit for the large-short-course brief when the full basket and space are acceptable."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Does it include batteries or a charger?",
+      "answer": "No. The blue 102076-4 is an assembled vehicle with radio. Budget the approved LiPo arrangement, compatible balance charger and four AA cells."
+    },
+    {
+      "question": "Can it use NiMH?",
+      "answer": "No. The exact R02 manual prohibits NiMH in this vehicle."
+    },
+    {
+      "question": "Can I run one battery?",
+      "answer": "The manual documents a single 4S LiPo arrangement using the supplied adapter. Follow its exact wiring and battery-fit instructions; do not improvise a bypass."
+    },
+    {
+      "question": "Is Bluetooth included?",
+      "answer": "The TQi radio is Link-enabled, but the product page lists the 6511 wireless module separately."
+    },
+    {
+      "question": "Is the advertised 70+mph a stock measurement?",
+      "answer": "No. Traxxas attaches that claim to two 3S LiPo batteries and optional gearing. We have not measured its speed."
+    },
+    {
+      "question": "Is this a 1/7, 1/8 or 1/10 truck?",
+      "answer": "The current manufacturer specification table says 1/8, while other text and independent coverage use different labels. The useful fit figures are 674mm length, 363mm width and 394mm wheelbase."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Traxxas · Maxx Slash 102076-4 current product, blue variant and US reference",
+      "url": "https://traxxas.com/maxx-slash-102076-4",
+      "kind": "Manufacturer product documentation",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "Traxxas · 102076-4 English owner’s manual R02",
+      "url": "https://traxxas.com/media/productattach/C-102076-4/2/102076-4-om-en-r02.pdf",
+      "kind": "Manufacturer exact operating and service instructions",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "Greg Vogel, RC Driver · Maxx Slash Photo Gallery, 4 March 2024",
+      "url": "https://www.rcdriver.com/traxxas-maxx-slash-photo-gallery/",
+      "kind": "Independent stock-platform photo coverage; no images republished",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "Greg Vogel, RC Driver · Ultimate Project Build, 5 August 2024",
+      "url": "https://www.rcdriver.com/traxxas-maxx-slash-ultimate-project-build/",
+      "kind": "Independent modified project; optional equipment separated from stock",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "RC Car King · Maxx complete vehicle",
+      "url": "https://rccarking.com/traxxas/maxx/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "RC Car King · Mojave 6S V3 complete vehicle",
+      "url": "https://rccarking.com/arrma/mojave-6s-v3/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "RC Car King · Slash XL-5",
+      "url": "https://rccarking.com/traxxas/slash-2wd-xl-5/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "RC Car King · choosing a driving location",
+      "url": "https://rccarking.com/listicles/where-to-drive-rc-car-location-checklist/",
+      "kind": "Related site-selection checklist",
+      "checked": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "nav": "The brief",
+      "heading": "A large short-course truck with a whole-system purchase",
+      "paragraphs": [
+        "The Maxx Slash is a strong candidate for an experienced driver who wants a substantial short-course body over an independent-suspension recreational truck. Its attraction is the complete combination: a long low chassis, belted tires, brushless power and a reinforced clipless shell. Start with where you will carry and drive it. At 674mm long and 363mm wide, the blue 102076-4 is a significant object before you connect a battery. A place that worked for a small Slash may offer too little clear room for the exercise you have in mind.",
+        "Our recommendation favors an owner willing to keep the original configuration long enough to understand it. Greg Vogel’s RC Driver photo gallery provides an independent look at the stock platform, while his later Ultimate project adds numerous optional components. Those are different evidence sets. The upgrades in that project are not the contents of this box, and their appearance is not evidence that the original parts require replacement. This review judges the documented stock vehicle, the equipment still needed to operate it and the service work an owner should be prepared to undertake."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "package",
+      "nav": "In the box",
+      "heading": "The finished blue truck is supplied; its power basket is separate",
+      "paragraphs": [
+        "Traxxas lists an assembled Maxx Slash with Velineon 2000Kv motor, VXL-6s controller, TQi radio, quick-start guide, maintenance tools and a jumper adapter for documented single-4S use. The painted body is already finished, and the tires are mounted. Drive batteries, their balance charger and four alkaline AA transmitter cells are separate purchases. That distinction matters when comparing a truck-only price with a smaller package that already includes a pack and USB charger. The USD 699.95 manufacturer reference is a vehicle figure rather than a complete first-session total.",
+        "The R02 manual documents two identical 2S or 3S LiPo packs, or its specified single-4S arrangement. It explicitly excludes NiMH. Decide which approved route you will use before selecting a charger, then check the actual pack dimensions, leads and retention against the published 181 × 56 × 45mm battery-bay figure and the manual. The supplied single-4S adapter has a specific purpose; it does not authorize an improvised battery bypass. Reusing an existing charging system can reduce spending, but only when its chemistry, cell count, connector arrangement and operating instructions match the chosen packs."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "drivetrain",
+      "nav": "Power and drive",
+      "heading": "Separate the center drive, gear mesh and tires in your buying decision",
+      "paragraphs": [
+        "The four-pole sensorless 2000Kv motor sends power through shaft-driven 4WD. Traxxas identifies steel pinion and spur gears, a torque-biasing center drive in an aluminum housing, a Cush Drive and sealed silicone-filled differentials. These details describe how the drivetrain is arranged; they are not a measured promise about traction or impact survival. The central drive can accommodate differences in axle demand, while the Cush Drive handles another part of the driveline’s shock-management job. Keep the correct exploded view beside you before treating either assembly as a conventional slipper adjustment.",
+        "The motor cradle supports the motor along its length and provides documented positioning for gear mesh. Use the exact chart if a gear is changed, including all operating restrictions. An indexed location answers spacing for a listed combination; it does not approve that combination for every surface. The headline 70+mph claim also requires two 3S LiPos and optional gearing, so it should not stand in for a stock driving measurement. I would leave that conversion outside the first purchase and find out whether the standard setup suits the available ground before adding a more demanding operating brief.",
+        "There is also a ratio-label conflict worth preserving. The current product table labels 11.38:1 as internal, while R02’s gearing formula multiplies the spur-to-pinion reduction by 5.69. Those labels are not interchangeable inputs for a final-drive calculation, and the page does not resolve the difference. We therefore omit a calculated final-drive figure. Use the exact model’s fit chart and operating restrictions for service decisions, and ask Traxxas to clarify the convention before using either number in a theoretical speed calculation."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "controls",
+      "nav": "Radio and ESC",
+      "heading": "TSM, Training Mode and optional app hardware do different jobs",
+      "paragraphs": [
+        "The TQi two-channel transmitter and 6533 receiver provide the stock radio route, including TSM assistance. The current feature list describes adjustable steering and throttle percentages, response sensitivity and endpoints. That gives an experienced owner control over how inputs are delivered, but settings still need to respect the actual steering mechanism and operating area. TSM is a steering-assistance feature; selecting its level does not establish a stopping distance or make a congested location suitable. Start with a clear plan for the route and learn the stock controls before making several changes at once.",
+        "R02 documents Sport, Race and Training profiles on the VXL-6s. Training provides 50% forward and reverse with full braking, while Race omits reverse. Read the selection procedure directly instead of relying on a remembered button sequence from another controller. The ESC also distinguishes voltage, current and temperature protection through its indicators, so unexpected reduced power deserves diagnosis. Link-enabled does not mean that Bluetooth is included: the product page lists the 6511 wireless module separately. A phone, module and optional telemetry hardware belong in a later feature budget unless they serve a specific need you already have."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "steering",
+      "nav": "Suspension and steering",
+      "heading": "Check the geometry and service layout before selecting upgrades",
+      "paragraphs": [
+        "The manufacturer lists the 2090 digital steering servo, heavy-duty bellcranks, double-shear suspension mounting and fixed camber/toe links. Large steering torque figures are equipment specifications rather than evidence of steering precision on a particular surface. The fixed links simplify the stock geometry but offer a different adjustment path from threaded racing turnbuckles. Before ordering an alternative linkage or servo, identify the exact mounting, horn, power requirements and travel. The existing hardware deserves a baseline inspection and controlled driving assessment rather than an automatic replacement prompted by an unrelated project build.",
+        "GT-Maxx dampers use threaded aluminum bodies and adjustable upper spring retainers. Threaded adjustment is useful for setting the vehicle’s stance under its intended load; changing preload does not turn a spring into a different spring rate. Keep the matched battery arrangement in mind when assessing ride height. The supplied 5.3-inch belted Maxx SC tires use keyed 17mm wheel mounting, and their reinforcement is intended to limit expansion. Neither the hex size alone nor the word belted establishes that another wheel and tire combination will fit. Check diameter, offset, clearance and the additional drivetrain demand before making that separate compatibility decision."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "terrain",
+      "nav": "Where it fits",
+      "heading": "The useful dimensions matter more than the scale label",
+      "paragraphs": [
+        "The current manufacturer specification table calls the Maxx Slash 1/8, another description on the same page uses 1/10, and RC Driver’s early gallery labels it 1/7. We retain the specification table’s nominal label and flag the conflict. For a buyer, the measured dimensions published by Traxxas are more useful: 674mm length, 394mm wheelbase, 39mm center clearance and 4.69kg listed vehicle weight. Compare those figures with your car boot, carrying arrangement and driving route. A familiar Slash name does not establish that your old bag, shelf or course will accommodate this version.",
+        "Open packed dirt or appropriate rough ground gives the large short-course format a plausible purpose, provided the route remains visible and clear. Long grass, a blocked driveline or repeated starts under heavy load create another operating demand; optional high-speed gearing has its own hard-surface limits. Walk the site first and allow space around the entire route, including its turns and recovery access. Our driving-location checklist explains that decision in more detail. We have no braking-distance, lap-time or crash-test result for the Maxx Slash, so the recommendation rests on suitable space and documented configuration rather than a performance claim."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        7
+      ]
+    },
+    {
+      "id": "body",
+      "nav": "Body and upkeep",
+      "heading": "Treat the reinforced shell and modular chassis as service features",
+      "paragraphs": [
+        "The blue painted shell attaches without conventional body clips and includes internal reinforcement, molded support and airflow openings. Traxxas also identifies nerf-bar side support and energy-absorbing bumpers. These are worthwhile features to inspect because the body spans a long truck and needs to remain supported at its mounting points. They do not make the shell disposable or immune to cracking. Check the latches, supports and any damaged edges during ordinary post-run inspection, especially if the body no longer seats as it did before. A loose mounting problem deserves attention before another outing.",
+        "The modular low-center chassis and protected driveline provide a documented route into the vehicle for service. Good access reduces the inconvenience of an inspection, but it does not remove the job: check wheel retention, drivetrain freedom and the exact manual’s maintenance schedule. Wet use brings separate preparation and aftercare, with battery and transmitter restrictions still applicable. I would plan a clean, dry first session so that the stock vehicle’s assembly and controls can be assessed without adding a wet-cleaning job. Keep service notes tied to 102076-4 rather than borrowing procedures solely because another Traxxas carries the Maxx name."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "cost",
+      "nav": "Startup budget",
+      "heading": "Use USD 1,080.95 as an illustrative complete planning basket",
+      "paragraphs": [
+        "On 4 December 2026, the current Traxxas US vehicle page showed a USD 699.95 reference for the blue Maxx Slash. Our example adds USD 200 for two suitable matched 3S packs, USD 150 for an appropriate dual balance-charging arrangement, USD 6 for transmitter AAs and USD 25 for battery-care provisions. The resulting USD 1,080.95 is an editorial planning total before tax and delivery. Every addition is an allowance rather than a checked live offer. Obtain actual compatible-product quotes before deciding whether this is the right complete purchase.",
+        "The example uses the documented dual-3S route to make the full-power completion requirement visible, not to prescribe a first run at maximum output. A supported single-4S setup produces a different basket; calculate it from the actual pack and charger you will use. Owners with verified compatible equipment can replace allowances with their reusable items. Leave a second vehicle battery set, Bluetooth module, lighting and project-build upgrades outside the minimum comparison. Those purchases may be enjoyable later, but they should not obscure whether the original truck, required power system and space to use it are affordable together.",
+        "With a two-pack arrangement, the charger purchase also determines how you prepare both packs for a session. A compatible single-output charger and a suitable dual-output unit create different workflows, even if their headline cell-count ratings agree. Price the inputs, leads and power supply actually required by the chosen charger. Keep the pair identified and follow the pack manufacturer’s handling instructions. A partially reusable collection of unmatched packs is not the same starting position as owning the identical approved pair described by this vehicle manual."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "table": {
+        "caption": "Illustrative USD startup basket · 4 December 2026 · before tax/delivery",
+        "columns": [
+          "Item",
+          "Basis",
+          "USD"
+        ],
+        "rows": [
+          [
+            "Blue Maxx Slash",
+            "Checked Traxxas vehicle reference",
+            "699.95"
+          ],
+          [
+            "Two matched approved 3S packs",
+            "Editorial allowance; actual fit/quote required",
+            "200.00"
+          ],
+          [
+            "Compatible dual charging arrangement",
+            "Editorial allowance including required charging inputs",
+            "150.00"
+          ],
+          [
+            "Four AA cells",
+            "Editorial allowance",
+            "6.00"
+          ],
+          [
+            "Battery-care provisions",
+            "Editorial allowance",
+            "25.00"
+          ],
+          [
+            "Planning total",
+            "Illustration, not a live bundle offer",
+            "1,080.95"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternatives",
+      "nav": "Other complete cars",
+      "heading": "Compare the driving format before comparing optional metal parts",
+      "paragraphs": [
+        "The Traxxas Maxx is the useful alternative when you like the modular family but prefer a monster-truck stance and a different battery brief. Its review covers its own dimensions and completion requirements. Choose between those formats by the ground and body style you want to use regularly. The Maxx Slash’s wider enclosed short-course silhouette may be exactly the appeal, while another owner may find a monster shell easier to carry or inspect. Neither preference requires building a speculative upgrade list before choosing the complete vehicle.",
+        "ARRMA’s Mojave 6S V3 supplies another large complete desert-truck comparison, with its own electronics, driveline and body-access arrangements. Read the exact review rather than transferring a test from the Mojave EXB or another generation. If the main constraint is total spending or running area, the Slash 2WD XL-5 belongs on a different-sized shortlist. It offers a simpler, smaller short-course ownership route with its own supplied-equipment details. The sensible choice can therefore be another complete truck at a different scale of commitment, rather than a cheaper component for the Maxx Slash."
+      ],
+      "sourceIndexes": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "verdict",
+      "nav": "The call",
+      "heading": "A persuasive large truck when the complete commitment fits",
+      "paragraphs": [
+        "The Maxx Slash earns its place through identifiable stock features: low modular construction, reinforced clipless body mounting, belted tires, TQi controls and a substantial brushless drivetrain. Our category scores reward that equipment for an experienced recreational short-course buyer. The completion score is lower because the required power purchase remains separate, and the radio’s app hardware also needs clarification. This is a transparent editorial judgment about the package. It is not a claim that the truck handles better, runs longer or survives a particular jump compared with any rival.",
+        "I would buy blue 102076-4 after measuring the carrying space, choosing an approved battery arrangement and obtaining the complete first-run quote. Begin with the standard gearing and the documented reduced-output controls, then learn what the usual route asks of the vehicle. Choose a smaller complete car when those practical checks expose the limitation. If the large short-course format is precisely what you want, the Maxx Slash offers enough documented hardware and service structure to justify a serious look without assuming that it needs an Ultimate-style parts conversion on day one."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "image": "reviews/maxx-1-20261204.jpg",
+  "imageAlt": "Official blue Maxx Slash 102076-4 viewed from the front quarter.",
+  "imageCaption": "Official blue Maxx Slash 102076-4 viewed from the front quarter.",
+  "imageCredit": {
+    "name": "Traxxas",
+    "url": "https://traxxas.com/media/catalog/product/1/0/102076-4-maxxslash-3qtr-front-blue_53699775.jpg",
+    "kind": "Official manufacturer photography"
+  },
+  "gallery": [
+    {
+      "image": "reviews/maxx-2-20261204.jpg",
+      "alt": "Official side view of the blue Maxx Slash short-course body.",
+      "caption": "Official side view of the blue Maxx Slash short-course body.",
+      "source": "https://traxxas.com/media/catalog/product/1/0/102076-4-maxxslash-side-blue_53699776.jpg",
+      "creditName": "Traxxas"
+    },
+    {
+      "image": "reviews/maxx-3-20261204.jpg",
+      "alt": "Official Maxx Slash chassis photograph with its body removed.",
+      "caption": "Official Maxx Slash chassis photograph with its body removed.",
+      "source": "https://traxxas.com/media/catalog/product/1/0/102076-4-maxxslash-chassis-3qtr-front_53699778.jpg",
+      "creditName": "Traxxas"
+    }
+  ],
+  "amazon": {
+    "asin": "B0DG5Z9N8P",
+    "marketplace": "www.amazon.com",
+    "sku": "102076-4",
+    "apiSku": "102076-4-BLUE",
+    "detailPageUrl": "https://www.amazon.com/dp/B0DG5Z9N8P?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+    "provider": "Amazon Creators API",
+    "verifiedAt": "2026-10-12T23:04:32.232Z",
+    "partnerTag": "coffeedant03-20",
+    "variant": "Blue 102076-4-BLUE complete Maxx Slash",
+    "identityNote": "Archived Traxxas part 102076-4-BLUE and model 102076-4 match the current official blue variant and base model. Reused with the original verification timestamp; no current retail or offer claim."
+  },
+  "updatedAt": "2026-12-04T12:00:42.239Z",
+  "publishedAt": "2026-12-04T12:00:42.239Z"
+}

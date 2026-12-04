@@ -16,8 +16,8 @@ Current reviews cover complete cars and body-inclusive kits. Editorial ratings d
 
 ## Brand archives
 - [ARRMA](https://alekspasseo.github.io/rc-car-king/arrma/)
-- [Traxxas](https://alekspasseo.github.io/rc-car-king/traxxas/)
 - [Tamiya](https://alekspasseo.github.io/rc-car-king/tamiya/)
+- [Traxxas](https://alekspasseo.github.io/rc-car-king/traxxas/)
 - [Axial](https://alekspasseo.github.io/rc-car-king/axial/)
 - [Kyosho](https://alekspasseo.github.io/rc-car-king/kyosho/)
 - [Team Associated](https://alekspasseo.github.io/rc-car-king/team-associated/)
@@ -57,6 +57,9 @@ Current reviews cover complete cars and body-inclusive kits. Editorial ratings d
 - [RC steering trim, dual rate and gyro: a first-run setup guide](https://alekspasseo.github.io/rc-car-king/guides/rc-steering-trim-dual-rate-gyro/): Set up RC steering in the right order: direction, trim, dual rate and gyro. Includes exact-model examples, troubleshooting and a first-run checklist.
 
 ## Reviews
+- [ARRMA Gorgon GROM 4X4](https://alekspasseo.github.io/rc-car-king/arrma/gorgon-grom-4x4/): Original red Gorgon GROM ARA2130T2 reviewed by its 380 brushed motor, 2S package, SLT2 controls, service access and dated complete startup budget.
+- [Tamiya Comical Hornet WR-02CB](https://alekspasseo.github.io/rc-car-king/tamiya/comical-hornet-wr-02cb/): Comical Hornet 58666 assessed as a complete WR-02CB body-inclusive kit: 540 motor, CVA shocks, wheelie bar, battery fit, regional ESC caveat and startup budget.
+- [Traxxas Maxx Slash](https://alekspasseo.github.io/rc-car-king/traxxas/maxx-slash/): Blue Maxx Slash 102076-4 assessed by its 2000Kv power system, 674mm size, TSM, belted tires, separate power equipment and full startup planning.
 - [ARRMA Kraton 6S EXB V6](https://alekspasseo.github.io/rc-car-king/arrma/kraton-6s-exb-v6/): Exact ARA8708V6T1 Kraton EXB V6 review covering installed upgrades, SLT3 controls, power requirements, servo-source conflict, startup budget and alternatives.
 - [Traxxas Mini Maxx BL-2s](https://alekspasseo.github.io/rc-car-king/traxxas/mini-maxx-bl-2s/): Blue Mini Maxx 107154-1 reviewed by its stock 2S package, battery limits, direct-drive hardware, terrain fit, startup budget and ownership requirements.
 - [Traxxas TRX-4 Ford F-150 High Trail Edition](https://alekspasseo.github.io/rc-car-king/traxxas/trx-4-ford-f150-high-trail/): Brown 92046-4 F-150 High Trail review covering lifted geometry, portal axles, T-Lock controls, XL-5 HV modes, startup costs and complete trail alternatives.

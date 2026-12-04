@@ -1,0 +1,495 @@
+{
+  "brand": "ARRMA",
+  "brandSlug": "arrma",
+  "model": "Gorgon GROM 4X4",
+  "modelSlug": "gorgon-grom-4x4",
+  "sku": "ARA2130T2",
+  "status": "published",
+  "vehicleScope": "Complete RC car",
+  "reviewType": "Research-led specification review",
+  "handsOn": false,
+  "power": "Electric",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
+  "author": {
+    "name": "The Garage Editor",
+    "role": "RC Car King editorial voice",
+    "note": "Original analysis of the exact documented vehicle and completion package. Independent driving belongs to the named publication; this is not a physical test."
+  },
+  "evidenceNote": "Research-led buying assessment grounded in exact manufacturer documentation, attributable independent context and dated reference costs. No measured speed, runtime, crash results or customer stars are claimed. The affiliate identity is reused from its original archived API record; current seller, availability and offers have not been reverified.",
+  "revisionNote": "First published 4 December 2026. Static USD references and editorial planning allowances are distinguished from live offers.",
+  "type": "Monster truck",
+  "use": "Bashing",
+  "terrain": [
+    "Clear compact dirt areas",
+    "Suitable short grass",
+    "Open paved practice areas"
+  ],
+  "motor": "Brushed",
+  "drive": "4WD",
+  "scale": "1/16",
+  "format": "Assembled RTR with 2S LiPo, USB charger and transmitter cells",
+  "skill": "Supervised beginner using documented throttle limiting",
+  "title": "ARRMA Gorgon GROM review: the original red ARA2130T2 package",
+  "dek": "The original brushed Gorgon GROM combines a 174mm wheelbase, four-wheel drive and supplied 2S power. Check the original SKU as the family page now features Freedom Flyer.",
+  "seo": {
+    "title": "ARRMA Gorgon GROM ARA2130T2 Review | RC Car King",
+    "description": "Original red Gorgon GROM ARA2130T2 reviewed by its 380 brushed motor, 2S package, SLT2 controls, service access and dated complete startup budget."
+  },
+  "price": {
+    "amount": 169.99,
+    "currency": "USD",
+    "basis": "Eds RC exact original red ARA2130T2 retailer reference; manufacturer family page now shows Freedom Flyer",
+    "source": "https://www.edsrc.com/products/1-16-gorgon-grom-4x4-rtr-brushed-monster-truck-red",
+    "checked": "2026-12-04"
+  },
+  "overview": "A compact original Gorgon GROM for a buyer who values supplied power equipment and straightforward radio controls. Confirm the red ARA2130T2 package, then match its 174mm wheelbase and brushed 2S hardware to the available ground.",
+  "purchaseNote": "USD 214.99 illustrative first-run basket using a dated USD 169.99 retailer vehicle reference.",
+  "verdict": "A compact stock package with an identity check worth doing",
+  "verdictText": "The red ARA2130T2 makes sense as a largely supplied brushed 2S monster-truck package. Verify the original Gorgon labeling and package before ordering, allow for USB input power and choose terrain proportionate to its dimensions.",
+  "pros": [
+    "1400mAh 2S hardcase pack, USB charger/cable and four AAs documented",
+    "SLT2 throttle limiting and steering dual rate",
+    "Oil-filled differentials, enclosed metal gears and 4WD",
+    "Clipless body and accessible swing-catch battery retention"
+  ],
+  "cons": [
+    "Original product URL now resolves to newer Freedom Flyer family",
+    "Compatible mains USB adapter still required",
+    "2-in-1 ESC/receiver affects electronics replacement choices",
+    "Small wheelbase and tire scale limit the usable rough ground"
+  ],
+  "bestFor": [
+    "A first compact outdoor monster with stock power equipment",
+    "Owners who prefer simple controls and accessible routine servicing",
+    "A buyer checking the original red ARA2130T2 specifically"
+  ],
+  "avoidIf": [
+    "You expect the newer Freedom Flyer package under this review",
+    "You need stock 3S or brushless electronics",
+    "The route is dominated by deep grass or large obstacles"
+  ],
+  "quickSpecs": [
+    [
+      "Exact variant",
+      "ARA2130T2 · original red Gorgon"
+    ],
+    [
+      "Motor",
+      "MEGA 380 28T brushed"
+    ],
+    [
+      "ESC / receiver",
+      "Spektrum SLT 25A 2-in-1"
+    ],
+    [
+      "Power supplied",
+      "1400mAh 7.4V 2S 30C / IC2"
+    ],
+    [
+      "Dimensions",
+      "275 × 215 × 138mm"
+    ],
+    [
+      "Wheelbase / drive",
+      "174mm / shaft 4WD"
+    ]
+  ],
+  "specs": [
+    [
+      "Exact variant",
+      "ARA2130T2 · original red Gorgon"
+    ],
+    [
+      "Motor",
+      "MEGA 380 28T brushed"
+    ],
+    [
+      "ESC / receiver",
+      "Spektrum SLT 25A 2-in-1"
+    ],
+    [
+      "Power supplied",
+      "1400mAh 7.4V 2S 30C / IC2"
+    ],
+    [
+      "Dimensions",
+      "275 × 215 × 138mm"
+    ],
+    [
+      "Wheelbase / drive",
+      "174mm / shaft 4WD"
+    ],
+    [
+      "Scale",
+      "1/16 manufacturer designation"
+    ],
+    [
+      "Published vehicle weight",
+      "1.03kg retailer-reproduced specification"
+    ],
+    [
+      "Radio",
+      "Spektrum SLT2 2.4GHz two-channel"
+    ],
+    [
+      "Steering",
+      "SX110 metal-gear micro servo"
+    ],
+    [
+      "Charger",
+      "Spektrum S10 G2 Mini USB-C; USB-C cable supplied"
+    ],
+    [
+      "USB input",
+      "Mains USB adapter separate; see exact manual page 13"
+    ],
+    [
+      "Suspension",
+      "Independent; oil-filled coil-over dampers"
+    ],
+    [
+      "Differentials",
+      "Oil-filled original-package specification"
+    ],
+    [
+      "Stock gears",
+      "13T pinion / 61T spur; 0.5 MOD"
+    ],
+    [
+      "Wheel mounting",
+      "12mm hex"
+    ],
+    [
+      "Body",
+      "Red painted/decaled clipless shell"
+    ],
+    [
+      "Stock power limit",
+      "2S LiPo; ESC input rated 7.4V"
+    ],
+    [
+      "Manufacturer family change",
+      "ARA2130 family URL currently presents Freedom Flyer; original T2 reviewed"
+    ]
+  ],
+  "rating": {
+    "audience": "A careful buyer selecting the original compact brushed 2S package",
+    "disclosure": "Research-led editorial buying assessment with five equally weighted categories. Scores judge documented equipment and buyer fit; they are not measured performance results or customer ratings.",
+    "dimensions": [
+      {
+        "label": "Box completeness",
+        "score": 9,
+        "reason": "Drive pack, charger/cable and radio AAs are documented; mains USB input remains extra."
+      },
+      {
+        "label": "Mechanical package",
+        "score": 8,
+        "reason": "Independent dampers, oil-filled diffs and metal enclosed gearing support the stated role."
+      },
+      {
+        "label": "Learning controls",
+        "score": 8.5,
+        "reason": "SLT2 offers throttle limiting and steering dual rate without a phone setup."
+      },
+      {
+        "label": "Ownership clarity",
+        "score": 7,
+        "reason": "Exact original documents remain available, but the renamed family page needs attention."
+      },
+      {
+        "label": "Compact-use value",
+        "score": 8.5,
+        "reason": "The dated USD 214.99 planning basket is persuasive for proportionate outdoor driving."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this the Freedom Flyer GROM?",
+      "answer": "This review covers the original red Gorgon GROM ARA2130T2. Horizon’s family URL now features Freedom Flyer and retains both document sets; do not assume the newer package is identical."
+    },
+    {
+      "question": "Are a battery and charger included?",
+      "answer": "The original manual lists a 1400mAh 2S IC2 LiPo, Mini USB-C charger and USB-C cable, plus four transmitter AA cells. A suitable mains USB adapter is extra."
+    },
+    {
+      "question": "Can I run 3S in the stock Gorgon GROM?",
+      "answer": "The original ESC page specifies 2S LiPo, 7.4V. This review does not approve 3S or a power-system conversion."
+    },
+    {
+      "question": "Does it have DSC or AVC?",
+      "answer": "The original package documentation specifies SLT2 and SPMXSE2625RX. It does not establish DSC or AVC as installed features."
+    },
+    {
+      "question": "Is the red model 2WD like the large Gorgon?",
+      "answer": "No. Original ARA2130T2 is shaft-driven 4WD. The full-size Gorgon MEGA is a different complete vehicle."
+    },
+    {
+      "question": "Can I plug the charger into a laptop?",
+      "answer": "The exact Gorgon manual page 13 warns against computer/laptop USB ports and calls for a compatible mains USB adapter. Follow that page and the charger instructions."
+    }
+  ],
+  "sources": [
+    {
+      "name": "ARRMA · original ARA2130 Gorgon GROM multilingual manual",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw2d61c4b8/Manuals/ARA2130_MANUAL_ML.pdf",
+      "kind": "Manufacturer original package and operating instructions",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "ARRMA · original ARA2130 technical pack",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw70df9a26/Manuals/ARA2130_TECH_PACK.pdf",
+      "kind": "Manufacturer original exploded views and motor-position chart",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "Eds RC · original red ARA2130T2 vehicle and USD reference",
+      "url": "https://www.edsrc.com/products/1-16-gorgon-grom-4x4-rtr-brushed-monster-truck-red",
+      "kind": "Independent first-party hobby retailer; labeled price and dimensions reference",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "Horizon Hobby · current ARA2130 family page and retained original documents",
+      "url": "https://www.horizonhobby.com/product/arrma-1-16-freedom-flyer-grom-4x4-rtr-brushed-monster-truck-battery-and-charger-included/ARA2130.html",
+      "kind": "Manufacturer family-page identity change; newer hardware not transferred",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "RC Driver · Wish Granted! New Arrma Gorgon Grom, 30 September 2025",
+      "url": "https://www.youtube.com/watch?v=T0yXVBJ18A0",
+      "kind": "Independent episode description; green T1 featured, no driving results adopted",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "RC Car King · Quake GROM complete vehicle",
+      "url": "https://rccarking.com/arrma/quake-grom-4x4/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "RC Car King · Typhon GROM MEGA",
+      "url": "https://rccarking.com/arrma/typhon-grom-mega-380/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "RC Car King · Mini Maxx BL-2s",
+      "url": "https://rccarking.com/traxxas/mini-maxx-bl-2s/",
+      "kind": "Related complete-vehicle review",
+      "checked": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "nav": "The brief",
+      "heading": "A small monster truck with most of the first purchase already supplied",
+      "paragraphs": [
+        "The original red Gorgon GROM makes sense for someone who wants a portable outdoor monster truck and would rather start with a coordinated power package than choose every electronic component. It is a 275mm-long, shaft-driven four-wheel-drive vehicle with a 380 brushed motor. That is a very different proposition from the larger rear-drive Gorgon MEGA. The shared name should not lead a buyer to borrow dimensions, gearing or upgrade assumptions from the big truck. A compact dirt practice area and a small carrying footprint are the more relevant starting points.",
+        "The identity requires care in December 2026. Horizon’s ARA2130 family URL currently presents the newer Freedom Flyer and retains the original Gorgon manual and technical pack among its downloads. This review follows the original red ARA2130T2, its original photographs and those original documents. We do not transfer newer electronics or body details into the older package. The affiliate record also identifies that red Gorgon specifically, with its historical verification date preserved. Confirm the model and package on the actual sale before ordering rather than assuming a redirected family page proves everything in the box."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "package",
+      "nav": "Supplied equipment",
+      "heading": "A complete 2S route still needs the correct USB input",
+      "paragraphs": [
+        "The original manual’s component list is unusually helpful for completion planning. It identifies the assembled truck, SLT2 transmitter, 25A combined controller/receiver, 380 motor, SX110 servo, a 1400mAh 7.4V 2S 30C hardcase IC2 battery, Mini USB-C charger, USB-C cable and four transmitter AA cells. The body is painted and decaled. For the stated first-time buyer, that removes several independent matching decisions. Keep the battery and charger in the comparison when looking at a truck-only alternative; otherwise a lower advertised vehicle price can hide an incomplete first-session basket.",
+        "Page 13 adds a qualification that broad ready-to-run advertising can miss: the mains USB power adapter is not supplied. It specifies compatible inputs and recommends an appropriate 20W-plus adapter with the listed quick-charge support for the shortest charging time. It also warns against computer and laptop USB ports. Follow the actual page and charger instructions instead of treating any available USB socket as equivalent. We do not promise an hour’s charging or a particular driving duration. Input capability, pack condition and the way the truck is used all make a generic timing promise unhelpful."
+      ],
+      "sourceIndexes": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "drivetrain",
+      "nav": "Stock mechanics",
+      "heading": "Read the original 13T and 61T gear combination",
+      "paragraphs": [
+        "The original technical pack identifies the standard 13-tooth pinion and 61-tooth spur at 0.5 MOD. Its motor-mount chart shows the matching indexed position, with alternatives listed separately. This is exactly the sort of detail that gets lost when owners treat all brushed GROMs as one specification. Keep the original technical pack with this truck’s service notes. An optional gear appearing in the chart is a fit reference, and further operating and compatibility checks still apply. This review’s recommendation is for the stock brushed 2S arrangement rather than a speed conversion.",
+        "The enclosed metal-gear drivetrain, shaft 4WD and original-package oil-filled differentials provide the mechanical basis for the small monster-truck role. Oil-filled differentials permit maintenance and a particular axle arrangement; they do not establish measured cornering grip or long-term failure rates. Inspect the exact assembly if its behavior changes, using the numbered drawings to identify the affected area. The listed motor is the MEGA 380 28T unit, not the larger Gorgon’s 550-size motor. That distinction matters when comparing service access, mounting and the temptation to use an unrelated motor someone already owns.",
+        "The indexed motor arrangement also changes how to approach a suspected gear problem. Verify the fitted gear identities and the chart before changing anything. A mesh procedure from a slotted motor mount is a different method. If a correctly assembled documented pair still binds or has damaged teeth, stop for diagnosis rather than moving to another guessed position. The original technical pack makes this inspection more concrete because it shows the motor-removal sequence and the stock components together."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "controls",
+      "nav": "Radio and power",
+      "heading": "Simple limiting controls, with a combined electronics tradeoff",
+      "paragraphs": [
+        "The supplied SLT2 offers steering trim, steering dual rate and a throttle limiter. The original package description gives 50%, 75% and full output choices. These are useful for shaping a first exercise without adding a phone or a separate receiver. Begin in a clear area with the documented limiting setting and learn braking before extending the route. A percentage setting does not produce a guaranteed road speed or stopping distance. The manual’s forward, brake and reverse illustrations are the right reference for this controller’s sequence.",
+        "The original SPMXSE2625RX combines the speed control and receiver. Page 19 specifies 2S LiPo input at 7.4V and shows the steering connection, motor connections and switch. It also distinguishes low-voltage cutoff from temperature protection in its troubleshooting information. If the truck stops, read the relevant indicator and inspect the cause before continuing. There is no basis here for treating 3S as a stock option, or for assuming that DSC or AVC is installed. A future electronics replacement needs to account for both functions in the combined unit, so compare that ownership implication before buying with an immediate conversion in mind."
+      ],
+      "sourceIndexes": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "steering",
+      "nav": "Suspension and stance",
+      "heading": "Independent dampers and compact dimensions define the exercise",
+      "paragraphs": [
+        "The original SX110 is a metal-geared micro steering servo, paired with independent suspension and oil-filled coil-over dampers. Those are meaningful stock features for an assembled small truck, especially when the alternative is a much simpler fixed-suspension toy. They still require inspection and sensible setup. Check the suspension’s freedom, steering linkages and wheel retention under the manual rather than assuming the radio limiter protects mechanical parts from being trapped. Turn steering adjustments into one deliberate change at a time so that you can understand the effect.",
+        "The reproduced original specification gives a 174mm wheelbase, 215mm width and 138mm height. That short wheelbase helps explain the portable format, but it is also a reason to choose proportionate obstacles and broad initial turns. We have not measured rollover behavior. The deep tub and substantial tires serve the monster-truck appearance without making it a miniature crawler. For a new owner, I would aim for repeatable arcs and modest surface changes before searching for larger obstacles. A truck you can place accurately on its usual ground will be more useful than one repeatedly stalled against a feature it cannot clear."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "terrain",
+      "nav": "The right ground",
+      "heading": "Four-wheel drive does not make every lawn a usable course",
+      "paragraphs": [
+        "A clear compact-dirt patch or an appropriate open paved practice area is a sensible place to assess the original Gorgon’s controls. Short grass is a case-by-case surface, depending on its thickness, moisture and the actual path through it. Long vegetation can catch around rotating components and adds demand to a small brushed drivetrain. Walk the route at tire height in mind. What looks smooth from a standing adult’s perspective may include stones and edges that determine the whole session for a vehicle only 275mm long.",
+        "RC Driver’s launch episode description features the green ARA2130T1 and describes an unboxing and driving session. That supplies independent context for the original Gorgon GROM launch, not a red-variant crash test we can adopt. We use the original manual for equipment and operating limits. Nor do water-resistant electronic labels remove the need for the exact wet-use preparation, battery compatibility and aftercare. A dry first outing is a practical editorial preference because it lets the owner concentrate on controls and the stock assembly. Add more demanding conditions only when their documentation and maintenance requirements are understood."
+      ],
+      "sourceIndexes": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "body",
+      "nav": "Access and ownership",
+      "heading": "Use the clipless shell and drawings to make routine checks easier",
+      "paragraphs": [
+        "The clipless retention system is a useful daily feature. The original quick-start illustrations show the release locations and how the shell lifts away, followed by the battery restraint’s two swing catches. Learning those movements carefully is better than pulling on the roof until it releases. Check that the latches and supports seat fully after reinstalling the body. The red shell, coordinated wheels and spring colors give ARA2130T2 its particular look; the original stock photographs also help distinguish it from a different body sold under the redirected family page.",
+        "The manual’s maintenance page calls attention to tire attachment, loose hardware, material wrapped behind wheel hexes, free rotation and shock condition. Those are concrete ownership tasks for this package, and the drawings supply part identities when something needs attention. The 12mm hex specification alone is not permission to fit any 12mm wheel. Wheel offset, diameter and available clearance still matter. I would assess the supplied tires on the intended surface before adding replacements to the purchase. Routine access is valuable because it makes those checks easier to perform, not because it removes the need to perform them.",
+        "Save the original manual and technical pack locally with a photograph of the model label and electronics. The original drawings identify SPMXSE2625RX and SX110 explicitly, which is more useful for a future service question than typing only GROM into a parts search. A shared family URL can accumulate documents for several releases, as this one now demonstrates. Before ordering a service component, match its drawing and part number to the assembly actually installed. That small ownership habit is particularly valuable for this original red truck because the current family’s name is no longer a reliable shorthand for its entire configuration."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "cost",
+      "nav": "Startup budget",
+      "heading": "A USD 214.99 planning example with the included equipment counted once",
+      "paragraphs": [
+        "The original red ARA2130T2 had a USD 169.99 first-party hobby-retailer reference at Eds RC when checked on 4 December 2026. That is explicitly a retailer reference, because the manufacturer family page now presents another package. Our example adds USD 25 for suitable mains USB input power and USD 20 for battery-care provisions, giving USD 214.99 before tax and delivery. The additions are editorial allowances, not verified accessory prices or a live bundle offer. Replace them with actual compatible quotes when preparing an order.",
+        "Do not add transmitter batteries, a second charger or another drive pack automatically to this first-run comparison: the original package list already supplies its four AAs, charger/cable and 2S battery. An owner with an appropriate mains adapter can reduce the illustrated total. A second pack is a separate convenience purchase with its own fit and handling checks. Conversely, a different seller’s package may omit something that the original box supplied, so ask for the inventory if the listing is unclear. Our archived affiliate identity confirms the recorded original item, not today’s seller, price or availability."
+      ],
+      "sourceIndexes": [
+        0,
+        2
+      ],
+      "table": {
+        "caption": "Original-package USD startup illustration · checked 4 December 2026",
+        "columns": [
+          "Item",
+          "Basis",
+          "USD"
+        ],
+        "rows": [
+          [
+            "Original red ARA2130T2",
+            "Eds RC checked vehicle reference",
+            "169.99"
+          ],
+          [
+            "Compatible mains USB adapter",
+            "Editorial allowance; exact manual input required",
+            "25.00"
+          ],
+          [
+            "Battery-care provisions",
+            "Editorial allowance",
+            "20.00"
+          ],
+          [
+            "Planning total",
+            "Before tax/delivery; no live bundle claim",
+            "214.99"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternatives",
+      "nav": "Other complete cars",
+      "heading": "Pick the type of compact driving rather than the family name",
+      "paragraphs": [
+        "The ARRMA Quake GROM is the nearest complete-vehicle comparison in the archive for someone choosing a small monster truck. Read its exact package rather than assuming its body, dimensions and gearing are identical. The Gorgon’s red shell and stock original equipment may be the appeal, while another owner may prefer the Quake’s particular format. When both fit the same carrying space, choose with the current complete basket and the documented service arrangement in front of you. A preferred body should not obscure a difference in what is actually supplied.",
+        "The Typhon GROM MEGA provides a buggy-shaped alternative when the driving goal is a flatter compact course and clear lines rather than a monster-truck stance. Traxxas Mini Maxx offers another portable outdoor approach using a different brushless system and component scale, with its own dedicated battery constraints. Moving to that truck changes more than the motor label. Its price and completion requirements deserve their own calculation. None of these alternatives is an objective winner for every small space; the route, carrying arrangement and preferred stock ownership package decide which comparison is meaningful."
+      ],
+      "sourceIndexes": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "verdict",
+      "nav": "The call",
+      "heading": "A convincing original package when the SKU and ground match",
+      "paragraphs": [
+        "The original Gorgon GROM’s strongest argument is the coordinated box: assembled 4WD truck, brushed 2S system, battery, charger, cable and transmitter cells. Its radio limiting, oil dampers and service drawings make the stock configuration a sensible focus for a careful beginner. The ownership-clarity score is lower because the current family-page change requires explicit attention. We would rather preserve that complication than silently replace the reviewed red vehicle with the newer Freedom Flyer. The rating is a research-led assessment of this package, not a driving score or a prediction of reliability.",
+        "I would choose ARA2130T2 after confirming its original Gorgon identity and a driving area suited to the 174mm wheelbase. Check the mains USB input, start with the documented limiter and keep the original 13T/61T setup while learning the truck. If your plan starts with 3S, a different body or wholesale electronics replacement, compare complete vehicles designed around that requirement instead. The original stock package is the reason to buy this one. It should earn its place by simplifying the first purchase and supporting nearby outdoor sessions, rather than by carrying an unverified promise about speed, runtime or jump survival."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "image": "reviews/gorgon-1-20261204.jpg",
+  "imageAlt": "Official red Gorgon GROM ARA2130T2 with original supplied battery and USB charger.",
+  "imageCaption": "Official red Gorgon GROM ARA2130T2 with original supplied battery and USB charger.",
+  "imageCredit": {
+    "name": "ARRMA / Horizon Hobby",
+    "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/Images/ARA/ARA2130T2_A0_DAWDCFI2.jpg",
+    "kind": "Official manufacturer photography"
+  },
+  "gallery": [
+    {
+      "image": "reviews/gorgon-2-20261204.jpg",
+      "alt": "Official side view of the original red Gorgon GROM ARA2130T2.",
+      "caption": "Official side view of the original red Gorgon GROM ARA2130T2.",
+      "source": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/Images/ARA/ARA2130T2_A9_DAWDCFI2.jpg",
+      "creditName": "ARRMA / Horizon Hobby"
+    },
+    {
+      "image": "reviews/gorgon-3-20261204.jpg",
+      "alt": "Official rear-quarter view of the original red Gorgon GROM.",
+      "caption": "Official rear-quarter view of the original red Gorgon GROM.",
+      "source": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/Images/ARA/ARA2130T2_A6_DAWDCFI2.jpg",
+      "creditName": "ARRMA / Horizon Hobby"
+    }
+  ],
+  "amazon": {
+    "asin": "B0FY3WRQWY",
+    "marketplace": "www.amazon.com",
+    "sku": "ARA2130T2",
+    "apiSku": "ARA2130T2",
+    "detailPageUrl": "https://www.amazon.com/dp/B0FY3WRQWY?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+    "provider": "Amazon Creators API",
+    "verifiedAt": "2026-10-12T23:05:08.940Z",
+    "partnerTag": "coffeedant03-20",
+    "variant": "Original red ARA2130T2 Gorgon GROM 4X4 brushed RTR package",
+    "identityNote": "Archived exact ARRMA part/model ARA2130T2 identifies the original red Gorgon GROM. The current ARA2130 family page features Freedom Flyer; original documents and photos establish this reviewed package. No newer package, fresh API verification, current seller or availability is claimed."
+  },
+  "updatedAt": "2026-12-04T12:00:42.239Z",
+  "publishedAt": "2026-12-04T12:00:42.239Z"
+}
