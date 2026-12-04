@@ -1,0 +1,65 @@
+{
+  "article": "rc-car-gear-mesh-fixed-adjustable-mounts",
+  "checked": "2026-12-04",
+  "coreWords": 1275,
+  "archiveIntent": "Inspect mesh, backlash and mounting method with separate exact fixed-position and adjustable examples. Existing gearing guide explains numerical reduction; slipper guide covers a separate assembly.",
+  "sources": [
+    {
+      "name": "Traxxas · Mini Maxx 107154-1 owner’s manual R04, page 23",
+      "url": "https://traxxas.com/media/productattach/C-107154-1/2/107154-1-OM-EN-R04.pdf",
+      "kind": "Manufacturer fixed-position assembly instructions and gear-position diagram",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "Traxxas · Slash 58234-8 owner’s manual R00, page 24",
+      "url": "https://traxxas.com/media/productattach/C-58234-8/2/58234-8-om-en-r00.pdf",
+      "kind": "Manufacturer adjustable motor-mount and notebook-paper mesh procedure",
+      "checked": "2026-12-04"
+    },
+    {
+      "name": "RC Car Action · Perfect Mesh and public All Meshed Up sample",
+      "url": "https://www.rccaraction.com/articles/perfect-mesh",
+      "kind": "Independent original technical advice on paper removal, backlash and alternative gear-failure causes",
+      "checked": "2026-12-04"
+    }
+  ],
+  "findings": [
+    {
+      "sku": "107154-1",
+      "manual": "R04 page 23",
+      "sha256": "c0dab49315c4a0d93d67f4e4607b7651c1f82d4c7792b6a6aabf6743f858c3f1",
+      "verified": "Official PDF retrieved HTTP 200 on publication date; hash matches visually inspected chart. Fixed D–L paired holes map 47T spur and 18–26T pinions. 20T/47T F is white factory row. Four 3x12mm gear-cover screws provide access and two motor screws select positions. No paper procedure generalized to fixed system."
+    },
+    {
+      "sku": "58234-8",
+      "manual": "R00 page 24",
+      "sha256": "9bd367db3a592ea8d694960a4d01399ac550a905d0add7d5c735e00d121b3155",
+      "verified": "Official PDF retrieved HTTP 200 on publication date; paper strip, loosen motor screws, move motor/pinion toward spur, secure and remove strip; fresh strip must pass without binding. No invented torque or clearance specification."
+    },
+    {
+      "source": "RC Car Action public samples",
+      "verified": "Original Perfect Mesh and All Meshed Up samples fetched HTTP 200 and read; paper worked out by rotating, torn paper indicates tightness; visible troubleshooting mentions tooth pitch, mounting, drivetrain, slipper and small free movement. No hidden membership text was accessed."
+    }
+  ],
+  "editorialDecisions": [
+    "Unpowered guide with exact-method branches; no gear or motor change approved.",
+    "Original accessible concept map, comparison and inspection workflow; no buying links, ratings, prices or fabricated photographs.",
+    "Main and production matched 03b49c858af54940a9ed393b67afd391298f3200 before new work; no guide dated 2026-12-04 existed.",
+    "Owner edits to CONTENT_GUIDE.md, CONTENT_FORMATS.md and untracked AGENTS.md remain separate."
+  ],
+  "verificationPlan": [
+    "Build/check production and preview",
+    "Desktop/mobile layout, steps, map, table and FAQ",
+    "Matching successful Cloudflare deployment",
+    "Production and preview check:live --date 2026-12-04"
+  ],
+  "validation": {
+    "checkedAt": "2026-12-04T11:34:01.693Z",
+    "production": "Build/check passed: 99 reviews, 28 articles, 144 pages and 143 sitemap URLs",
+    "preview": "Build/check passed under the preserved GitHub origin/base path",
+    "desktop": "1440x1000 inspected: heading, conceptual map, steps, comparison and FAQ",
+    "mobile": "390x844 inspected: heading, four ordered steps, comparison scroll region and expanded FAQ; page width 390 with no horizontal overflow",
+    "table": "Focusable mobile table scrolls through its full 180px overflow",
+    "artifacts": "Ignored output/guide-2026-12-04 contains downloaded sources, screenshots and browser-qa.json"
+  }
+}
