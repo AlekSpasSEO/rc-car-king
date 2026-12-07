@@ -1,0 +1,258 @@
+{
+  "kind": "guide",
+  "slug": "rc-screws-size-head-thread-shoulder",
+  "intentKey": "identify-rc-fasteners-by-diameter-length-head-thread-drive-and-shoulder-before-unpowered-reassembly",
+  "status": "published",
+  "title": "RC screws explained: size, head, thread and shoulder",
+  "dek": "Two screws marked 3 × 10 can still do different jobs. Read the complete callout and preserve the hardware’s location before taking an assembly apart.",
+  "seo": {
+    "title": "RC Screws: Size, Head, Thread & Shoulder | RC Car King",
+    "description": "Identify RC fasteners by size, head, thread and shoulder, with exact Maxx Slash and Tamiya WR-02CB examples, a sorting workflow and common mistakes."
+  },
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "answer": "Match an RC screw by its complete manufacturer callout: diameter, specified length, head profile, thread type and any shoulder or special tip. The drive recess determines the tool and is a separate detail. Keep each fastener tied to its original location, then compare it with the exact assembly instructions. Matching only two numbers or finding a screw that enters the hole does not establish the correct replacement.",
+  "scope": "This guide explains fastener identification and organization during unpowered inspection of complete RC cars. Examples come from Traxxas Maxx Slash 102076-4 R02 and the WR-02CB chassis manual supplied through Tamiya’s Comical Hornet 58666 product page. It complements our exploded-diagram guide by examining the hardware itself. It supplies no universal tightening torque, thread repair, adhesive recipe or approval to substitute hardware. Modified assemblies require their own documentation. No physical repair or tool test is claimed.",
+  "prerequisites": [
+    "The exact vehicle and installed assembly instructions, with hardware descriptions and quantities.",
+    "A correctly fitting hand driver, good lighting and a clean tray with labeled compartments.",
+    "A ruler or caliper for comparison, plus the documented part number for confirmation.",
+    "A camera or notebook; the car switched off, drive battery disconnected and components cool before work."
+  ],
+  "conceptCaption": "Original identification map: read all four groups before treating two fasteners as equivalent",
+  "concepts": [
+    {
+      "name": "SIZE",
+      "description": "Nominal diameter, length and the correct measurement reference."
+    },
+    {
+      "name": "HEAD & DRIVE",
+      "description": "The seating profile and the separate recess used by the tool."
+    },
+    {
+      "name": "THREAD",
+      "description": "The specified thread form and pitch, retained with the exact part identity."
+    },
+    {
+      "name": "SPECIAL SHAPE",
+      "description": "A shoulder, screw-pin section or tip that performs another mechanical job."
+    }
+  ],
+  "sections": [
+    {
+      "id": "read-callout",
+      "heading": "Read the words beside the dimensions",
+      "sourceIndexes": [
+        0,
+        1,
+        3
+      ],
+      "paragraphs": [
+        "A metric callout such as 4 × 12mm gives a nominal diameter and length, but the rest of the description still matters. A button-head cap screw and a countersunk screw present different seating surfaces. A tapping screw and another screw of similar dimensions may use different threads. Keep the manufacturer’s complete description beside the part number instead of shortening every entry in your notes to its two numbers.",
+        "The Maxx Slash R02 motor-access instructions illustrate this well: the underside motor fastening uses two 4 × 12mm button-head cap screws, while the gear-cover instructions identify two 3 × 10mm cap screws. They belong to separate locations in the same job. A shared diagram does not make its nearby hardware interchangeable. Record the component each group secures before the screws leave the bench."
+      ]
+    },
+    {
+      "id": "thread-and-driver",
+      "heading": "Separate the thread size from the driver size",
+      "sourceIndexes": [
+        1
+      ],
+      "paragraphs": [
+        "The size of the screw’s threaded portion is different from the size of the recess in its head. On WR-02CB manual page 18, MG2 is labeled a 3 × 3mm grub screw and the drawing specifies a 1.5mm hex wrench. The first 3 therefore does not tell you to use a 3mm driver. Check the tool against the recess and the instruction rather than using the screw’s diameter as a tool selector.",
+        "Keep the head clean enough to see its recess before selecting the driver. A damaged or dirt-filled recess can give a misleading fit. If the tool rocks, slips or will not engage properly, stop and resolve that problem before applying more force. Choosing a larger handle does not correct the fit of the bit at the screw.",
+        "Thread identity also needs more than a diameter comparison. Preserve any tapping, machine-thread or pitch description supplied by the manufacturer. A plastic housing alone is not enough information to infer the specified thread: the complete assembly may contain a nut or an insert. The correct drawing and part description remain the reference when your visual comparison is uncertain."
+      ]
+    },
+    {
+      "id": "measure-length",
+      "heading": "Measure from the correct point",
+      "sourceIndexes": [
+        2
+      ],
+      "paragraphs": [
+        "Accu’s measurement guidance distinguishes heads that sit above the surface from ordinary countersunk heads. For cap and similar protruding heads, compare length from the underside bearing surface to the tip. For an ordinary flat countersunk head, include the head in the total length. A headless grub screw is measured end to end. Keep shoulder dimensions separate when the manufacturer calls them out.",
+        "Use those conventions to check your reading of the label. A ruler may help separate obviously different lengths, while a caliper provides a closer comparison. Neither tool turns an unknown screw into a confirmed manufacturer part. A near match in length and diameter still leaves thread, head and any special geometry to establish."
+      ],
+      "table": {
+        "caption": "Length references for common forms; exact manufacturer drawings govern special designs",
+        "columns": [
+          "Form",
+          "Length comparison",
+          "Still confirm"
+        ],
+        "rows": [
+          [
+            "Cap or button head",
+            "Under the bearing surface of the head to the tip",
+            "Head size, recess and thread"
+          ],
+          [
+            "Ordinary flat countersunk",
+            "Top of the head to the tip",
+            "Seating profile and head dimensions"
+          ],
+          [
+            "Headless grub screw",
+            "End to end",
+            "Tip shape, recess and thread"
+          ],
+          [
+            "Stepped or shouldered fastener",
+            "Read the manufacturer’s separate dimensions and drawing",
+            "Smooth section, shoulder and threaded section"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "shoulder-and-pivot",
+      "heading": "Recognize a fastener that is also a pivot",
+      "sourceIndexes": [
+        1
+      ],
+      "paragraphs": [
+        "The WR-02CB manual uses BA3 for a 3 × 10mm tapping screw and BA1 for a 3 × 14mm step screw on page 4. The illustrations show their different jobs around the rear arms. A stepped fastener has geometry that can locate or support a moving part; matching the threaded end alone misses that function.",
+        "The BA1 instruction also warns against overtightening, explaining that the upper arms can slip out. This is an exact assembly warning, not a universal rule to leave suspension screws loose. Follow that step’s drawing and check the specified arm arrangement. A generic instruction to tighten every visible head until it sits flush would ignore the purpose of this hardware.",
+        "Long screw pins and shoulder sections deserve their own labeled space in the tray. Photograph their orientation and keep any associated spacer or washer beside the correct location. If a pivot no longer moves properly after reassembly, return to the hardware stack and drawing before deciding that a different spring or more force will solve it."
+      ]
+    },
+    {
+      "id": "sorting-workflow",
+      "heading": "A six-step workflow for keeping hardware straight",
+      "paragraphs": [
+        "Organize one documented assembly at a time. The aim is to keep the fastener, its position and its description together, so reassembly does not depend on memory."
+      ],
+      "steps": [
+        {
+          "heading": "Photograph the installed positions",
+          "paragraphs": [
+            "Take a view showing the assembly and a closer view of the hardware. Include washers, spacers and the direction of any screw pin. A picture of the whole group is especially useful when two similar screws secure adjacent parts."
+          ]
+        },
+        {
+          "heading": "Read the step before removing its hardware",
+          "paragraphs": [
+            "Note the full callout, quantity and any instruction affecting the joint. Separate the tool specification from the fastener dimensions. If the installed parts differ from the manual, record that disagreement before the original arrangement is disturbed."
+          ]
+        },
+        {
+          "heading": "Keep each location in a labeled compartment",
+          "paragraphs": [
+            "Use labels such as gear cover and underside motor mount, with the model number in the job notes. Put any hardware you cannot identify in a separate marked place. Avoid combining it with a known group merely because its color matches."
+          ]
+        },
+        {
+          "heading": "Compare the removed part with the description",
+          "paragraphs": [
+            "Check head shape, length reference, thread and special sections under good light. Photograph damage or an unexpected washer. The old fastener is evidence of what was installed; it may itself be an incorrect substitution by a previous owner."
+          ]
+        },
+        {
+          "heading": "Confirm before reinstalling",
+          "paragraphs": [
+            "Match the exact part and stack to the assembly instructions. Stop if the screw meets unexplained resistance, seats unexpectedly early or leaves a different gap. Resolve a damaged thread or wrong component under the appropriate service guidance instead of forcing it together."
+          ]
+        },
+        {
+          "heading": "Check the completed joint’s function",
+          "paragraphs": [
+            "Use the model’s stated tightening instructions and inspect what the joint should do. A fixed cover should seat as documented; a pivot should retain its intended movement. Account for remaining hardware and tools before restoring covers and completing the ordinary pre-run inspection."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "common-mistakes",
+      "heading": "Mistakes that a size-only match can hide",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "A longer screw can reach beyond the intended fastening region, while a shorter one may not provide the specified engagement. The fact that a head becomes tight does not show why it stopped. Before trying another length, check the original callout, the depth and position shown in the drawing, and whether a spacer or another component has been omitted.",
+        "Changing head profile can alter how the screw bears on the part or how it clears a neighboring component. A domed head should not be forced into a countersunk seat to make an available screw look flush. Equally, adding a washer to hide an unexpected gap changes the stack. Use the documented arrangement, then investigate the cause when it does not assemble as expected.",
+        "Adhesive, lubricant and tightening instructions belong to particular joints and materials. Do not apply a remembered treatment to every screw in the car. This guide does not prescribe a threadlocker or torque value. If the exact instructions are missing, obtain the manufacturer’s service advice while the hardware and location are still identifiable."
+      ]
+    },
+    {
+      "id": "service-record",
+      "heading": "Leave a record that makes the next job easier",
+      "paragraphs": [
+        "A useful hardware note contains the vehicle, assembly, location, full fastener description and manufacturer part number. Add the manual revision and a photograph if a shoulder or washer arrangement is easy to confuse. That record is more durable than a tray label that simply says screws.",
+        "If the manual and the actual joint disagree, ask for help with both views. Supply a photo of the installed location, the removed fastener beside a scale and the drawing you are following. Explain any known modifications. Those details help someone distinguish a wrong fastener from a changed assembly without asking you to dismantle the same area again."
+      ]
+    }
+  ],
+  "checklist": {
+    "title": "Before calling the hardware match complete",
+    "items": [
+      "The exact assembly and manufacturer callout are identified.",
+      "Diameter and length have been checked using the correct head reference.",
+      "Head, drive recess, thread and any shoulder or special tip agree.",
+      "Washers, spacers and orientation match the drawing.",
+      "The joint follows its own tightening instructions and retains its intended function.",
+      "Unresolved differences remain marked for diagnosis before the car is operated."
+    ]
+  },
+  "reviewLinks": [
+    {
+      "route": "traxxas/maxx-slash/",
+      "title": "Traxxas Maxx Slash 102076-4 review",
+      "note": "The complete truck and its documented motor/cover service arrangement."
+    },
+    {
+      "route": "tamiya/comical-hornet-wr-02cb/",
+      "title": "Tamiya Comical Hornet 58666 review",
+      "note": "The body-inclusive kit using the WR-02CB rear-arm and gearbox examples."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Are two RC screws with the same dimensions interchangeable?",
+      "answer": "Dimensions alone do not establish a match. Confirm the thread, head, any shoulder or tip and the exact manufacturer part required for that joint."
+    },
+    {
+      "question": "Does a 3mm screw need a 3mm driver?",
+      "answer": "No. Thread diameter and drive-recess size are separate. The WR-02CB MG2 example is a 3 × 3mm grub screw with a specified 1.5mm hex wrench."
+    },
+    {
+      "question": "Do I include the head when measuring screw length?",
+      "answer": "For cap-style protruding heads, measure from beneath the head to the tip. An ordinary flat countersunk screw includes its head; a headless grub screw is measured end to end. Check special designs against their drawings."
+    },
+    {
+      "question": "Should every suspension screw be tightened fully flush?",
+      "answer": "Follow the exact joint instructions. The WR-02CB BA1 step screw has a specific overtightening warning. That example should not be generalized into leaving other suspension hardware loose."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Traxxas · Maxx Slash 102076-4 R02 manual, pages 24–25",
+      "url": "https://traxxas.com/media/productattach/C-102076-4/2/102076-4-om-en-r02.pdf",
+      "kind": "Manufacturer exact motor-mount and gear-cover hardware instructions",
+      "checked": "2026-12-07"
+    },
+    {
+      "name": "Tamiya · WR-02CB chassis manual, pages 4, 18 and 23",
+      "url": "https://www.tamiyausa.com/media/files/wr02cbml-1069-f783.pdf",
+      "kind": "Manufacturer tapping/step/grub screw callouts, tool size and assembly warning",
+      "checked": "2026-12-07"
+    },
+    {
+      "name": "Accu · How To Measure A Screw",
+      "url": "https://www.accu.co.uk/p/123-how-to-measure-a-screw",
+      "kind": "Primary fastener supplier technical reference for measurement conventions; independent of the RC manufacturers",
+      "checked": "2026-12-07"
+    },
+    {
+      "name": "RC Car King · reading exploded parts diagrams",
+      "url": "https://rccarking.com/guides/rc-car-exploded-parts-diagrams/",
+      "kind": "Related informational guide: finding callouts and assembly groups",
+      "checked": "2026-12-07"
+    }
+  ],
+  "evidenceNote": "The hardware examples come from the exact named manuals. Both PDFs were downloaded on 7 December 2026 and match the previously inspected copies; relevant WR-02CB pages were rendered and read again. Accu supplies the measurement conventions. The sorting sequence and service-record suggestions are original editorial guidance. This article identifies fasteners without prescribing substitute parts, universal torque or adhesive settings, powered testing or a repair success rate.",
+  "revisionNote": "First published 7 December 2026. This guide addresses fastener geometry and identification; the separate exploded-diagram guide covers tracing assembly callouts and package contents.",
+  "updatedAt": "2026-12-07T10:05:32.211Z",
+  "publishedAt": "2026-12-07T10:05:32.211Z"
+}

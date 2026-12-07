@@ -1,0 +1,125 @@
+{
+  "article": "rc-screws-size-head-thread-shoulder",
+  "checked": "2026-12-07",
+  "coreWords": 1288,
+  "archiveIntent": "Identify physical fasteners by head, thread, length reference, driver recess and shoulder. The existing exploded-parts guide traces diagram callouts and packet contents, while the gear-mesh guide handles motor spacing.",
+  "findings": [
+    {
+      "sourceIndexes": [
+        0
+      ],
+      "verified": "Maxx Slash102076-4 R02 pages24–25 distinguish two underside4x12mm button-head cap screws from two3x10mm gear-cover cap screws. No motor-plate screw length is asserted, avoiding a separate drawing/prose discrepancy."
+    },
+    {
+      "sourceIndexes": [
+        1
+      ],
+      "verified": "WR-02CB page4: BA3 is3x10mm tapping; BA1 is3x14mm step screw with explicit overtightening/upper-arm warning. Page18: MG2 is3x3mm grub with1.5mm hex driver. Page23 inventory rendered and read. No universal torque, thread treatment or substitution approved."
+    },
+    {
+      "sourceIndexes": [
+        2
+      ],
+      "verified": "Accu primary technical reference read on publication date: protruding heads measured beneath bearing surface, ordinary countersunk head included, headless grub end-to-end. Special shoulder dimensions remain model-specific."
+    }
+  ],
+  "manuals": [
+    {
+      "url": "https://traxxas.com/media/productattach/C-102076-4/2/102076-4-om-en-r02.pdf",
+      "downloaded": "2026-12-07",
+      "bytes": 9180864,
+      "sha256": "6f6d14e47c8593056a4e92b0a754ce06469f5899b6b5763e1a3b3b3702117737",
+      "match": "Unchanged from4 December inspected original"
+    },
+    {
+      "url": "https://www.tamiyausa.com/media/files/wr02cbml-1069-f783.pdf",
+      "downloaded": "2026-12-07",
+      "bytes": 3279400,
+      "sha256": "2c974350e74628f80a1ded4c1e264cc0f900a5cd2d54ad7429ae692f7e177081",
+      "match": "Unchanged from4 December original; pages4,18,23 rendered again"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Traxxas · Maxx Slash 102076-4 R02 manual, pages 24–25",
+      "url": "https://traxxas.com/media/productattach/C-102076-4/2/102076-4-om-en-r02.pdf",
+      "kind": "Manufacturer exact motor-mount and gear-cover hardware instructions",
+      "checked": "2026-12-07"
+    },
+    {
+      "name": "Tamiya · WR-02CB chassis manual, pages 4, 18 and 23",
+      "url": "https://www.tamiyausa.com/media/files/wr02cbml-1069-f783.pdf",
+      "kind": "Manufacturer tapping/step/grub screw callouts, tool size and assembly warning",
+      "checked": "2026-12-07"
+    },
+    {
+      "name": "Accu · How To Measure A Screw",
+      "url": "https://www.accu.co.uk/p/123-how-to-measure-a-screw",
+      "kind": "Primary fastener supplier technical reference for measurement conventions; independent of the RC manufacturers",
+      "checked": "2026-12-07"
+    },
+    {
+      "name": "RC Car King · reading exploded parts diagrams",
+      "url": "https://rccarking.com/guides/rc-car-exploded-parts-diagrams/",
+      "kind": "Related informational guide: finding callouts and assembly groups",
+      "checked": "2026-12-07"
+    }
+  ],
+  "editorialDecisions": [
+    "No direct purchase links, prices, vehicle rating or fabricated demonstration.",
+    "Original accessible four-part concept map, measurement table and six-step hardware sorting workflow.",
+    "Before content creation main69d14106e250c3b220244bed6de1c6b0c44046aa matched successful production; no guide for current date existed.",
+    "No Amazon credentials, eligibility probe or refresh needed for this informational guide."
+  ],
+  "verificationPlan": [
+    "Production and preview build/check",
+    "Desktop/mobile original map, ordered steps, table, FAQ and review links",
+    "Matching successful Cloudflare commit",
+    "Production and preview check:live for2026-12-07"
+  ],
+  "validation": {
+    "checkedAt": "2026-12-07T10:07:07.917Z",
+    "production": "Build/check passed:102 reviews,29 articles,148 pages,147 sitemap URLs",
+    "preview": "Build/check passed under the preserved GitHub origin and base path",
+    "browser": [
+      {
+        "viewport": "desktop",
+        "title": "RC screws explained: size, head, thread and shoulder",
+        "width": 1440,
+        "scrollWidth": 1425,
+        "concepts": 4,
+        "steps": 6,
+        "rows": 4,
+        "faqs": 4,
+        "sources": 4,
+        "reviewLinks": 2,
+        "table": {
+          "width": 830,
+          "full": 830,
+          "left": 0,
+          "focusable": true
+        }
+      },
+      {
+        "viewport": "mobile",
+        "title": "RC screws explained: size, head, thread and shoulder",
+        "width": 390,
+        "scrollWidth": 390,
+        "concepts": 4,
+        "steps": 6,
+        "rows": 4,
+        "faqs": 4,
+        "sources": 4,
+        "reviewLinks": 2,
+        "table": {
+          "width": 350,
+          "full": 530,
+          "left": 180,
+          "focusable": true
+        }
+      }
+    ],
+    "visual": "Desktop heading/answer/map and mobile diagram, ordered steps, comparison table and expanded FAQ inspected; no page-level overflow",
+    "artifacts": "Ignored output/guide-2026-12-07 contains manuals, rendered pages and QA screenshots"
+  }
+}
