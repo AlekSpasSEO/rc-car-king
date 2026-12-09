@@ -172,3 +172,16 @@ Blue Mini Maxx 107154-1, brown F-150 High Trail 92046-4 and black Kraton EXB V6 
 ## 4 December 2026 review batch
 
 The [dated media manifest](content/evidence/2026-12-04-review-media.json) credits nine official photographs for blue Maxx Slash102076-4, original red Gorgon GROM ARA2130T2 and Comical Hornet58666. Gorgon images come directly from Horizon original-image URLs and match the original manual rather than the later Freedom Flyer. Tamiya captions identify the assembled/painted kit and the promotional scene. No community photos or invented demonstrations are used.
+
+
+## 9 December 2026 review batch
+
+- public/assets/reviews/xmaxx-ultimate-20261209-front.jpg — Traxxas official product-page media, checked 9 December 2026. Source: https://traxxas.com/media/catalog/product/7/7/77097-4-X-Maxx-Ultimate-3Qtr-Front-BLUEX_17837273.jpg
+- public/assets/reviews/xmaxx-ultimate-20261209-side.jpg — Traxxas official product-page media, checked 9 December 2026. Source: https://traxxas.com/media/catalog/product/7/7/77097-4-X-Maxx-Ultimate-Side-BLUEX_17837277.jpg
+- public/assets/reviews/xmaxx-ultimate-20261209-action.jpg — Traxxas official product-page media, checked 9 December 2026. Source: https://traxxas.com/media/catalog/product/7/7/77097-4-X-Maxx-Ultimate-Action-9497-BLUEX_17837333.jpg
+- public/assets/reviews/trx4-sport-hightrail-20261209-front.jpg — Traxxas official product-page media, checked 9 December 2026. Source: https://traxxas.com/media/catalog/product/8/2/82044-4-Sport-High-Trail-3qtr-Front-RED_54280287.jpg
+- public/assets/reviews/trx4-sport-hightrail-20261209-side.jpg — Traxxas official product-page media, checked 9 December 2026. Source: https://traxxas.com/media/catalog/product/8/2/82044-4-Sport-High-Trail-Side-RED_54280275.jpg
+- public/assets/reviews/trx4-sport-hightrail-20261209-rear.jpg — Traxxas official product-page media, checked 9 December 2026. Source: https://traxxas.com/media/catalog/product/8/2/82044-4-Sport-High-Trail-3qtr-Rear-RED_54280272.jpg
+- public/assets/reviews/mojave-exb-v3-20261209-front.jpg — ARRMA / Horizon Hobby official product-page media, checked 9 December 2026. Source: https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw6855048b/Images/ARA/ARA7704V3T1_A2_0561E7N2.jpg
+- public/assets/reviews/mojave-exb-v3-20261209-chassis.jpg — ARRMA / Horizon Hobby official product-page media, checked 9 December 2026. Source: https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw3fcfaff2/Images/ARA/ARA7704V3T1_A92_0561E7N2.jpg
+- public/assets/reviews/mojave-exb-v3-20261209-detail.jpg — ARRMA / Horizon Hobby official product-page media, checked 9 December 2026. Source: https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw6fe6f65e/Images/ARA/ARA7704V3T1_A38_0561E7N2.jpg

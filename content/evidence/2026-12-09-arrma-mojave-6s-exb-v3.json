@@ -1,0 +1,269 @@
+{
+  "review": "arrma/mojave-6s-exb-v3",
+  "checked": "2026-12-09",
+  "exactVehicle": {
+    "brand": "ARRMA",
+    "model": "Mojave 6S EXB V3",
+    "sku": "ARA7704V3T1",
+    "variant": "Black - complete Mojave EXB V3 RTR",
+    "motor": "Firma 4074 2050Kv · 150A Smart V2",
+    "drive": "4WD"
+  },
+  "coreWords": 1929,
+  "archivedIdentity": {
+    "cache": "output/batch-traxxas-arrma/search-15.json",
+    "provider": "Amazon Creators API",
+    "checkedAt": "2026-10-12T23:05:12.922Z",
+    "marketplace": "www.amazon.com",
+    "asin": "B0HK28FGVP",
+    "brand": "ARRMA",
+    "partNumber": "ARA7704V3T1",
+    "model": "ARA7704V3T1",
+    "title": "ARRMA RC Truck 1/7 Mojave 4x4 6S EXB RTR Brushless Desert Truck, Black",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HK28FGVP?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+    "commercialDataRetained": false
+  },
+  "manuals": [
+    {
+      "name": "mojave-manual",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw06cdfc28/Manuals/ARA7704V3-MANUAL-ML.pdf",
+      "bytes": 61245410,
+      "sha256": "e8bb6415140f0033a6e526fa634d556eca474a82b5e65880f4c699accd8977a9"
+    },
+    {
+      "name": "mojave-tech",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw0df764fa/Manuals/ARA7704V3_TECH_PACK.pdf",
+      "bytes": 26934828,
+      "sha256": "ac172ab9b89a03267bb4b5f1398988a8a61f16314a178da640dbfa094cb25205"
+    }
+  ],
+  "sources": [
+    {
+      "name": "ARRMA / Horizon Hobby · exact Mojave 6S EXB ARA7704V3T1",
+      "url": "https://www.horizonhobby.com/product/1-7-mojave-6s-exb-4x4-rtr-brushless-desert-truck-black/ARA7704V3T1.html",
+      "kind": "Manufacturer equipment, specifications, body and USD reference",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "ARRMA · ARA7704V3 multilingual owner manual",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw06cdfc28/Manuals/ARA7704V3-MANUAL-ML.pdf",
+      "kind": "Manufacturer exact battery configurations and operating instructions, especially PDF pages14–21",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "ARRMA Cars Reviews · Mojave 6S V3 versus EXB, 28 October 2026",
+      "url": "https://www.arrmacarsreviews.com/arrma-mojave-6s-v3-vs-exb/",
+      "kind": "Outside affiliate/commercial specification comparison; no measured testing adopted",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Archived Amazon Creators API · B0HK28FGVP exact ARA7704V3T1",
+      "url": "https://www.amazon.com/dp/B0HK28FGVP?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+      "kind": "Previously verified complete-vehicle identity; no live offer claim",
+      "checked": "2026-10-12",
+      "affiliate": true
+    },
+    {
+      "name": "ARRMA · ARA7704V3 exploded tech pack",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw0df764fa/Manuals/ARA7704V3_TECH_PACK.pdf",
+      "kind": "Manufacturer exact EXB assembly and parts reference",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Spektrum · SPMX53S100H5 5000mAh 3S 100C G2 hardcase IC5",
+      "url": "https://www.horizonhobby.com/product/11.1v-5000mah-3s-100c-smart-g2-hardcase-lipo-battery-ic5/SPMX53S100H5.html",
+      "kind": "Manufacturer hardcase identity,138×46×35mm fit and dated USD price",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Spektrum · SPMXC2010 S2200 G2 charger",
+      "url": "https://www.horizonhobby.com/product/s2200-g2-ac-2x200w-smart-charger/SPMXC2010.html",
+      "kind": "Manufacturer compatible Smart G2 charging example and USD reference",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Spektrum · SPMX56S50 6S G2 pack",
+      "url": "https://www.horizonhobby.com/product/22.2v-5000mah-6s-50c-smart-g2-lipo-battery-ic5/SPMX56S50.html",
+      "kind": "Manufacturer Soft Case / Hard Case:No specification; excluded from this basket despite accessory tile",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "RC Car King · standard Mojave 6S V3 full review",
+      "url": "https://rccarking.com/arrma/mojave-6s-v3/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "RC Car King · Mojave 4S BLX full review",
+      "url": "https://rccarking.com/arrma/mojave-4s/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-09"
+    }
+  ],
+  "media": [
+    {
+      "file": "mojave-exb-v3-20261209-front.jpg",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw6855048b/Images/ARA/ARA7704V3T1_A2_0561E7N2.jpg",
+      "bytes": 180483,
+      "sha256": "ecdfd26b14476c7f877fae2e9d4f632fa89f98e74b7dc57ab50cd06a679ddfad"
+    },
+    {
+      "file": "mojave-exb-v3-20261209-chassis.jpg",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw3fcfaff2/Images/ARA/ARA7704V3T1_A92_0561E7N2.jpg",
+      "bytes": 325621,
+      "sha256": "4415ae3e3b76d1e79b3ad65cbabd52041d6e0a98bdd05b864b1fef463b4b8cf8"
+    },
+    {
+      "file": "mojave-exb-v3-20261209-detail.jpg",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw6fe6f65e/Images/ARA/ARA7704V3T1_A38_0561E7N2.jpg",
+      "bytes": 225026,
+      "sha256": "cd52870111c4ef581220a4ace3664d9ba4ae3d70df7ca53a3dcd6c456c247858"
+    }
+  ],
+  "editorialDecisions": [
+    "Rendered exact manual PDF pages14–21 and tech-pack exploded view; no old roller procedures transferred.",
+    "Battery minimum5000mAh/50C,100C recommended; supported total4S/6S hardcase configurations.",
+    "SPMX56S50 accessory tile rejected because manufacturer specifiesSoftCase/HardCaseNo.",
+    "SPMX53S100H5 verified hardcase138x46x35mm,5000mAh100C; S2200G2 charging compatibility.",
+    "849.99+2*87.99+319.99=1345.96 USD subtotal; required bag openly unpriced."
+  ],
+  "publicationBaseline": {
+    "main": "8de09623c444283cdb0461342156d7ac5422f704",
+    "productionDeployment": "dbb230f0-4155-42b3-9ee3-09d2a0433ed1",
+    "matchingSuccess": true,
+    "currentDayReviewCountBefore": 0
+  },
+  "eligibilityGate": "Latest supplied shared-health state remains AssociateNotEligible; December2 sanitized cross-chat status also reported403. No recovery proof found; no credentials read, probes or offer refresh performed.",
+  "verificationPlan": [
+    "Production/preview build and check",
+    "Desktop/mobile product box,official images,rating,table,FAQ and affiliate attributes",
+    "Successful exact-commit Cloudflare main deployment",
+    "Production/preview check:live for2026-12-09"
+  ],
+  "validation": {
+    "checkedAt": "2026-12-09T13:52:39.483Z",
+    "production": "npm run build and npm run check passed:105 reviews,30 articles,152 HTML pages,151 sitemap URLs",
+    "preview": "npm run build and npm run check passed under separate preview origin/base path; docs restored to preview profile",
+    "browser": [
+      {
+        "route": "arrma/mojave-6s-exb-v3/",
+        "viewport": "desktop",
+        "title": "ARRMA Mojave 6S EXB V3 review",
+        "width": 1440,
+        "scrollWidth": 1425,
+        "quickSpecs": 6,
+        "scores": 5,
+        "faqs": 7,
+        "sections": 14,
+        "photos": [
+          {
+            "src": "/rc-car-king/assets/reviews/mojave-exb-v3-20261209-front.jpg",
+            "complete": true,
+            "width": 2000
+          },
+          {
+            "src": "/rc-car-king/assets/reviews/mojave-exb-v3-20261209-chassis.jpg",
+            "complete": true,
+            "width": 2000
+          },
+          {
+            "src": "/rc-car-king/assets/reviews/mojave-exb-v3-20261209-detail.jpg",
+            "complete": true,
+            "width": 2000
+          }
+        ],
+        "affiliate": [
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          }
+        ]
+      },
+      {
+        "route": "arrma/mojave-6s-exb-v3/",
+        "viewport": "mobile",
+        "title": "ARRMA Mojave 6S EXB V3 review",
+        "width": 390,
+        "scrollWidth": 390,
+        "quickSpecs": 6,
+        "scores": 5,
+        "faqs": 7,
+        "sections": 14,
+        "photos": [
+          {
+            "src": "/rc-car-king/assets/reviews/mojave-exb-v3-20261209-front.jpg",
+            "complete": true,
+            "width": 2000
+          },
+          {
+            "src": "/rc-car-king/assets/reviews/mojave-exb-v3-20261209-chassis.jpg",
+            "complete": true,
+            "width": 2000
+          },
+          {
+            "src": "/rc-car-king/assets/reviews/mojave-exb-v3-20261209-detail.jpg",
+            "complete": true,
+            "width": 2000
+          }
+        ],
+        "affiliate": [
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          }
+        ]
+      }
+    ],
+    "visual": "Inspected desktop product boxes,official photos,rating reasons,mobile overviews,FAQs,cost tables and specs; desktop1425/1440px and mobile390/390px without page overflow",
+    "affiliate": "Exact archived ASIN/tag retained with sponsored and nofollow; no unverified Amazon price,stock or discount displayed",
+    "mobileCostTable": {
+      "width": 348,
+      "full": 530,
+      "left": 182,
+      "focusable": true
+    },
+    "mobileTable": "Keyboard-focusable region,350px-scale wrapper; actual horizontal scroll to reference-price column verified and screenshot inspected"
+  }
+}

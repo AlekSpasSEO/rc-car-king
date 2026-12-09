@@ -1,0 +1,547 @@
+{
+  "brand": "Traxxas",
+  "brandSlug": "traxxas",
+  "model": "TRX-4 Sport High Trail Edition",
+  "modelSlug": "trx-4-sport-high-trail",
+  "sku": "82044-4",
+  "headlineLines": [
+    "MORE CLEARANCE.",
+    "SPORT SIMPLICITY."
+  ],
+  "title": "Traxxas TRX-4 Sport High Trail review: clearance with a simpler drivetrain",
+  "dek": "The red 82044-4 adds a factory lift, 110 mm GTS shocks and 2.2-inch wheels to a single-speed, permanently locked TRX-4. Choose it for rough trail obstacles, with the tall stance in mind.",
+  "type": "Trail truck",
+  "use": "Trail driving",
+  "terrain": [
+    "Rocks",
+    "Uneven dirt trails",
+    "Roots and ruts"
+  ],
+  "motor": "Brushed",
+  "power": "Electric",
+  "drive": "4WD",
+  "scale": "1/10",
+  "format": "Assembled RTR; battery and charger separate",
+  "skill": "Beginner with battery-setup support through experienced trail driver",
+  "price": {
+    "amount": 379.95,
+    "currency": "USD",
+    "basis": "Traxxas US Sport High Trail vehicle reference",
+    "source": "https://traxxas.com/trx-4-sport-high-trail-edition-82044-4",
+    "checked": "2026-12-09"
+  },
+  "purchaseNote": "Manufacturer page’s $139.95 3S LiPo/charger completer example brings the basket to $519.90 before four AA cells, tax and shipping.",
+  "overview": "The Sport High Trail suits a trail driver who wants a complete lifted truck without two-speed or remotely switchable axle controls. The red 82044-4 uses a Titan 550 21T brushed motor, XL-5 HV controller, TQ radio and permanently locked front and rear axles. Its clearance is useful; the high stance remains a compromise on side slopes.",
+  "verdict": "Buy the lift for obstacles you actually encounter",
+  "verdictText": "Choose this Sport for the factory lift, large tires and simple controls on uneven trails. Compare the standard-height Sport first if sidehill balance and a lower stance matter more than extra clearance.",
+  "pros": [
+    "Factory long-arm lift, 110 mm GTS shocks and 2.2-inch wheel/tire package",
+    "Single-speed transmission and permanently locked axles simplify operation",
+    "Clipless finished body with rack, scale details and inner fenders",
+    "XL-5 HV offers distinct Trail and Crawl profiles; current listing includes 2075X metal-gear steering"
+  ],
+  "cons": [
+    "Tall stance and roof-mounted detail call for deliberate sidehill line choice",
+    "TQ radio does not include TQi wireless module or TSM",
+    "Battery, charger and four AA transmitter cells are separate",
+    "Decorative beadlock styling and LED-ready details are easy to mistake for functional equipment"
+  ],
+  "bestFor": [
+    "Uneven trail routes where the skid and axles regularly meet roots or rocks",
+    "Drivers who prefer fixed axle locking and a single forward gear",
+    "Buyers who want a finished scale truck without assembling a lift kit"
+  ],
+  "avoidIf": [
+    "Your main goal is a low center of gravity on steep side slopes",
+    "You want selectable differential locking or a two-speed gearbox",
+    "You expect lighting, a powered winch or a complete power basket in the box"
+  ],
+  "quickSpecs": [
+    [
+      "Exact variant",
+      "82044-4 · red complete truck"
+    ],
+    [
+      "Motor / ESC",
+      "Titan 550 21T reverse rotation · XL-5 HV"
+    ],
+    [
+      "Drivetrain",
+      "Single-speed shaft 4WD · locked axles"
+    ],
+    [
+      "Wheelbase",
+      "312 mm"
+    ],
+    [
+      "Center clearance",
+      "99 mm, manufacturer listing"
+    ],
+    [
+      "Wheels / shocks",
+      "2.2-inch · 110 mm GTS"
+    ]
+  ],
+  "rating": {
+    "audience": "Trail driver wanting factory clearance and straightforward single-speed operation",
+    "disclosure": "Research-led editorial buying assessment. The overall rating averages five equally weighted category scores; it is not a measured climbing, grip, runtime or reliability score.",
+    "dimensions": [
+      {
+        "label": "Trail equipment",
+        "score": 8.5,
+        "reason": "The lift, portal axles, larger tires and finished body form a complete factory trail configuration."
+      },
+      {
+        "label": "Control clarity",
+        "score": 8,
+        "reason": "TQ and a single-speed locked drivetrain reduce operating controls, with distinct documented ESC profiles."
+      },
+      {
+        "label": "Setup flexibility",
+        "score": 7.5,
+        "reason": "Threaded GTS shocks and five ESC profiles offer useful choices, while height and fixed axle locking remain inherent compromises."
+      },
+      {
+        "label": "Service documentation",
+        "score": 8.5,
+        "reason": "Exact manual, lift-specific hardware and exploded views support service without relying on standard-height assumptions."
+      },
+      {
+        "label": "Complete-purchase value",
+        "score": 8,
+        "reason": "The $519.90 manufacturer power-basket example is transparent, but batteries and charger must still be ordered separately."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "overview",
+      "nav": "Who it suits",
+      "heading": "Extra height is useful when the route needs it",
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ],
+      "paragraphs": [
+        "The Sport High Trail is an appealing answer to a very specific trail frustration: the truck reaches the obstacle, the tires still have somewhere to go, but the chassis hangs up. Traxxas combines portal axles with a factory long-arm lift and oversize tires to add clearance over the standard-height Sport. That is a concrete reason to consider it. The fact that it looks taller in the parking area is a less useful purchasing test.",
+        "This review covers the red complete 82044-4, not the standard-height 82224-4 Sport or a licensed-body High Trail with different equipment. The manufacturer lists a 312 mm wheelbase, 270 mm width and 99 mm center ground clearance. Keep those dimensions tied to this model when deciding whether a known trail obstacle or storage shelf will suit it.",
+        "Greg Vogel’s RC Driver video titled MEGA Ground Clearance RC Truck! covers this exact Sport High Trail platform. It supplies attributable outside context for the model and factory-lift theme. Its demonstration belongs to RC Driver; this article does not convert it into our own climbing test or a universal sidehill result. The conclusions here are an assessment of the documented configuration."
+      ]
+    },
+    {
+      "id": "package",
+      "nav": "Included and required",
+      "heading": "A finished truck, with the power equipment left to choose",
+      "sourceIndexes": [
+        0,
+        1,
+        3
+      ],
+      "paragraphs": [
+        "The assembled truck includes the Titan 550 21T reverse-rotation brushed motor, XL-5 HV controller, steering servo, TQ 2.4GHz radio and finished clipless body. The rack and scale accessories are fitted as part of the High Trail’s identity. You do not need to buy and install a separate long-arm lift simply to reproduce the advertised stance.",
+        "You do need a compatible drive battery, its charger and four AA transmitter batteries. The manual and product page support 6–7-cell NiMH and 2S–3S LiPo within the stated fit limits. Battery chemistry also affects the controller setup and charging procedure. A connector that plugs in is only one compatibility check; use the exact pack dimensions, chemistry, voltage and instructions.",
+        "The retained Amazon destination is B0C8NXKTWS. Its archived record identifies Traxxas 82044-4-RED, with base model 82044-4. That establishes the previously verified red complete-truck identity without claiming a current retailer check. No stock statement or old offer price is promoted as live. Confirm the package actually being sold before ordering.",
+        "Treat the visible accessories with the same care. The wheels have beadlock detailing but the tires are supplied glued; this is not a promise of removable beadlock rings. The body is LED-ready, with an optional lighting system shown separately. A molded winch detail is not evidence that a functioning powered winch arrives in the box."
+      ],
+      "list": {
+        "title": "The complete first-session basket",
+        "items": [
+          "Red 82044-4 complete truck and supplied TQ transmitter.",
+          "One documented compatible drive battery and the correct charger.",
+          "Four AA transmitter cells.",
+          "Appropriate battery handling/storage arrangements and a clear low-speed trail area."
+        ]
+      }
+    },
+    {
+      "id": "drivetrain",
+      "nav": "Drive and gearing",
+      "heading": "Locked axles keep the Sport’s operating decisions simple",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "The Sport uses a single-speed transmission and permanently locked front and rear axle drives. The product table calls them spools rather than differentials. There is no driver-operated switch to open an axle for a tight turn and relock it at an obstacle. That mechanical simplicity is part of the Sport’s appeal, especially for a driver who wants to focus on throttle and line placement.",
+        "A locked axle couples the wheels rather than allowing the inside and outside wheels to rotate freely at different speeds. It can maintain drive when one tire loses traction, but it also means the tires must accommodate different path lengths during a turn. On a high-grip surface, steering scrub is a reason to take a considered line, not an automatic sign that the electronics are weak.",
+        "Portal reduction places additional gearing at the wheel ends and lifts the central axle housing relative to the wheel centers. The long-arm lift is a separate package of geometry and suspension changes. These mechanisms work together in this truck, but they do not mean that all parts from a standard Sport should be ordered by appearance or presumed to fit every lifted assembly.",
+        "The Titan 550’s 21T specification describes its brushed winding and the required reverse-rotation arrangement. It is not comparable to a brushless Kv number as though the two were a speed ranking. Retain the prescribed motor and controller pairing when assessing battery choices. This is a crawling and trail configuration, not a low-cost route to basher speed."
+      ]
+    },
+    {
+      "id": "controls",
+      "nav": "ESC and radio",
+      "heading": "Trail and Crawl modes change how the trigger feels",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "The supplied TQ is a two-channel transmitter, controlling steering and throttle. It is not the TQi wireless-module package fitted to some other Traxxas trucks. A spare output on the receiver does not add a transmitter switch or make optional lighting and drivetrain functions factory controllable. Buy the truck around the equipment it actually includes.",
+        "The XL-5 HV offers five drive profiles. The current manual identifies Trail as the factory profile, with drag braking at neutral. Crawl uses immediate reverse and stronger hill-holding behavior. Those distinctions matter when moving slowly near a ledge: changing profiles can change the response expected from the same trigger movement.",
+        "Use the manual’s exact profile selection instructions and test the selected behavior in an appropriate clear area before committing to a technical line. The profile table is a description of controller behavior, not a guarantee that the truck will remain stationary on every slope. Tire contact, surface and the vehicle’s position still matter.",
+        "Low-voltage detection must remain correctly configured for the installed chemistry. Do not disable it to extend a LiPo run. Our dedicated XL-5 HV Trail/Crawl guide explains the documented differences; it should supplement, rather than replace, the actual 82044-4 instructions. Avoid making radio, profile and mechanical changes together before the baseline is understood."
+      ]
+    },
+    {
+      "id": "steering",
+      "nav": "Lift and steering",
+      "heading": "The factory lift is more than longer shocks",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "The High Trail package uses extended 110 mm GTS shocks, longer links and associated driveshaft and servo-mount changes. The point of a complete lift system is to keep those components working as a matched arrangement. Installing one leftover standard-height part without checking the exact drawing can change travel or clearance in ways that are difficult to recognize from a photograph.",
+        "Traxxas lists a 2075X metal-gear digital steering servo on the current product page. That is more specific than describing every Sport as having the same older plastic-geared unit. Even with metal gears, avoid forcing a tire wedged between rocks. Check steering freedom and link condition before deciding that additional servo torque is the solution.",
+        "The oil-filled GTS shocks have threaded adjustment collars. Keep ride-height changes distinct from damping changes and from the lift kit’s structural geometry. More spring preload does not reproduce a different shock piston or fluid. Start with the documented factory arrangement, then make changes for a clearly identified trail problem.",
+        "A lifted truck places more of its structure higher above the contact patches. That is a reason to be deliberate across side slopes and abrupt transitions, even when the center clearance looks generous. We do not assign a measured rollover angle. Compare lines and choose a lower configuration if sideways balance is your primary buying priority."
+      ]
+    },
+    {
+      "id": "terrain",
+      "nav": "Trail fit",
+      "heading": "Big tires and clearance do not solve every rock problem",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "The Canyon Trail package uses 2.2-inch wheels and larger tires than a standard-height Sport. The manufacturer describes S1 compound and two-stage foam inserts. Those are construction facts rather than our measured grip results. A tire can gain clearance from its diameter while also changing leverage, body clearance and the way a vehicle meets a small obstacle.",
+        "Use the truck for rough dirt routes, roots, ruts and rocks where clearance is useful, with line choice matched to the available tire contact. A high bumper can approach a face that still presents a difficult breakover or exit. The published approach and departure numbers describe geometry, not a promise to climb an obstacle of the same angle in all conditions.",
+        "On smoother compact trails, the standard-height Sport may already provide sufficient axle clearance without the taller stance. On a very technical course, a lower truck can be a sensible preference even if it needs another line over one central rock. Buy for the whole route you drive, not just the obstacle that makes the tallest truck look most impressive.",
+        "The waterproof-electronics language also needs the operating limits beside it. The manual gives wet-running precautions, excludes saltwater exposure and assigns extra maintenance afterward. It also specifically cautions about battery suitability in wet conditions. This review does not turn a stream photograph into approval for submerging the motor, transmitter or any chosen battery."
+      ]
+    },
+    {
+      "id": "body",
+      "nav": "Body and service",
+      "heading": "The rack adds character and another inspection area",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "The finished pickup body has a molded grille, snorkel, mirrors and expedition rack with scale equipment. That makes the Sport High Trail visually different from a plain training crawler. Check the mounting of those details after a rollover, and remember their location when choosing a line under branches. They are body accessories, not cargo you need to add for basic operation.",
+        "The clipless system releases from under the fender area and integrates with the inner-fender arrangement. Confirm the body is fully seated after changing a battery. Its clean exterior depends on hidden hardware doing its job; forcing a misaligned body downward is not a useful substitute for checking the latches.",
+        "Ownership includes more geared locations than a simple straight-axle truck because of the portals. The exact manual supplies service and wet-use guidance for those gearboxes, the transmission and the brushed motor. Keep that documentation with the High Trail-specific exploded views. The generic phrase maintenance-free should never erase the actual inspection and cleaning instructions.",
+        "For an initial tool basket, use the included tools to identify the relevant sizes and add better-fitting drivers as needed for the tasks you perform. There is no need to begin with a speculative list of modifications. A documented stock truck is easier to understand than one with new wheels, extra brass, different springs and an unfamiliar servo installed before its first trail."
+      ]
+    },
+    {
+      "id": "cost",
+      "nav": "Startup basket",
+      "heading": "The manufacturer example totals $519.90 before AAs",
+      "sourceIndexes": [
+        0
+      ],
+      "paragraphs": [
+        "On 9 December 2026, the US manufacturer page lists the vehicle at $379.95 and offers a 3S LiPo completer with an EZ-Peak charger for an additional $139.95. That produces a $519.90 example basket before four AA transmitter cells, tax, shipping and any battery handling or storage equipment you still need.",
+        "The page’s shipping or retail status is separate from this dated reference. The amount is not a live Amazon offer. Confirm the exact bundle contents and pack fit before purchase; a similarly named charger or a battery of the same capacity may still differ in chemistry, dimensions or supported cell count.",
+        "An existing compatible battery and charger can reduce the required purchase, but compare the whole usable setup. Optional lights, a powered winch and cosmetic equipment should stay outside the first-session essentials. If the purpose is to learn trail driving, money left for a suitable battery, basic tools and an accessible venue is more useful than a truck delivered with an unfinished power plan."
+      ],
+      "table": {
+        "caption": "Dated USD manufacturer basket · 9 December 2026",
+        "columns": [
+          "Item",
+          "Included or required",
+          "Reference"
+        ],
+        "rows": [
+          [
+            "Sport High Trail 82044-4",
+            "Complete vehicle and radio",
+            "$379.95"
+          ],
+          [
+            "3S LiPo / EZ-Peak completer",
+            "Optional manufacturer power bundle shown with vehicle",
+            "$139.95"
+          ],
+          [
+            "Power-equipped subtotal",
+            "Before AA cells, tax and shipping",
+            "$519.90"
+          ],
+          [
+            "Four AA cells",
+            "Required separately; local cost not quoted",
+            "Add locally"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternatives",
+      "nav": "Other complete crawlers",
+      "heading": "Compare height and operating features separately",
+      "sourceIndexes": [
+        4,
+        5
+      ],
+      "paragraphs": [
+        "The standard-height TRX-4 Sport 82224-4 is the first comparison. It preserves the simple Sport idea with a lower stance and its own tire and body package. Choose it if your trail seldom uses the High Trail’s added clearance or if sidehill balance is the more frequent concern. Read its exact package because standard-height revisions and radio details should not be inferred from this page.",
+        "The TRX-4 Ford F-150 High Trail is a complete alternative for a driver who wants the licensed body and its documented drivetrain functions. That is a different purchase proposition from adding height to the Sport. Compare the actual transmission, differential controls, wheelbase and price rather than treating every High Trail as mechanically identical.",
+        "Our full reviews give each complete vehicle its own equipment and startup-cost basis. Neither choice needs to be declared an objective winner. The useful distinction is whether you want the Sport’s straightforward fixed arrangement, a lower truck, or the extra functions and body style of another documented RTR."
+      ],
+      "table": {
+        "caption": "Complete vehicles to compare",
+        "columns": [
+          "Vehicle",
+          "Why compare",
+          "Check carefully"
+        ],
+        "rows": [
+          [
+            "TRX-4 Sport 82224-4",
+            "Lower Sport stance",
+            "Current exact package and tire size"
+          ],
+          [
+            "TRX-4 Ford F-150 High Trail",
+            "Licensed body and different operating features",
+            "Wheelbase, transmission and axle controls"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "verdict",
+      "nav": "Final call",
+      "heading": "Keep the Sport’s purpose in view",
+      "paragraphs": [
+        "I would buy the Sport High Trail for a rough route where its factory clearance and large tires solve a recurring access problem. Its single-speed locked drivetrain, simple radio and finished body make that a coherent trail package. You can spend the first sessions learning placement rather than assembling a lift system.",
+        "I would compare the lower Sport first for a route dominated by sideways balance rather than central obstacles. The taller version should earn its place through terrain fit. With the complete $519.90 example basket understood and the correct battery setup in hand, the red 82044-4 is an approachable way into this specific lifted configuration."
+      ]
+    }
+  ],
+  "specs": [
+    [
+      "Exact model",
+      "82044-4 · red complete Sport High Trail"
+    ],
+    [
+      "Scale / drive",
+      "1/10 · shaft 4WD"
+    ],
+    [
+      "Motor",
+      "Titan 550 21T, reverse rotation, brushed"
+    ],
+    [
+      "Controller",
+      "XL-5 HV"
+    ],
+    [
+      "Transmission",
+      "Single speed"
+    ],
+    [
+      "Front / rear axles",
+      "Permanently locked spool drives; no remote unlocking"
+    ],
+    [
+      "Axle type",
+      "Portal"
+    ],
+    [
+      "Chassis",
+      "Steel ladder frame"
+    ],
+    [
+      "Length / width / height",
+      "564 / 270 / 275 mm, manufacturer listing"
+    ],
+    [
+      "Wheelbase",
+      "312 mm"
+    ],
+    [
+      "Center ground clearance",
+      "99 mm, listed"
+    ],
+    [
+      "Listed weight",
+      "3.20 kg"
+    ],
+    [
+      "Shocks",
+      "110 mm GTS, oil-filled threaded aluminum"
+    ],
+    [
+      "Wheels / tires",
+      "2.2-inch wheels, glued Canyon Trail tires with beadlock styling"
+    ],
+    [
+      "Steering servo",
+      "2075X metal-gear digital, current manufacturer listing"
+    ],
+    [
+      "Radio",
+      "TQ 2-channel 2.4GHz"
+    ],
+    [
+      "Receiver",
+      "6519, 3-channel"
+    ],
+    [
+      "Drive battery",
+      "6–7-cell NiMH or 2S–3S LiPo, compatible fit and setup required"
+    ],
+    [
+      "Battery tray",
+      "159 × 47 mm; listed retention heights 23 / 26 mm"
+    ],
+    [
+      "Included power equipment",
+      "Drive battery, charger and four AAs not included"
+    ],
+    [
+      "Body / lights",
+      "Finished clipless pickup; LED-ready, lights optional"
+    ],
+    [
+      "Manufacturer reference",
+      "USD $379.95 vehicle only · 9 December 2026"
+    ],
+    [
+      "Affiliate identity",
+      "B0C8NXKTWS · archived 82044-4-RED match, 12 October 2026"
+    ]
+  ],
+  "faqs": [
+    {
+      "question": "Does the Sport High Trail have a two-speed gearbox?",
+      "answer": "No. The reviewed 82044-4 has a single-speed transmission and permanently locked front and rear axle drives."
+    },
+    {
+      "question": "Can I unlock the differentials from the radio?",
+      "answer": "No. This Sport uses fixed spool drives. Do not transfer switchable-locking instructions from another TRX-4 variant."
+    },
+    {
+      "question": "Are the wheels functional beadlocks?",
+      "answer": "The manufacturer describes glued tires on wheels with beadlock detailing. Decorative styling is not the same as a removable beadlock tire-retention system."
+    },
+    {
+      "question": "Are lights and a powered winch included?",
+      "answer": "The body is LED-ready and scale details are fitted, but the documented powered lighting and winch systems are separate accessories."
+    },
+    {
+      "question": "What battery does it need?",
+      "answer": "The documented options are compatible 6–7-cell NiMH or 2S–3S LiPo, within the tray and retention limits. Use the chemistry-appropriate charger and controller setting."
+    },
+    {
+      "question": "Is the red Amazon listing freshly verified?",
+      "answer": "No. The exact red 82044-4-RED identity is retained from the archived 12 October 2026 record. No current Amazon price or availability is claimed."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Traxxas · exact TRX-4 Sport High Trail Edition 82044-4",
+      "url": "https://traxxas.com/trx-4-sport-high-trail-edition-82044-4",
+      "kind": "Manufacturer vehicle, current equipment, package and USD bundle references",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Traxxas · 82044-4 English owner manual R01",
+      "url": "https://traxxas.com/media/productattach/C-82044-4/2/82044-4-OM-EN-R01.pdf",
+      "kind": "Manufacturer battery, XL-5 HV profiles, wet-use limits and service",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Greg Vogel, RC Driver · MEGA Ground Clearance RC Truck! Traxxas TRX-4 Sport High Trail",
+      "url": "https://www.youtube.com/watch?v=J-zQPMZ58L0",
+      "kind": "Independent exact-platform presentation; driving belongs to its author",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Archived Amazon Creators API · B0C8NXKTWS red 82044-4-RED complete truck",
+      "url": "https://www.amazon.com/dp/B0C8NXKTWS?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+      "kind": "Previously verified exact color/package identity; no live offer claim",
+      "checked": "2026-10-12",
+      "affiliate": true
+    },
+    {
+      "name": "RC Car King · TRX-4 Sport full review",
+      "url": "https://rccarking.com/traxxas/trx-4-sport/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "RC Car King · TRX-4 Ford F-150 High Trail full review",
+      "url": "https://rccarking.com/traxxas/trx-4-ford-f150-high-trail/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "RC Car King · XL-5 HV Trail and Crawl profiles",
+      "url": "https://rccarking.com/guides/trx-4-xl-5-hv-trail-crawl-brake-modes/",
+      "kind": "Related exact-controller guide",
+      "checked": "2026-12-09"
+    }
+  ],
+  "updated": "2026-12-09",
+  "published": "2026-12-09",
+  "updatedAt": "2026-12-09T13:48:47.379Z",
+  "publishedAt": "2026-12-09T13:48:47.379Z",
+  "status": "published",
+  "handsOn": false,
+  "vehicleScope": "Complete RC car",
+  "reviewType": "Research-led specification review",
+  "author": {
+    "name": "The Garage Editor",
+    "role": "RC Car King editorial voice",
+    "note": "Original research-led buying analysis. No physical testing or ownership experience is claimed."
+  },
+  "amazon": {
+    "asin": "B0C8NXKTWS",
+    "marketplace": "www.amazon.com",
+    "variant": "Red - complete Sport High Trail",
+    "sku": "82044-4",
+    "apiSku": "82044-4-RED",
+    "identityNote": "Manufacturer base model82044-4; archived exact PartNumber82044-4-RED is the documented red body variant.",
+    "detailPageUrl": "https://www.amazon.com/dp/B0C8NXKTWS?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+    "provider": "Amazon Creators API",
+    "verifiedAt": "2026-10-12T23:04:25.467Z",
+    "partnerTag": "coffeedant03-20"
+  },
+  "image": "reviews/trx4-sport-hightrail-20261209-front.jpg",
+  "imageAlt": "Official Traxxas photograph of the red Sport High Trail 82044-4.",
+  "imageCaption": "Official Traxxas photograph of the red Sport High Trail 82044-4.",
+  "imageCredit": {
+    "name": "Traxxas",
+    "url": "https://traxxas.com/media/catalog/product/8/2/82044-4-Sport-High-Trail-3qtr-Front-RED_54280287.jpg",
+    "kind": "Official manufacturer photography"
+  },
+  "gallery": [
+    {
+      "image": "reviews/trx4-sport-hightrail-20261209-side.jpg",
+      "alt": "Official red Sport High Trail side view, showing the lift, rack and tire package.",
+      "caption": "Official red Sport High Trail side view, showing the lift, rack and tire package.",
+      "source": "https://traxxas.com/media/catalog/product/8/2/82044-4-Sport-High-Trail-Side-RED_54280275.jpg",
+      "creditName": "Traxxas",
+      "credit": {
+        "name": "Traxxas",
+        "url": "https://traxxas.com/media/catalog/product/8/2/82044-4-Sport-High-Trail-Side-RED_54280275.jpg"
+      }
+    },
+    {
+      "image": "reviews/trx4-sport-hightrail-20261209-rear.jpg",
+      "alt": "Official rear-quarter view of the finished red body and expedition rack.",
+      "caption": "Official rear-quarter view of the finished red body and expedition rack.",
+      "source": "https://traxxas.com/media/catalog/product/8/2/82044-4-Sport-High-Trail-3qtr-Rear-RED_54280272.jpg",
+      "creditName": "Traxxas",
+      "credit": {
+        "name": "Traxxas",
+        "url": "https://traxxas.com/media/catalog/product/8/2/82044-4-Sport-High-Trail-3qtr-Rear-RED_54280272.jpg"
+      }
+    }
+  ],
+  "evidenceNote": "Exact current manufacturer product documentation and the named manual establish the reviewed package, motor, drivetrain and setup limits. Independent material is attributed with generation limits stated in the article. The Amazon identity is reused from the archived exact-product record; no fresh catalog call, price or availability check is claimed. Manufacturer photographs and illustrations are credited. Our category scores assess documented equipment and buyer fit; we have not driven, measured, crash-tested or owned this vehicle.",
+  "revisionNote": "First published 9 December 2026 with current manufacturer research and an explicitly historical affiliate identity. No backdating or catch-up publication.",
+  "seo": {
+    "title": "TRX-4 Sport High Trail 82044-4 Review | RC Car King",
+    "description": "Review of the red TRX-4 Sport High Trail 82044-4: factory lift, locked axles, XL-5 HV modes, terrain fit, required equipment and startup costs."
+  }
+}

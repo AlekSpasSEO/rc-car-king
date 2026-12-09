@@ -1,0 +1,540 @@
+{
+  "brand": "Traxxas",
+  "brandSlug": "traxxas",
+  "model": "X-Maxx Ultimate",
+  "modelSlug": "x-maxx-ultimate",
+  "sku": "77097-4",
+  "headlineLines": [
+    "BIG TRUCK.",
+    "FACTORY OPTIONS."
+  ],
+  "title": "Traxxas X-Maxx Ultimate review: buy the hardware, budget for the size",
+  "dek": "The blue 77097-4 combines the 1200XL/VXL-8s power system with factory aluminum, belted tires and upgraded steering. Its biggest requirement is still a suitable place to run.",
+  "type": "Monster truck",
+  "use": "Bashing",
+  "terrain": [
+    "Open dirt",
+    "Short grass",
+    "Rough open ground"
+  ],
+  "motor": "Brushless",
+  "power": "Electric",
+  "drive": "4WD",
+  "scale": "X-Truck",
+  "format": "Assembled RTR; batteries and charger separate",
+  "skill": "Experienced large-truck driver",
+  "price": {
+    "amount": 1599.95,
+    "currency": "USD",
+    "basis": "Traxxas US X-Maxx Ultimate vehicle reference",
+    "checked": "2026-12-09",
+    "source": "https://traxxas.com/x-maxx-ultimate-77097-4"
+  },
+  "purchaseNote": "Example manufacturer power basket: $2,099.90 for truck plus 2997 dual-4S battery/charger pack, before four AA cells, tax and shipping.",
+  "overview": "The X-Maxx Ultimate is for an experienced owner who wants the factory steering, driveline and aluminum package together. The blue 77097-4 is a very large shaft-driven 4WD truck with a 1275Kv 1200XL motor, VXL-8s controller and two drive-battery compartments. Buy it only after checking transport, storage and a genuinely suitable open venue.",
+  "verdict": "Choose the Ultimate when the factory equipment is your actual shopping list",
+  "verdictText": "The included options make a coherent X-Maxx package for a prepared large-truck owner. A smaller Maxx or a standard X-Maxx is the stronger starting point when venue size or the value of those options is uncertain.",
+  "pros": [
+    "Factory aluminum suspension carriers, differential housings and steering bellcranks",
+    "Belted 8.4-inch Sledgehammer tires and heavy-duty steel CV driveline",
+    "2085RL metal-gear servo and wireless-module-equipped TQi radio",
+    "Clipless reinforced body and documented modular service access"
+  ],
+  "cons": [
+    "$1,599.95 vehicle reference; two LiPos and a suitable charger still required",
+    "779 mm length and 540 mm width impose real transport and venue demands",
+    "Manufacturer page contains conflicting weight units and wheel-interface wording",
+    "Ultimate hardware does not establish measured crash immunity or lower running costs"
+  ],
+  "bestFor": [
+    "Experienced bashers who want the listed factory options together",
+    "Owners with suitable open ground, transport and a large-truck maintenance plan",
+    "Buyers prepared to manage two matching drive packs"
+  ],
+  "avoidIf": [
+    "Your only location is a small or shared yard",
+    "You want the lowest-cost route into off-road RC",
+    "You expect the Ultimate label to eliminate inspections or damage"
+  ],
+  "quickSpecs": [
+    [
+      "Exact variant",
+      "77097-4 · blue complete RTR"
+    ],
+    [
+      "Motor / ESC",
+      "1200XL 1275Kv · VXL-8s"
+    ],
+    [
+      "Drivetrain",
+      "Shaft 4WD · torque-biasing center drive"
+    ],
+    [
+      "Wheelbase",
+      "480 mm"
+    ],
+    [
+      "Size",
+      "779 × 540 × 355 mm"
+    ],
+    [
+      "Required power",
+      "Two matching LiPos; charger and four AAs separate"
+    ]
+  ],
+  "rating": {
+    "audience": "Experienced large-truck buyer seeking the complete factory Ultimate hardware package",
+    "disclosure": "Research-led editorial buying assessment. Five equally weighted category scores are averaged; this is not a measured handling, speed, crash or reliability result.",
+    "dimensions": [
+      {
+        "label": "Factory equipment",
+        "score": 9,
+        "reason": "Aluminum carriers and housings, upgraded steering and belted tires are supplied together."
+      },
+      {
+        "label": "Power-package clarity",
+        "score": 7,
+        "reason": "Exact manual identifies matching LiPo requirements, but both batteries and charging equipment are separate purchases."
+      },
+      {
+        "label": "Adjustment and controls",
+        "score": 8,
+        "reason": "TQi wireless module, TSM, ESC profiles and mechanical adjustments are documented without requiring an accessory radio purchase."
+      },
+      {
+        "label": "Service documentation",
+        "score": 8,
+        "reason": "Modular drawings and a current R06 manual support service; the product page’s inconsistent specifications need care."
+      },
+      {
+        "label": "Complete-purchase value",
+        "score": 6,
+        "reason": "The $2,099.90 example before AAs and incidental costs only makes sense when the factory options would otherwise be purchased."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "overview",
+      "nav": "The buying case",
+      "heading": "Start with the place you will drive it",
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ],
+      "paragraphs": [
+        "At 779 mm long and 540 mm wide, the X-Maxx Ultimate asks a different question from a normal first RC truck: where will it actually go? A large-looking patch of grass from the pavement may contain paths, dogs, drainage channels and blind approaches once you stand at driving height. The R06 manual specifically calls for a large operating area and a friend acting as a spotter. That requirement belongs in the buying decision before the optional gearing or aluminum finish.",
+        "The Ultimate’s appeal is the assembled hardware bundle. Traxxas fits aluminum carriers, differential housings, motor mounts and steering bellcranks, plus a stronger steering arrangement and belted tires. An owner who already wants those particular components can evaluate one documented factory configuration. An owner satisfied with a standard X-Maxx has a much weaker reason to pay extra merely because the option list is long.",
+        "Greg Vogel’s March 2024 RC Driver coverage presents an earlier X-Maxx Ultimate and its option-package rationale. It is useful historical buying context, but its quoted price and featured hardware are not our current specification. This review uses today’s 77097-4 page and R06 manual. We have not repeated Vogel’s driving, measured the current truck or assumed an earlier Ultimate test proves the latest version’s durability."
+      ]
+    },
+    {
+      "id": "package",
+      "nav": "What arrives",
+      "heading": "RTR leaves a substantial power purchase",
+      "sourceIndexes": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "paragraphs": [
+        "The reviewed identity is the blue complete X-Maxx Ultimate 77097-4. The box supplies the assembled truck, painted clipless body, installed 1200XL motor and VXL-8s controller, TQi radio with wireless module, and maintenance tools. The drive batteries, charger and four transmitter AAs remain separate. A replacement shell or a standard X-Maxx listing does not satisfy this exact package.",
+        "Traxxas recommends two 6700mAh 4S packs for its 8S example. The manual requires two identical LiPos and excludes NiMH. Its charger table also matters: a charger carrying the EZ-Peak name is not automatically 4S-capable. Choose the documented pack and charger combination rather than transferring a smaller Traxxas truck’s power equipment without checking it.",
+        "The affiliate destination reuses the archived 12 October 2026 exact-ASIN record for B0FLMTWNJB. It is an identity reference, not a fresh stock, seller or price check. Traxxas has continued updating 77097-4 documentation, so confirm the blue listing’s supplied equipment against the current specification when ordering. Commercial snapshots from that old check are not used as current offers."
+      ],
+      "list": {
+        "title": "Before placing the order",
+        "items": [
+          "Confirm blue complete 77097-4, not a body or a standard X-Maxx.",
+          "Plan two matching compatible LiPos and a charger supporting each pack’s cell count.",
+          "Allow four AA transmitter cells and suitable battery handling/storage equipment.",
+          "Measure the available vehicle storage and transport space."
+        ]
+      }
+    },
+    {
+      "id": "drivetrain",
+      "nav": "Motor and drive",
+      "heading": "The center drive is part of the ownership story",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "The 1275Kv Velineon 1200XL is a sensorless brushless motor paired with VXL-8s. Kv describes motor speed per volt under its stated convention; it is not the truck’s road speed. The manufacturer’s 50-plus-mph claim requires two 4S batteries and optional speed gearing. Treat it as a conditional manufacturer claim, not a result on the stock setup or any particular patch of grass.",
+        "Power passes through shaft-driven 4WD, steel CV shafts and a torque-biasing center drive. Traxxas also documents a cush-drive element. These components have different service jobs: the manual calls for inspection of cush-drive play and identifies a separate detailed procedure for the center unit. Calling everything in the middle a differential or a slipper would make the wrong maintenance advice easy to follow.",
+        "Machined steel pinion and spur gears and aluminum motor mounts are tangible included equipment. The current keyed mounting system provides predefined mesh positions for supported gearing. Keep the installed gear combination tied to its actual chart; an older X-Maxx video or another truck’s pin locations cannot establish the correct position on this revision.",
+        "The large motor and dual cooling fans still depend on airflow and sensible loading. Tall grass, heavy mud and deep sand can demand sustained current even without a high road speed. The R06 protection discussion specifically includes unsuitable gearing and difficult terrain among overheating concerns. A thermal intervention is information to investigate, not a prompt to reconnect and repeat the same run."
+      ]
+    },
+    {
+      "id": "controls",
+      "nav": "Radio and setup",
+      "heading": "Use the controls to establish a repeatable baseline",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "TQi, its factory wireless module and Traxxas Stability Management are included. The module connects the radio’s setup and telemetry functions to the Traxxas Link app. That is useful for keeping a recorded configuration, especially if more than one person drives the truck. It does not turn telemetry estimates into a calibrated speed test or make assistance a substitute for mechanical steering checks.",
+        "The VXL-8s manual documents Sport, Race and Training profiles. Training reduces forward and reverse output while retaining full braking; Race removes reverse. Those are controller profiles, with their own exact programming procedure. They do not alter the truck’s dimensions, mass or available stopping space, and a reduced setting is not a reason to use an unsuitable venue.",
+        "For a first run, retain the factory gearing and document the selected profile before exploring more adjustments. Check direction and radio operation using the model’s instructions, then begin with controlled acceleration and generous stopping room. If setup is unfamiliar, get experienced help with this exact system. The large-truck purchase is a poor place to learn several unknown electrical changes simultaneously."
+      ]
+    },
+    {
+      "id": "steering",
+      "nav": "Steering and suspension",
+      "heading": "Expensive steering hardware still needs freedom to move",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "The current page identifies a 2085RL metal-gear servo with 650 oz-in manufacturer torque at 6.0V, an aluminum double-shear horn, aluminum bellcranks and a heavy-duty saver spring. Those specifications distinguish the current hardware from older 2085X references. They do not give permission to alter receiver voltage or to force a wheel that is trapped against terrain.",
+        "The saver and linkages remain inspection points. Check visible damage, binding and loose connections after contact rather than using additional trim to disguise a changed center. Our servo-saver guide explains how compliance differs from free play. Model-specific repair and centering instructions still govern the actual assembly.",
+        "GTX aluminum threaded shocks use TiN-coated shafts. R06 identifies factory 30W oil and recommends making relevant shock changes in axle pairs. Keep the original baseline written down before changing oil, springs or ride height. More preload changes the static position; it does not by itself establish an appropriate damping setting.",
+        "The manual’s ride-height guidance relates to suspension-arm position. Raising the truck simply because the threaded collars allow it is not automatically useful on a fast cornering course. Choose a setup question you can assess on the same terrain, make one documented change and retain enough information to reverse it."
+      ]
+    },
+    {
+      "id": "terrain",
+      "nav": "Tires and terrain",
+      "heading": "Belted tires control growth, not the whole driving environment",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "The included Sledgehammer tires are listed at 8.4 inches tall. Belting is intended to restrain tire growth under rotation. That explains a construction choice; it does not supply our own measured grip or ballooning result. The open tread and large diameter point toward open off-road ground rather than a small smooth touring-car course.",
+        "Avoid treating every rough surface as an invitation to more throttle. A fixed obstacle that catches one wheel can load steering and suspension abruptly. A drainage ditch can be difficult to judge behind the broad body. Walk the site and choose lines that leave recovery and braking options, with the spotter positioned to see approaches.",
+        "Plan shorter initial sessions while learning the truck’s footprint and load on your terrain. No runtime is promised here: pack capacity, surface, gearing and driving all change consumption. Inspect cooling airflow and tire condition between runs, and follow the manual’s wet-use limitations rather than reading waterproof electronics as a maintenance exemption."
+      ]
+    },
+    {
+      "id": "body",
+      "nav": "Access and ownership",
+      "heading": "The modular chassis helps service; it does not make the truck small",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "The painted body uses a rear pivoting clipless latch and internal reinforcement. Body access is convenient when two packs must be installed and removed, but confirm the latch is seated before running. The body’s frame and protection pieces are part of the documented assembly. A bare replacement shell will not necessarily arrive with that complete hardware.",
+        "R06 explains removal of front and rear suspension modules. That gives an owner a defined service route instead of guessing which adjacent screws release an assembly. It still involves multiple fasteners and, for rear access, motor wiring and the temperature-sensor arrangement. Use the actual instructions and preserve hardware locations; modular does not mean an instant tool-free rebuild.",
+        "There are two unresolved product-page inconsistencies. The weight is printed as 22.20 lb and 9.5 kg, which do not convert to the same mass. Driveline text describes 24mm wheel hexes while newer axle prose mentions 17mm splined axles. This review does not convert those conflicting phrases into a universal wheel-fit recommendation. Check the current wheel, hub and axle drawings before ordering replacements.",
+        "A useful ownership plan includes a place to clean the truck, a stand that supports it securely and room to remove its body and packs. Those needs are easier to arrange before delivery. The large tires and upgraded pieces also mean that a repair budget should be based on the exact Ultimate parts, not an assumption that all Maxx-family hardware interchanges."
+      ]
+    },
+    {
+      "id": "cost",
+      "nav": "Startup cost",
+      "heading": "A documented power basket reaches $2,099.90",
+      "sourceIndexes": [
+        0,
+        3
+      ],
+      "paragraphs": [
+        "The dated US manufacturer vehicle reference is $1,599.95. Traxxas lists the 2997 dual-4S completer at $499.95, containing the matching 6700mAh 4S batteries and EZ-Peak Live Dual charger recommended alongside this truck. Together that is $2,099.90 before the four AA cells, tax, shipping and any site-specific handling or storage equipment.",
+        "That example is a transparent manufacturer basket, not the cheapest possible configuration or an Amazon quote. If you already own compatible equipment, subtract only what actually meets the pack, connector, fit and charger requirements. A single suitable pack on the bench does not complete a two-pack vehicle.",
+        "The strongest comparison is the cost of the configuration you would genuinely keep. If a standard X-Maxx would remain standard, the Ultimate’s advertised option value is not money automatically saved. If you would purchase the same listed equipment immediately, compare the complete baskets and the convenience of the factory configuration."
+      ],
+      "table": {
+        "caption": "US manufacturer reference basket · checked 9 December 2026",
+        "columns": [
+          "Item",
+          "Basis",
+          "USD"
+        ],
+        "rows": [
+          [
+            "X-Maxx Ultimate 77097-4",
+            "Vehicle only",
+            "$1,599.95"
+          ],
+          [
+            "2997 completer",
+            "Two 6700mAh 4S packs and recommended dual charger",
+            "$499.95"
+          ],
+          [
+            "Power-equipped subtotal",
+            "Before AAs, tax, shipping and other required handling equipment",
+            "$2,099.90"
+          ],
+          [
+            "Four AA transmitter cells",
+            "Required separately; local cost not quoted",
+            "Add locally"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternatives",
+      "nav": "Other complete trucks",
+      "heading": "Compare the job before comparing voltage",
+      "sourceIndexes": [
+        5,
+        6
+      ],
+      "paragraphs": [
+        "The Maxx Ultimate is a smaller complete alternative when the factory-option idea appeals but X-Maxx transport and venue requirements do not. It uses a different power system and scale of hardware. Read its own startup basket instead of assuming your two-pack X-Maxx plan carries across.",
+        "The Maxx Slash offers a different complete-truck layout and body style for owners interested in broad off-road running rather than the tallest monster-truck stance. Neither alternative is a promise of identical behavior in a smaller box. The useful question is whether it fits your available ground and the kind of lines you want to drive.",
+        "Within the X-Maxx family, evaluate the standard current truck against the Ultimate’s actual included equipment. Confirm generation and gearing rather than comparing a discounted old listing with today’s specification as though only the color changed. A good shortlist should explain the required compromises, not make the largest number the winner."
+      ],
+      "table": {
+        "caption": "Complete-vehicle alternatives already reviewed",
+        "columns": [
+          "Vehicle",
+          "Why compare it",
+          "Main distinction"
+        ],
+        "rows": [
+          [
+            "Traxxas Maxx Ultimate",
+            "Factory-option approach in a smaller truck",
+            "Different 4S package and footprint"
+          ],
+          [
+            "Traxxas Maxx Slash",
+            "Large off-road truck with short-course body",
+            "Different chassis, tires and power basket"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "verdict",
+      "nav": "The verdict",
+      "heading": "The venue and complete basket decide this purchase",
+      "paragraphs": [
+        "I would shortlist the blue X-Maxx Ultimate for an experienced owner who has suitable ground and wants this collection of factory equipment. The steering assembly, belted tires, aluminum components and documented service system give the premium a specific purpose. That is a better reason to buy than treating the Ultimate name as a durability guarantee.",
+        "I would choose a smaller complete vehicle when transport, storage or the operating site remains uncertain. Once the truck, power equipment and practical ownership space all fit, the remaining decision is whether these options are worth paying for together. Resolve that question before spending the $2,099.90 example subtotal."
+      ]
+    }
+  ],
+  "specs": [
+    [
+      "Exact vehicle",
+      "77097-4 · blue X-Maxx Ultimate complete RTR"
+    ],
+    [
+      "Motor",
+      "Velineon 1200XL · 1275Kv sensorless brushless"
+    ],
+    [
+      "Controller",
+      "VXL-8s"
+    ],
+    [
+      "Drive",
+      "Shaft 4WD · torque-biasing center drive and cush drive"
+    ],
+    [
+      "Battery arrangement",
+      "Two identical compatible LiPos; manufacturer recommends 6700mAh 4S pair"
+    ],
+    [
+      "NiMH",
+      "Not permitted by VXL-8s manual"
+    ],
+    [
+      "Battery compartment",
+      "197 × 52 × 44 mm, manufacturer listing"
+    ],
+    [
+      "Length / width / height",
+      "779 / 540 / 355 mm"
+    ],
+    [
+      "Wheelbase",
+      "480 mm"
+    ],
+    [
+      "Center ground clearance",
+      "107 mm, listed"
+    ],
+    [
+      "Weight source conflict",
+      "Product page prints 22.20 lb and 9.5 kg; inconsistent conversion"
+    ],
+    [
+      "Tires",
+      "8.4-inch belted Sledgehammer"
+    ],
+    [
+      "Wheel-interface caution",
+      "Page references 24mm wheel hexes and 17mm splined axles; verify actual drawings"
+    ],
+    [
+      "Steering",
+      "2085RL metal-gear servo; 650 oz-in at 6.0V manufacturer claim"
+    ],
+    [
+      "Radio",
+      "TQi 2.4GHz with wireless module and TSM"
+    ],
+    [
+      "Shocks",
+      "GTX threaded aluminum; R06 factory oil 30W"
+    ],
+    [
+      "Body",
+      "Painted, reinforced, clipless rear-latch system"
+    ],
+    [
+      "Claimed speed basis",
+      "50+ mph requires two 4S batteries and optional speed gearing; not tested here"
+    ],
+    [
+      "Reference vehicle price",
+      "USD $1,599.95 · Traxxas US · 9 December 2026"
+    ],
+    [
+      "Affiliate identity",
+      "B0FLMTWNJB · archived exact 77097-4 blue identity, 12 October 2026"
+    ]
+  ],
+  "faqs": [
+    {
+      "question": "Is this the same truck as the Maxx Ultimate?",
+      "answer": "No. The X-Maxx Ultimate is the larger 77097-4 X-Truck package. The Maxx Ultimate is 89087-4, with a different footprint and 4S power system."
+    },
+    {
+      "question": "Are drive batteries and a charger included?",
+      "answer": "No. The assembled truck and radio are supplied. Two matching compatible LiPos, a suitable charger and four AA transmitter batteries remain separate."
+    },
+    {
+      "question": "Can I use NiMH batteries?",
+      "answer": "No. The current VXL-8s instructions exclude NiMH. Follow the exact manual’s matching-LiPo and charger requirements."
+    },
+    {
+      "question": "Will the stock truck do 50 mph?",
+      "answer": "This review makes no measured speed claim. Traxxas qualifies its 50-plus-mph figure with two 4S batteries and optional speed gearing."
+    },
+    {
+      "question": "Why is the listed weight flagged?",
+      "answer": "The product page prints 22.20 lb and 9.5 kg together, which are inconsistent. We retain the conflict rather than presenting either as our measurement."
+    },
+    {
+      "question": "Has the Amazon listing just been checked?",
+      "answer": "No. The exact blue 77097-4 identity is reused from the archived 12 October 2026 record. Current Amazon price, availability and seller are not asserted."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Traxxas · current X-Maxx Ultimate 77097-4 product and US reference",
+      "url": "https://traxxas.com/x-maxx-ultimate-77097-4",
+      "kind": "Manufacturer exact vehicle, current equipment and specifications",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Traxxas · 77097-4 English owner manual R06",
+      "url": "https://traxxas.com/media/productattach/C-77097-4/2/77097-4-OM-EN-R06.pdf",
+      "kind": "Manufacturer operating, battery, setup and service instructions",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Greg Vogel, RC Driver · X-Maxx Ultimate, 11 March 2024",
+      "url": "https://www.rcdriver.com/traxxas-x-maxx-ultimate-rc-monster-truck/",
+      "kind": "Independent earlier Ultimate coverage; historical context only, no test result transferred",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Traxxas · 2997 dual-4S LiPo completer with EZ-Peak Live Dual",
+      "url": "https://traxxas.com/2997-dual-4s-lipo-completer-w-ez-peak-live-dual-charger",
+      "kind": "Manufacturer battery/charger basket and dated USD reference",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Archived Amazon Creators API · B0FLMTWNJB blue 77097-4 complete truck",
+      "url": "https://www.amazon.com/dp/B0FLMTWNJB?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+      "kind": "Previously verified identity; not a current offer check",
+      "checked": "2026-10-12",
+      "affiliate": true
+    },
+    {
+      "name": "RC Car King · Maxx Ultimate full review",
+      "url": "https://rccarking.com/traxxas/maxx-ultimate/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "RC Car King · Maxx Slash full review",
+      "url": "https://rccarking.com/traxxas/maxx-slash/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "RC Car King · servo savers and steering play",
+      "url": "https://rccarking.com/guides/rc-servo-saver-steering-play/",
+      "kind": "Related mechanical-inspection guide",
+      "checked": "2026-12-09"
+    }
+  ],
+  "updated": "2026-12-09",
+  "published": "2026-12-09",
+  "updatedAt": "2026-12-09T13:48:47.379Z",
+  "publishedAt": "2026-12-09T13:48:47.379Z",
+  "status": "published",
+  "handsOn": false,
+  "vehicleScope": "Complete RC car",
+  "reviewType": "Research-led specification review",
+  "author": {
+    "name": "The Garage Editor",
+    "role": "RC Car King editorial voice",
+    "note": "Original research-led buying analysis. No physical testing or ownership experience is claimed."
+  },
+  "amazon": {
+    "asin": "B0FLMTWNJB",
+    "marketplace": "www.amazon.com",
+    "variant": "Blue - complete X-Maxx Ultimate",
+    "sku": "77097-4",
+    "apiSku": "77097-4",
+    "identityNote": "Archived exact manufacturer PartNumber matches the reviewed complete vehicle.",
+    "detailPageUrl": "https://www.amazon.com/dp/B0FLMTWNJB?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+    "provider": "Amazon Creators API",
+    "verifiedAt": "2026-10-12T23:04:32.232Z",
+    "partnerTag": "coffeedant03-20"
+  },
+  "image": "reviews/xmaxx-ultimate-20261209-front.jpg",
+  "imageAlt": "Official Traxxas photograph of the blue X-Maxx Ultimate 77097-4.",
+  "imageCaption": "Official Traxxas photograph of the blue X-Maxx Ultimate 77097-4.",
+  "imageCredit": {
+    "name": "Traxxas",
+    "url": "https://traxxas.com/media/catalog/product/7/7/77097-4-X-Maxx-Ultimate-3Qtr-Front-BLUEX_17837273.jpg",
+    "kind": "Official manufacturer photography"
+  },
+  "gallery": [
+    {
+      "image": "reviews/xmaxx-ultimate-20261209-side.jpg",
+      "alt": "Official side view of the blue Ultimate, illustrating its long wheelbase and monster-truck tire package.",
+      "caption": "Official side view of the blue Ultimate, illustrating its long wheelbase and monster-truck tire package.",
+      "source": "https://traxxas.com/media/catalog/product/7/7/77097-4-X-Maxx-Ultimate-Side-BLUEX_17837277.jpg",
+      "creditName": "Traxxas",
+      "credit": {
+        "name": "Traxxas",
+        "url": "https://traxxas.com/media/catalog/product/7/7/77097-4-X-Maxx-Ultimate-Side-BLUEX_17837277.jpg"
+      }
+    },
+    {
+      "image": "reviews/xmaxx-ultimate-20261209-action.jpg",
+      "alt": "Traxxas promotional driving photograph; this is not an RC Car King test.",
+      "caption": "Traxxas promotional driving photograph; this is not an RC Car King test.",
+      "source": "https://traxxas.com/media/catalog/product/7/7/77097-4-X-Maxx-Ultimate-Action-9497-BLUEX_17837333.jpg",
+      "creditName": "Traxxas",
+      "credit": {
+        "name": "Traxxas",
+        "url": "https://traxxas.com/media/catalog/product/7/7/77097-4-X-Maxx-Ultimate-Action-9497-BLUEX_17837333.jpg"
+      }
+    }
+  ],
+  "evidenceNote": "Exact current manufacturer product documentation and the named manual establish the reviewed package, motor, drivetrain and setup limits. Independent material is attributed with generation limits stated in the article. The Amazon identity is reused from the archived exact-product record; no fresh catalog call, price or availability check is claimed. Manufacturer photographs and illustrations are credited. Our category scores assess documented equipment and buyer fit; we have not driven, measured, crash-tested or owned this vehicle.",
+  "revisionNote": "First published 9 December 2026 with current manufacturer research and an explicitly historical affiliate identity. No backdating or catch-up publication.",
+  "seo": {
+    "title": "Traxxas X-Maxx Ultimate 77097-4 Review | RC Car King",
+    "description": "Research-led X-Maxx Ultimate 77097-4 review: factory hardware, VXL-8s power, source conflicts, setup limits and a dated complete-purchase basket."
+  }
+}

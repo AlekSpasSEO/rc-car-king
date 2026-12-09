@@ -1,0 +1,243 @@
+{
+  "review": "traxxas/trx-4-sport-high-trail",
+  "checked": "2026-12-09",
+  "exactVehicle": {
+    "brand": "Traxxas",
+    "model": "TRX-4 Sport High Trail Edition",
+    "sku": "82044-4",
+    "variant": "Red - complete Sport High Trail",
+    "motor": "Titan 550 21T reverse rotation · XL-5 HV",
+    "drive": "4WD"
+  },
+  "coreWords": 1975,
+  "archivedIdentity": {
+    "cache": "output/batch-traxxas-arrma/search-3.json",
+    "provider": "Amazon Creators API",
+    "checkedAt": "2026-10-12T23:04:25.467Z",
+    "marketplace": "www.amazon.com",
+    "asin": "B0C8NXKTWS",
+    "brand": "Traxxas",
+    "partNumber": "82044-4-RED",
+    "model": "82044-4",
+    "title": "Traxxas TRX-4 Sport High Trail Edition 4X4 Crawler",
+    "detailPageUrl": "https://www.amazon.com/dp/B0C8NXKTWS?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+    "commercialDataRetained": false
+  },
+  "manuals": [
+    {
+      "name": "sport-manual",
+      "url": "https://traxxas.com/media/productattach/C-82044-4/2/82044-4-OM-EN-R01.pdf",
+      "bytes": 9799429,
+      "sha256": "776ca0d3a1b400cfd420022bb43cdd6234d6c70ee54d0cb0687808bdbc357d8f"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Traxxas · exact TRX-4 Sport High Trail Edition 82044-4",
+      "url": "https://traxxas.com/trx-4-sport-high-trail-edition-82044-4",
+      "kind": "Manufacturer vehicle, current equipment, package and USD bundle references",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Traxxas · 82044-4 English owner manual R01",
+      "url": "https://traxxas.com/media/productattach/C-82044-4/2/82044-4-OM-EN-R01.pdf",
+      "kind": "Manufacturer battery, XL-5 HV profiles, wet-use limits and service",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Greg Vogel, RC Driver · MEGA Ground Clearance RC Truck! Traxxas TRX-4 Sport High Trail",
+      "url": "https://www.youtube.com/watch?v=J-zQPMZ58L0",
+      "kind": "Independent exact-platform presentation; driving belongs to its author",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Archived Amazon Creators API · B0C8NXKTWS red 82044-4-RED complete truck",
+      "url": "https://www.amazon.com/dp/B0C8NXKTWS?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+      "kind": "Previously verified exact color/package identity; no live offer claim",
+      "checked": "2026-10-12",
+      "affiliate": true
+    },
+    {
+      "name": "RC Car King · TRX-4 Sport full review",
+      "url": "https://rccarking.com/traxxas/trx-4-sport/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "RC Car King · TRX-4 Ford F-150 High Trail full review",
+      "url": "https://rccarking.com/traxxas/trx-4-ford-f150-high-trail/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "RC Car King · XL-5 HV Trail and Crawl profiles",
+      "url": "https://rccarking.com/guides/trx-4-xl-5-hv-trail-crawl-brake-modes/",
+      "kind": "Related exact-controller guide",
+      "checked": "2026-12-09"
+    }
+  ],
+  "media": [
+    {
+      "file": "trx4-sport-hightrail-20261209-front.jpg",
+      "url": "https://traxxas.com/media/catalog/product/8/2/82044-4-Sport-High-Trail-3qtr-Front-RED_54280287.jpg",
+      "bytes": 282257,
+      "sha256": "3e77b5ab50681b9156c5a26f5bd5fa8dd801c9173cd71f16151e30b209cdb7e3"
+    },
+    {
+      "file": "trx4-sport-hightrail-20261209-side.jpg",
+      "url": "https://traxxas.com/media/catalog/product/8/2/82044-4-Sport-High-Trail-Side-RED_54280275.jpg",
+      "bytes": 228970,
+      "sha256": "17268650844b5c842dfe0a7f4c461237fbe13e249d22dc004943df2f8f8cfde7"
+    },
+    {
+      "file": "trx4-sport-hightrail-20261209-rear.jpg",
+      "url": "https://traxxas.com/media/catalog/product/8/2/82044-4-Sport-High-Trail-3qtr-Rear-RED_54280272.jpg",
+      "bytes": 254676,
+      "sha256": "66ddfc3305152b9d15d965ca94ee6fccbdb213de8bc4fcbc0da900403cdd0e1f"
+    }
+  ],
+  "editorialDecisions": [
+    "Factory long-arm lift and single-speed fixed axle spools distinguished from other High Trail variants.",
+    "TQ,2075X,XL-5HV and current R01 limits verified; LED-ready and glued wheels not mislabeled.",
+    "379.95+139.95=519.90 USD before AAs,tax,shipping."
+  ],
+  "publicationBaseline": {
+    "main": "8de09623c444283cdb0461342156d7ac5422f704",
+    "productionDeployment": "dbb230f0-4155-42b3-9ee3-09d2a0433ed1",
+    "matchingSuccess": true,
+    "currentDayReviewCountBefore": 0
+  },
+  "eligibilityGate": "Latest supplied shared-health state remains AssociateNotEligible; December2 sanitized cross-chat status also reported403. No recovery proof found; no credentials read, probes or offer refresh performed.",
+  "verificationPlan": [
+    "Production/preview build and check",
+    "Desktop/mobile product box,official images,rating,table,FAQ and affiliate attributes",
+    "Successful exact-commit Cloudflare main deployment",
+    "Production/preview check:live for2026-12-09"
+  ],
+  "validation": {
+    "checkedAt": "2026-12-09T13:52:39.482Z",
+    "production": "npm run build and npm run check passed:105 reviews,30 articles,152 HTML pages,151 sitemap URLs",
+    "preview": "npm run build and npm run check passed under separate preview origin/base path; docs restored to preview profile",
+    "browser": [
+      {
+        "route": "traxxas/trx-4-sport-high-trail/",
+        "viewport": "desktop",
+        "title": "Traxxas TRX-4 Sport High Trail Edition review",
+        "width": 1440,
+        "scrollWidth": 1425,
+        "quickSpecs": 6,
+        "scores": 5,
+        "faqs": 6,
+        "sections": 14,
+        "photos": [
+          {
+            "src": "/rc-car-king/assets/reviews/trx4-sport-hightrail-20261209-front.jpg",
+            "complete": true,
+            "width": 1500
+          },
+          {
+            "src": "/rc-car-king/assets/reviews/trx4-sport-hightrail-20261209-side.jpg",
+            "complete": true,
+            "width": 1500
+          },
+          {
+            "src": "/rc-car-king/assets/reviews/trx4-sport-hightrail-20261209-rear.jpg",
+            "complete": true,
+            "width": 1500
+          }
+        ],
+        "affiliate": [
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          }
+        ]
+      },
+      {
+        "route": "traxxas/trx-4-sport-high-trail/",
+        "viewport": "mobile",
+        "title": "Traxxas TRX-4 Sport High Trail Edition review",
+        "width": 390,
+        "scrollWidth": 390,
+        "quickSpecs": 6,
+        "scores": 5,
+        "faqs": 6,
+        "sections": 14,
+        "photos": [
+          {
+            "src": "/rc-car-king/assets/reviews/trx4-sport-hightrail-20261209-front.jpg",
+            "complete": true,
+            "width": 1500
+          },
+          {
+            "src": "/rc-car-king/assets/reviews/trx4-sport-hightrail-20261209-side.jpg",
+            "complete": true,
+            "width": 1500
+          },
+          {
+            "src": "/rc-car-king/assets/reviews/trx4-sport-hightrail-20261209-rear.jpg",
+            "complete": true,
+            "width": 1500
+          }
+        ],
+        "affiliate": [
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          }
+        ]
+      }
+    ],
+    "visual": "Inspected desktop product boxes,official photos,rating reasons,mobile overviews,FAQs,cost tables and specs; desktop1425/1440px and mobile390/390px without page overflow",
+    "affiliate": "Exact archived ASIN/tag retained with sponsored and nofollow; no unverified Amazon price,stock or discount displayed",
+    "mobileCostTable": {
+      "width": 348,
+      "full": 530,
+      "left": 182,
+      "focusable": true
+    },
+    "mobileTable": "Keyboard-focusable region,350px-scale wrapper; actual horizontal scroll to reference-price column verified and screenshot inspected"
+  }
+}

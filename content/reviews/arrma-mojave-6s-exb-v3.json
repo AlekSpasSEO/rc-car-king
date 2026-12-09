@@ -1,0 +1,603 @@
+{
+  "brand": "ARRMA",
+  "brandSlug": "arrma",
+  "model": "Mojave 6S EXB V3",
+  "modelSlug": "mojave-6s-exb-v3",
+  "sku": "ARA7704V3T1",
+  "headlineLines": [
+    "EXB HARDWARE.",
+    "DESERT TRUCK SCALE."
+  ],
+  "title": "ARRMA Mojave 6S EXB V3 review: what the factory upgrades buy",
+  "dek": "The black ARA7704V3T1 adds machined gearboxes, 7075 shock towers and revised shock internals around a 2050Kv 4S/6S drivetrain. The premium is hardware, with a substantial startup basket.",
+  "type": "Desert truck",
+  "use": "Bashing",
+  "terrain": [
+    "Open dirt",
+    "Loose off-road ground",
+    "Short grass"
+  ],
+  "motor": "Brushless",
+  "power": "Electric",
+  "drive": "4WD",
+  "scale": "1/7",
+  "format": "Assembled RTR; drive batteries and charger separate",
+  "skill": "Experienced large off-road truck driver",
+  "price": {
+    "amount": 849.99,
+    "currency": "USD",
+    "basis": "Horizon Hobby US exact ARA7704V3T1 vehicle reference",
+    "source": "https://www.horizonhobby.com/product/1-7-mojave-6s-exb-4x4-rtr-brushless-desert-truck-black/ARA7704V3T1.html",
+    "checked": "2026-12-09"
+  },
+  "purchaseNote": "Example truck, two documented hardcase 3S packs and S2200 G2 charger subtotal: $1,345.96. Add the manual-required charging bag, tax and shipping; AAs are supplied.",
+  "overview": "The Mojave 6S EXB V3 is for the experienced desert-truck buyer who wants its machined gearboxes, shock towers and upgraded damper parts fitted at the factory. The black ARA7704V3T1 is a complete 1/7 RTR with a 4074 2050Kv motor, Firma 150A Smart V2 controller and SLT3/SR315 radio system. Its 715 mm body and 6.49 kg listed weight require a suitable open site and an honest power-equipment budget.",
+  "verdict": "Choose EXB for the documented hardware, after pricing the standard V3",
+  "verdictText": "The factory gearboxes and shock package give this EXB a clear purpose. Choose the standard V3 or a smaller complete truck if you would not otherwise buy those components, or if the footprint and startup basket are already a stretch.",
+  "pros": [
+    "Machined aluminum front/rear gearboxes and 7075 shock towers",
+    "EXB shock internals, split center brace and 7075-T6 chassis",
+    "Complete 2050Kv brushless system with SLT3/SR315 and S665 steering",
+    "Clipless body, inner protection and detailed exact-model manual/tech pack"
+  ],
+  "cons": [
+    "Vehicle price excludes drive batteries, charger and required charging bag",
+    "715 mm length and 6.49 kg listed weight need room and transport",
+    "SR315 package does not include AVC or DSC assistance",
+    "A recommended-accessory tile shows a softcase pack despite the manual specifying hardcase batteries"
+  ],
+  "bestFor": [
+    "Owners who specifically want the factory EXB gearbox and damper package",
+    "Large open off-road sites with controlled access and braking room",
+    "Experienced drivers prepared to maintain a heavy 4WD desert truck"
+  ],
+  "avoidIf": [
+    "You expect a faster motor than the standard V3 as the main EXB benefit",
+    "Your power budget stops at the vehicle price",
+    "You want an assisted radio system or a compact yard truck"
+  ],
+  "quickSpecs": [
+    [
+      "Exact variant",
+      "ARA7704V3T1 · black EXB RTR"
+    ],
+    [
+      "Motor / ESC",
+      "Firma 4074 2050Kv · 150A Smart V2"
+    ],
+    [
+      "Drivetrain",
+      "4WD · geared differentials"
+    ],
+    [
+      "Wheelbase",
+      "420 mm"
+    ],
+    [
+      "Size / listed mass",
+      "715 × 355 × 270 mm · 6.49 kg with electronics"
+    ],
+    [
+      "Battery system",
+      "4S or 6S total · hardcase LiPo"
+    ]
+  ],
+  "rating": {
+    "audience": "Experienced large desert-truck buyer considering the factory EXB hardware package",
+    "disclosure": "Research-led buying assessment. Five equally weighted category scores produce the overall rating. No speed, handling, impact resistance, runtime or long-term reliability was measured.",
+    "dimensions": [
+      {
+        "label": "Included hardware",
+        "score": 9,
+        "reason": "Machined gearboxes, 7075 towers and EXB shock internals are specific factory additions rather than cosmetic naming."
+      },
+      {
+        "label": "Power-system definition",
+        "score": 8,
+        "reason": "The exact manual documents 4S/6S hardcase arrangements and tray limits; a conflicting accessory tile needs care."
+      },
+      {
+        "label": "Controls",
+        "score": 7,
+        "reason": "SLT3 supplies throttle limiting and steering adjustment, but SR315 does not add stabilization."
+      },
+      {
+        "label": "Service information",
+        "score": 8.5,
+        "reason": "The model has a detailed multilingual manual and exact exploded tech pack for its EXB assemblies."
+      },
+      {
+        "label": "Complete-basket value",
+        "score": 7,
+        "reason": "The hardware premium can be rational for a committed buyer; the example reaches $1,345.96 before charging bag and incidentals."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "overview",
+      "nav": "Why buy EXB",
+      "heading": "The option package needs to match your plans",
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ],
+      "paragraphs": [
+        "The Mojave EXB V3 makes the most sense when you can name the included upgrades you want before looking at its graphics. ARRMA supplies machined aluminum gearboxes, red 7075 aluminum shock towers and a revised EXB damper package. Those are tangible reasons to consider the premium. They do not automatically make the truck a better purchase for someone who would happily keep the standard Mojave’s hardware.",
+        "This review is for the black ARA7704V3T1 ready-to-run truck. It is not the older ARA7204 EXB roller, which left the power system and electronics to the builder, and it is not the ARA7604V3 standard RTR. A search result that simply says Mojave EXB can conceal a materially different startup basket. The exact model code belongs beside every comparison.",
+        "Outside commercial editorial at ARRMA Cars Reviews discusses the current standard V3 and EXB as parallel choices. It is useful comparison context, with manufacturer-derived specifications and its own dated retail check. We independently use the current official page, manual and tech pack here. No older roller build or standard-V3 driving demonstration is treated as our test of ARA7704V3T1."
+      ]
+    },
+    {
+      "id": "package",
+      "nav": "The box and battery",
+      "heading": "RTR includes the radio, but battery selection still matters",
+      "sourceIndexes": [
+        0,
+        1,
+        3
+      ],
+      "paragraphs": [
+        "The assembled truck comes with its painted body, Firma 4074 2050Kv brushless motor, Firma 150A Smart V2 controller, S665 steering servo, SR315 receiver and SLT3 transmitter. Four AA transmitter cells and a pinion are listed in the box. Drive batteries, charger and the manual’s charging bag remain required purchases. The quoted vehicle price therefore does not describe a complete first session.",
+        "Manual page 14 specifies hardcase LiPos totaling 4S or 6S: either two matching 2S packs, two matching 3S packs, one 4S pack or one 6S pack. The tray limit is 158 × 48 × 70 mm. It gives a 5000mAh/50C minimum reference and recommends 5000mAh/100C. Do not read the individual 2S and 3S pack options as permission to run the truck on one such pack.",
+        "The single-pack arrangement uses the supplied loop connector at the unused ESC connector, exactly as page 15 illustrates. That factory component and prescribed configuration are distinct from improvising a bypass. If using two packs, preserve the documented matching arrangement rather than combining arbitrary capacities or states of charge.",
+        "The Amazon identity B0HK28FGVP is retained from the archived 12 October 2026 exact ARRMA ARA7704V3T1 record. This does not establish current stock, seller or offer pricing. The previously verified destination remains a check-price link; the article’s cost references come from dated manufacturer pages."
+      ],
+      "list": {
+        "title": "What must be ready before driving",
+        "items": [
+          "Complete ARA7704V3T1 truck, supplied transmitter and four AAs.",
+          "A manual-supported 4S or 6S hardcase battery arrangement within the tray limits.",
+          "Compatible balance-charging equipment, including G2 support when using G2 packs.",
+          "The required LiPo charging bag and an appropriate handling/storage plan."
+        ]
+      }
+    },
+    {
+      "id": "drivetrain",
+      "nav": "Power and gearing",
+      "heading": "The EXB designation is not a different speed class",
+      "sourceIndexes": [
+        0,
+        1,
+        4
+      ],
+      "paragraphs": [
+        "The 4074 2050Kv motor and 150A Smart V2 controller form the factory brushless system. Horizon describes 4S/6S operation and a conditional 60-plus-mph capability on 6S. We have not measured that figure. A large voltage label does not tell you the appropriate speed for the site, and a lower throttle setting cannot make a shared footpath suitable for this truck.",
+        "The product table lists an 18T pinion, 50T spur and 4.3:1 internal ratio. Multiplying 50/18 by 4.3 produces approximately 11.94:1 overall, matching the published final-drive figure. That is a useful consistency check, not a road-speed calculation. Tire behavior, motor loading and the actual installed setup remain outside that arithmetic.",
+        "Steel driveshafts and metal differential internals connect the 4WD layout. The new machined aluminum gearbox housings are an EXB distinction, while the tech pack remains the reference for the actual gears and output assemblies. Do not assume every older EXB limited-slip component or roller setup is fitted because the names share three letters.",
+        "The motor mount and gearing should be treated as a documented assembly. Retain the factory baseline while learning the truck, then investigate load and temperature before considering taller gearing. More speed on a smooth open straight can be the wrong trade for sustained running through grass or soft ground. The premium hardware cannot repeal that relationship."
+      ]
+    },
+    {
+      "id": "controls",
+      "nav": "Radio and first setup",
+      "heading": "SLT3 limiting is useful, and it is not stabilization",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "SLT3 supplies a three-position throttle limiter, steering trim and steering-rate adjustment. Manual page 21 labels the limiter at 50, 75 and 100. These positions limit transmitter output; they do not promise road speeds of exactly half, three-quarters and full speed. Begin with an appropriate lower supported setting while leaving the other baseline settings documented.",
+        "The supplied SR315 is a receiver, not an AVC-equipped SR6xxx unit. This package also does not list ARRMA DSC. Do not follow an assisted-radio tutorial that assumes a gain setting or stabilization button exists. If electronic assistance is a buying requirement, establish the exact included receiver before choosing this RTR.",
+        "The manual illustrates a brake-and-neutral sequence before reverse. Know that sequence before backing out of a narrow spot. ESC programming and transmitter throttle calibration are separate procedures with their own LED cues. Keep those instructions at hand, but do not recalibrate a factory system merely because another vehicle required it.",
+        "Set a first-session goal that suits the truck: predictable direction, controlled acceleration, neutral behavior and room to stop. Leave advanced ESC adjustments and mechanical tuning until that baseline is sound. If the steering binds or the electronics report a fault, stop and identify it. Moving several controls at once makes the original cause harder to locate."
+      ]
+    },
+    {
+      "id": "steering",
+      "nav": "EXB suspension",
+      "heading": "Shock internals are a specific part of the premium",
+      "sourceIndexes": [
+        0,
+        1,
+        4
+      ],
+      "paragraphs": [
+        "ARRMA identifies machined pistons, precision shaft guides and X-ring seals in the EXB shock package, along with emulsion caps and adjustable oil-filled shocks. That describes what is supplied. It does not establish a measured improvement on your course or a promise that the seals will never need service.",
+        "The 7075 shock towers locate the dampers and distinguish this version from the standard truck’s listed equipment. Keep mount positions and the original spring/collar settings recorded before making a change. A damper’s position changes leverage; collar adjustment changes the static spring arrangement. Neither is a substitute for understanding the intended ride height.",
+        "The S665 steering servo is listed as a waterproof digital unit. The steering still has joints, links, pivots and a saver arrangement that require freedom to move. A wheel caught against an obstacle can load those parts without producing the desired turn. Recover the truck instead of repeatedly asking for more steering effort.",
+        "Steering changes after a rollover deserve a mechanical inspection before extra trim. The exact tech pack is particularly useful when comparing the fitted EXB hardware with a replacement listing. A metal-looking part from an earlier Mojave can still differ in its fit or associated washers. Match the assembly rather than just the family name."
+      ]
+    },
+    {
+      "id": "terrain",
+      "nav": "Where it belongs",
+      "heading": "A desert body still covers a large, heavy vehicle",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "Horizon lists 715 mm length, 355 mm width, 270 mm height and a 420 mm wheelbase. Its 6.49 kg figure is described as weight with electronics. The drive-battery basket adds equipment to the ready-to-run purchase, so do not silently treat that number as our measured fully loaded running weight.",
+        "The dBoots Fortress tires and off-road layout point toward open dirt and uneven recreational ground. A long body also changes how you judge the edges of a narrow gate, rut or turnaround. Walk the route and leave room for the whole vehicle, rather than aiming only the front bumper between two objects.",
+        "Loose dirt, grass and soft sand place different loads on the same gearing. The fact that a body resembles a desert racer is not a thermal-clearance certificate for every sandy location. Start conservatively, monitor the behavior described by the manual and investigate temperature protection before continuing in the same conditions.",
+        "Neither waterproof electronics nor inner arches eliminate cleaning. The manual separates water resistance from waterproof expectations for the whole vehicle and provides extra care after wet use. Keep the transmitter and chosen battery within their own operating limits. There is no invented mud, crash or long-duration reliability test behind this recommendation."
+      ]
+    },
+    {
+      "id": "body",
+      "nav": "Access and service",
+      "heading": "The EXB body and inner protection are practical details",
+      "sourceIndexes": [
+        0,
+        1,
+        4
+      ],
+      "paragraphs": [
+        "The painted black body uses hidden clipless retention with a release button on each side. That preserves the appearance of a complete desert truck while allowing battery access. The exact manual shows the removal and installation sequence. Confirm both sides are seated rather than assuming one audible latch establishes that the whole body is secure.",
+        "Inner arches and underbody protection reduce direct exposure to thrown debris, but they can also make it less obvious where dirt has accumulated. Check accessible spaces, cooling paths and the area around the battery straps after a run. Do not use a pressure washer to turn a cleaning task into water driven into bearings and housings.",
+        "The official exploded tech pack maps the long chassis, braces, gearbox assemblies and body structure. Keep it alongside the operating manual: one explains how parts relate, while the other covers use and setup. A useful repair note includes exact part identity, the assembly location and the model revision, particularly when comparing EXB with standard V3 components.",
+        "Before buying, plan how the truck will reach the venue and how it will be supported during maintenance. A 715 mm truck with a long body is awkward on a small table intended for a micro crawler. Service access is useful only if you can place the vehicle securely and keep the battery and tools organized around it."
+      ]
+    },
+    {
+      "id": "cost",
+      "nav": "Complete startup basket",
+      "heading": "Check the case type as carefully as the connector",
+      "sourceIndexes": [
+        0,
+        1,
+        5,
+        6,
+        7
+      ],
+      "paragraphs": [
+        "The exact vehicle’s US manufacturer reference is $849.99 on 9 December 2026. A checked pair of SPMX53S100H5 5000mAh 3S 100C hardcase IC5 packs at $87.99 each adds $175.98. Their listed 138 × 46 × 35 mm dimensions are within the specified tray envelope. A compatible S2200 G2 charger is $319.99, producing a $1,345.96 truck-and-power subtotal.",
+        "Add the manual-required LiPo charging bag, tax and shipping. No current bag quotation is inserted here, so $1,345.96 is explicitly a subtotal rather than a finished delivered price. The four transmitter AAs are included. Owners with documented compatible charging equipment can reduce the basket, but should retain a complete matching pack plan.",
+        "There is a significant accessory-page trap. The current vehicle page also recommends SPMX56S50, a 6S 50C pack. Its own manufacturer table says Soft Case and Hard Case: No, while the vehicle manual specifies hardcase packs. This basket deliberately uses the verified hardcase 3S pair instead. A recommendation tile or matching IC5 connector should not override the vehicle’s stated prerequisite.",
+        "The selected G2 batteries require suitable Smart G2 charging support; do not assume an ordinary balance lead can be connected when a pack does not have one. This is a compatibility and budgeting example, not instructions to set an unsupported charge rate. Follow the battery and charger manuals for the actual equipment."
+      ],
+      "table": {
+        "caption": "USD manufacturer references · checked 9 December 2026",
+        "columns": [
+          "Item",
+          "Quantity and basis",
+          "Reference"
+        ],
+        "rows": [
+          [
+            "Mojave EXB ARA7704V3T1",
+            "Complete vehicle",
+            "$849.99"
+          ],
+          [
+            "SPMX53S100H5 hardcase 3S packs",
+            "Two at $87.99; 5000mAh/100C",
+            "$175.98"
+          ],
+          [
+            "SPMXC2010 S2200 G2 charger",
+            "One compatible charging example",
+            "$319.99"
+          ],
+          [
+            "Truck and power subtotal",
+            "Before charging bag, tax and shipping",
+            "$1,345.96"
+          ],
+          [
+            "LiPo charging bag",
+            "Required separately; current price not quoted",
+            "Add before final total"
+          ],
+          [
+            "Transmitter AAs",
+            "Four included",
+            "No additional set required"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternatives",
+      "nav": "Other complete trucks",
+      "heading": "Compare the standard V3 before leaving the Mojave family",
+      "sourceIndexes": [
+        8,
+        9
+      ],
+      "paragraphs": [
+        "The standard Mojave 6S V3 ARA7604V3 is the most direct complete alternative. Compare the shared power-system specification with the EXB’s gearboxes, towers and shock internals. If those additions are not on your intended ownership plan, the standard package can leave more of the budget for compatible batteries and charging equipment.",
+        "The Mojave 4S is another complete truck to examine when the large 1/7 format feels excessive. It has its own dimensions and electronics; it is not simply the EXB with a lower-voltage battery. Read that model’s review and manual to establish the actual compromises rather than transferring parts or setup instructions.",
+        "Choose between these trucks by venue, transport, complete basket and the equipment you want to keep. The EXB label explains a hardware configuration. It should not substitute for a comparison of the exact vehicles, and it does not create evidence that one will survive a particular impact that another would not."
+      ],
+      "table": {
+        "caption": "Relevant complete-vehicle comparisons",
+        "columns": [
+          "Vehicle",
+          "Reason to compare",
+          "Decision"
+        ],
+        "rows": [
+          [
+            "Mojave 6S V3 ARA7604V3",
+            "Same current large desert-truck family",
+            "Do you need the EXB gearbox and damper package?"
+          ],
+          [
+            "Mojave 4S BLX ARA4404",
+            "Different complete package and footprint",
+            "Would a smaller vehicle better suit your venue?"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "verdict",
+      "nav": "The verdict",
+      "heading": "A defined hardware premium for a prepared buyer",
+      "paragraphs": [
+        "I would shortlist ARA7704V3T1 for an experienced owner who specifically wants the factory gearboxes, towers and damper package in a complete desert truck. The official documentation identifies what the premium supplies, and the power system is sufficiently defined to plan a compatible first-session basket.",
+        "I would choose the standard V3 if the EXB additions are mostly an attractive badge, or a smaller complete vehicle if storage and operating space remain unresolved. Price the truck, matching hardcase packs, correct charger and required bag together. Once those conditions fit, this is a clear factory configuration rather than an open-ended roller project."
+      ]
+    }
+  ],
+  "specs": [
+    [
+      "Exact vehicle",
+      "ARA7704V3T1 · black complete EXB V3 RTR"
+    ],
+    [
+      "Scale / type",
+      "1/7 · desert truck"
+    ],
+    [
+      "Drivetrain",
+      "4WD · geared differentials"
+    ],
+    [
+      "Motor",
+      "Spektrum Firma 4074 · 2050Kv brushless"
+    ],
+    [
+      "Controller",
+      "Spektrum Firma 150A Smart V2"
+    ],
+    [
+      "Supported vehicle power",
+      "4S or 6S total LiPo; hardcase arrangements per manual"
+    ],
+    [
+      "Battery configurations",
+      "Two 2S; two 3S; one 4S; or one 6S, as documented"
+    ],
+    [
+      "Battery tray limit",
+      "158 × 48 × 70 mm"
+    ],
+    [
+      "Battery minimum reference",
+      "Manual: 5000mAh / 50C minimum; 5000mAh / 100C recommended"
+    ],
+    [
+      "Battery connector",
+      "IC5; prescribed single-pack loop connector arrangement"
+    ],
+    [
+      "Pinion / spur",
+      "18T / 50T · Mod 1"
+    ],
+    [
+      "Internal / final ratio",
+      "4.3:1 / 11.94:1, published"
+    ],
+    [
+      "Length / width / height",
+      "715 / 355 / 270 mm"
+    ],
+    [
+      "Wheelbase",
+      "420 mm"
+    ],
+    [
+      "Listed weight",
+      "6.49 kg with electronics; not our loaded measurement"
+    ],
+    [
+      "Chassis",
+      "EXB anodized 7075-T6 aluminum, split center brace"
+    ],
+    [
+      "Gearboxes / towers",
+      "Machined aluminum front/rear gearboxes; 7075 towers"
+    ],
+    [
+      "Shocks",
+      "EXB oil-filled adjustable with machined pistons, shaft guides and X-ring seals"
+    ],
+    [
+      "Tires / wheel hex",
+      "dBoots Fortress / 17 mm"
+    ],
+    [
+      "Servo",
+      "Spektrum S665 waterproof digital"
+    ],
+    [
+      "Radio / receiver",
+      "SLT3 / SR315; no included AVC or DSC"
+    ],
+    [
+      "Transmitter power",
+      "Four AA cells included"
+    ],
+    [
+      "Body",
+      "Painted black, clipless retention"
+    ],
+    [
+      "Manufacturer speed claim",
+      "60+ mph on 6S under suitable conditions; not tested here"
+    ],
+    [
+      "Accessory conflict",
+      "SPMX56S50 tile is softcase; manual requires hardcase. Basket uses SPMX53S100H5 pair"
+    ],
+    [
+      "Vehicle reference",
+      "USD $849.99 · Horizon Hobby US · 9 December 2026"
+    ],
+    [
+      "Affiliate identity",
+      "B0HK28FGVP · archived exact SKU match, 12 October 2026"
+    ]
+  ],
+  "faqs": [
+    {
+      "question": "Is this an EXB roller?",
+      "answer": "No. ARA7704V3T1 is the complete ready-to-run EXB with motor, ESC, servo, receiver and transmitter. The older ARA7204 roller is a different package."
+    },
+    {
+      "question": "Can I run one 2S or 3S battery?",
+      "answer": "The exact vehicle manual specifies 4S or 6S total power. Its 2S and 3S options are matched two-pack arrangements, not one such pack by itself."
+    },
+    {
+      "question": "Can I use one battery instead of two?",
+      "answer": "The manual documents one hardcase 4S or 6S pack with the supplied loop connector at the second ESC connector. Follow that exact arrangement and tray limits."
+    },
+    {
+      "question": "Does it include AVC or DSC?",
+      "answer": "The documented SLT3/SR315 package has throttle limiting and steering adjustment but does not include AVC or DSC stabilization."
+    },
+    {
+      "question": "Why not use the 6S battery shown in the accessory tile?",
+      "answer": "The checked SPMX56S50 listing identifies a softcase pack, while the vehicle manual specifies hardcase packs. The cost example uses a checked hardcase 3S pair instead."
+    },
+    {
+      "question": "Is $1,345.96 the final delivered startup cost?",
+      "answer": "No. It is the dated truck, two hardcase packs and compatible charger subtotal. Add the required charging bag, tax and shipping; the four transmitter AA cells are supplied."
+    },
+    {
+      "question": "Has Amazon availability been checked today?",
+      "answer": "No. The exact ARA7704V3T1 link reuses its archived identity verification. No current Amazon price, stock or seller claim is made."
+    }
+  ],
+  "sources": [
+    {
+      "name": "ARRMA / Horizon Hobby · exact Mojave 6S EXB ARA7704V3T1",
+      "url": "https://www.horizonhobby.com/product/1-7-mojave-6s-exb-4x4-rtr-brushless-desert-truck-black/ARA7704V3T1.html",
+      "kind": "Manufacturer equipment, specifications, body and USD reference",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "ARRMA · ARA7704V3 multilingual owner manual",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw06cdfc28/Manuals/ARA7704V3-MANUAL-ML.pdf",
+      "kind": "Manufacturer exact battery configurations and operating instructions, especially PDF pages14–21",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "ARRMA Cars Reviews · Mojave 6S V3 versus EXB, 28 October 2026",
+      "url": "https://www.arrmacarsreviews.com/arrma-mojave-6s-v3-vs-exb/",
+      "kind": "Outside affiliate/commercial specification comparison; no measured testing adopted",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Archived Amazon Creators API · B0HK28FGVP exact ARA7704V3T1",
+      "url": "https://www.amazon.com/dp/B0HK28FGVP?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+      "kind": "Previously verified complete-vehicle identity; no live offer claim",
+      "checked": "2026-10-12",
+      "affiliate": true
+    },
+    {
+      "name": "ARRMA · ARA7704V3 exploded tech pack",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw0df764fa/Manuals/ARA7704V3_TECH_PACK.pdf",
+      "kind": "Manufacturer exact EXB assembly and parts reference",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Spektrum · SPMX53S100H5 5000mAh 3S 100C G2 hardcase IC5",
+      "url": "https://www.horizonhobby.com/product/11.1v-5000mah-3s-100c-smart-g2-hardcase-lipo-battery-ic5/SPMX53S100H5.html",
+      "kind": "Manufacturer hardcase identity,138×46×35mm fit and dated USD price",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Spektrum · SPMXC2010 S2200 G2 charger",
+      "url": "https://www.horizonhobby.com/product/s2200-g2-ac-2x200w-smart-charger/SPMXC2010.html",
+      "kind": "Manufacturer compatible Smart G2 charging example and USD reference",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Spektrum · SPMX56S50 6S G2 pack",
+      "url": "https://www.horizonhobby.com/product/22.2v-5000mah-6s-50c-smart-g2-lipo-battery-ic5/SPMX56S50.html",
+      "kind": "Manufacturer Soft Case / Hard Case:No specification; excluded from this basket despite accessory tile",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "RC Car King · standard Mojave 6S V3 full review",
+      "url": "https://rccarking.com/arrma/mojave-6s-v3/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "RC Car King · Mojave 4S BLX full review",
+      "url": "https://rccarking.com/arrma/mojave-4s/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-09"
+    }
+  ],
+  "updated": "2026-12-09",
+  "published": "2026-12-09",
+  "updatedAt": "2026-12-09T13:48:47.379Z",
+  "publishedAt": "2026-12-09T13:48:47.379Z",
+  "status": "published",
+  "handsOn": false,
+  "vehicleScope": "Complete RC car",
+  "reviewType": "Research-led specification review",
+  "author": {
+    "name": "The Garage Editor",
+    "role": "RC Car King editorial voice",
+    "note": "Original research-led buying analysis. No physical testing or ownership experience is claimed."
+  },
+  "amazon": {
+    "asin": "B0HK28FGVP",
+    "marketplace": "www.amazon.com",
+    "variant": "Black - complete Mojave EXB V3 RTR",
+    "sku": "ARA7704V3T1",
+    "apiSku": "ARA7704V3T1",
+    "identityNote": "Archived exact manufacturer PartNumber matches the reviewed complete vehicle.",
+    "detailPageUrl": "https://www.amazon.com/dp/B0HK28FGVP?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+    "provider": "Amazon Creators API",
+    "verifiedAt": "2026-10-12T23:05:12.922Z",
+    "partnerTag": "coffeedant03-20"
+  },
+  "image": "reviews/mojave-exb-v3-20261209-front.jpg",
+  "imageAlt": "Official ARRMA photograph of the black ARA7704V3T1 Mojave EXB RTR.",
+  "imageCaption": "Official ARRMA photograph of the black ARA7704V3T1 Mojave EXB RTR.",
+  "imageCredit": {
+    "name": "ARRMA / Horizon Hobby",
+    "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw6855048b/Images/ARA/ARA7704V3T1_A2_0561E7N2.jpg",
+    "kind": "Official manufacturer photography"
+  },
+  "gallery": [
+    {
+      "image": "reviews/mojave-exb-v3-20261209-chassis.jpg",
+      "alt": "ARRMA’s official required-equipment diagram: two 2S, two 3S, one 4S or one 6S; drive batteries and charger are not supplied.",
+      "caption": "ARRMA’s official required-equipment diagram: two 2S, two 3S, one 4S or one 6S; drive batteries and charger are not supplied.",
+      "source": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw3fcfaff2/Images/ARA/ARA7704V3T1_A92_0561E7N2.jpg",
+      "creditName": "ARRMA / Horizon Hobby",
+      "credit": {
+        "name": "ARRMA / Horizon Hobby",
+        "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw3fcfaff2/Images/ARA/ARA7704V3T1_A92_0561E7N2.jpg"
+      }
+    },
+    {
+      "image": "reviews/mojave-exb-v3-20261209-detail.jpg",
+      "alt": "ARRMA promotional photograph of the EXB running on dirt; no RC Car King demonstration is claimed.",
+      "caption": "ARRMA promotional photograph of the EXB running on dirt; no RC Car King demonstration is claimed.",
+      "source": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw6fe6f65e/Images/ARA/ARA7704V3T1_A38_0561E7N2.jpg",
+      "creditName": "ARRMA / Horizon Hobby",
+      "credit": {
+        "name": "ARRMA / Horizon Hobby",
+        "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw6fe6f65e/Images/ARA/ARA7704V3T1_A38_0561E7N2.jpg"
+      }
+    }
+  ],
+  "evidenceNote": "Exact current manufacturer product documentation and the named manual establish the reviewed package, motor, drivetrain and setup limits. Independent material is attributed with generation limits stated in the article. The Amazon identity is reused from the archived exact-product record; no fresh catalog call, price or availability check is claimed. Manufacturer photographs and illustrations are credited. Our category scores assess documented equipment and buyer fit; we have not driven, measured, crash-tested or owned this vehicle.",
+  "revisionNote": "First published 9 December 2026 with current manufacturer research and an explicitly historical affiliate identity. No backdating or catch-up publication.",
+  "seo": {
+    "title": "ARRMA Mojave 6S EXB V3 Review | RC Car King",
+    "description": "Review of ARRMA Mojave 6S EXB ARA7704V3T1: factory upgrades, exact 4S/6S hardcase requirements, radio, ownership and a dated startup basket."
+  }
+}

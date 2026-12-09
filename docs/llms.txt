@@ -16,8 +16,8 @@ Current reviews cover complete cars and body-inclusive kits. Editorial ratings d
 
 ## Brand archives
 - [ARRMA](https://alekspasseo.github.io/rc-car-king/arrma/)
-- [Tamiya](https://alekspasseo.github.io/rc-car-king/tamiya/)
 - [Traxxas](https://alekspasseo.github.io/rc-car-king/traxxas/)
+- [Tamiya](https://alekspasseo.github.io/rc-car-king/tamiya/)
 - [Axial](https://alekspasseo.github.io/rc-car-king/axial/)
 - [Kyosho](https://alekspasseo.github.io/rc-car-king/kyosho/)
 - [Team Associated](https://alekspasseo.github.io/rc-car-king/team-associated/)
@@ -59,6 +59,9 @@ Current reviews cover complete cars and body-inclusive kits. Editorial ratings d
 - [RC steering trim, dual rate and gyro: a first-run setup guide](https://alekspasseo.github.io/rc-car-king/guides/rc-steering-trim-dual-rate-gyro/): Set up RC steering in the right order: direction, trim, dual rate and gyro. Includes exact-model examples, troubleshooting and a first-run checklist.
 
 ## Reviews
+- [ARRMA Mojave 6S EXB V3](https://alekspasseo.github.io/rc-car-king/arrma/mojave-6s-exb-v3/): Review of ARRMA Mojave 6S EXB ARA7704V3T1: factory upgrades, exact 4S/6S hardcase requirements, radio, ownership and a dated startup basket.
+- [Traxxas TRX-4 Sport High Trail Edition](https://alekspasseo.github.io/rc-car-king/traxxas/trx-4-sport-high-trail/): Review of the red TRX-4 Sport High Trail 82044-4: factory lift, locked axles, XL-5 HV modes, terrain fit, required equipment and startup costs.
+- [Traxxas X-Maxx Ultimate](https://alekspasseo.github.io/rc-car-king/traxxas/x-maxx-ultimate/): Research-led X-Maxx Ultimate 77097-4 review: factory hardware, VXL-8s power, source conflicts, setup limits and a dated complete-purchase basket.
 - [ARRMA Gorgon GROM 4X4](https://alekspasseo.github.io/rc-car-king/arrma/gorgon-grom-4x4/): Original red Gorgon GROM ARA2130T2 reviewed by its 380 brushed motor, 2S package, SLT2 controls, service access and dated complete startup budget.
 - [Tamiya Comical Hornet WR-02CB](https://alekspasseo.github.io/rc-car-king/tamiya/comical-hornet-wr-02cb/): Comical Hornet 58666 assessed as a complete WR-02CB body-inclusive kit: 540 motor, CVA shocks, wheelie bar, battery fit, regional ESC caveat and startup budget.
 - [Traxxas Maxx Slash](https://alekspasseo.github.io/rc-car-king/traxxas/maxx-slash/): Blue Maxx Slash 102076-4 assessed by its 2000Kv power system, 674mm size, TSM, belted tires, separate power equipment and full startup planning.

@@ -1,0 +1,249 @@
+{
+  "review": "traxxas/x-maxx-ultimate",
+  "checked": "2026-12-09",
+  "exactVehicle": {
+    "brand": "Traxxas",
+    "model": "X-Maxx Ultimate",
+    "sku": "77097-4",
+    "variant": "Blue - complete X-Maxx Ultimate",
+    "motor": "1200XL 1275Kv · VXL-8s",
+    "drive": "4WD"
+  },
+  "coreWords": 1785,
+  "archivedIdentity": {
+    "cache": "output/batch-traxxas-arrma/search-5.json",
+    "provider": "Amazon Creators API",
+    "checkedAt": "2026-10-12T23:04:32.232Z",
+    "marketplace": "www.amazon.com",
+    "asin": "B0FLMTWNJB",
+    "brand": "Traxxas",
+    "partNumber": "77097-4",
+    "model": "77097-4",
+    "title": "Traxxas X-Maxx Ultimate 8s 4X4 Extreme Monster Truck (Blue)",
+    "detailPageUrl": "https://www.amazon.com/dp/B0FLMTWNJB?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+    "commercialDataRetained": false
+  },
+  "manuals": [
+    {
+      "name": "xmaxx-manual",
+      "url": "https://traxxas.com/media/productattach/C-77097-4/2/77097-4-OM-EN-R06.pdf",
+      "bytes": 23247316,
+      "sha256": "5c76101d38429fab99274d0f17d593b86918b3f5a4275192be4f31121e34eac8"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Traxxas · current X-Maxx Ultimate 77097-4 product and US reference",
+      "url": "https://traxxas.com/x-maxx-ultimate-77097-4",
+      "kind": "Manufacturer exact vehicle, current equipment and specifications",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Traxxas · 77097-4 English owner manual R06",
+      "url": "https://traxxas.com/media/productattach/C-77097-4/2/77097-4-OM-EN-R06.pdf",
+      "kind": "Manufacturer operating, battery, setup and service instructions",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Greg Vogel, RC Driver · X-Maxx Ultimate, 11 March 2024",
+      "url": "https://www.rcdriver.com/traxxas-x-maxx-ultimate-rc-monster-truck/",
+      "kind": "Independent earlier Ultimate coverage; historical context only, no test result transferred",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Traxxas · 2997 dual-4S LiPo completer with EZ-Peak Live Dual",
+      "url": "https://traxxas.com/2997-dual-4s-lipo-completer-w-ez-peak-live-dual-charger",
+      "kind": "Manufacturer battery/charger basket and dated USD reference",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Archived Amazon Creators API · B0FLMTWNJB blue 77097-4 complete truck",
+      "url": "https://www.amazon.com/dp/B0FLMTWNJB?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+      "kind": "Previously verified identity; not a current offer check",
+      "checked": "2026-10-12",
+      "affiliate": true
+    },
+    {
+      "name": "RC Car King · Maxx Ultimate full review",
+      "url": "https://rccarking.com/traxxas/maxx-ultimate/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "RC Car King · Maxx Slash full review",
+      "url": "https://rccarking.com/traxxas/maxx-slash/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "RC Car King · servo savers and steering play",
+      "url": "https://rccarking.com/guides/rc-servo-saver-steering-play/",
+      "kind": "Related mechanical-inspection guide",
+      "checked": "2026-12-09"
+    }
+  ],
+  "media": [
+    {
+      "file": "xmaxx-ultimate-20261209-front.jpg",
+      "url": "https://traxxas.com/media/catalog/product/7/7/77097-4-X-Maxx-Ultimate-3Qtr-Front-BLUEX_17837273.jpg",
+      "bytes": 208850,
+      "sha256": "a3e6807a01edb97ba5a422031fdc761561622bfed4322ec52e5367eda1323cab"
+    },
+    {
+      "file": "xmaxx-ultimate-20261209-side.jpg",
+      "url": "https://traxxas.com/media/catalog/product/7/7/77097-4-X-Maxx-Ultimate-Side-BLUEX_17837277.jpg",
+      "bytes": 227856,
+      "sha256": "c10ae91665cca95a8c2d5115e535a666ced123e67373521af61f0e5c7e43b052"
+    },
+    {
+      "file": "xmaxx-ultimate-20261209-action.jpg",
+      "url": "https://traxxas.com/media/catalog/product/7/7/77097-4-X-Maxx-Ultimate-Action-9497-BLUEX_17837333.jpg",
+      "bytes": 484701,
+      "sha256": "455bf48b756eab5c525b9b3af68bebf7f0ffa635384a30630627871e56aad5e1"
+    }
+  ],
+  "editorialDecisions": [
+    "Use current77097-4 R06 and2085RL equipment; earlier2024 independent coverage is historical context.",
+    "Preserve manufacturer weight22.20lb/9.5kg conflict and24mm/17mm interface wording; no substitute wheel-fit claim.",
+    "1599.95+499.95=2099.90 USD before AAs,tax,shipping."
+  ],
+  "publicationBaseline": {
+    "main": "8de09623c444283cdb0461342156d7ac5422f704",
+    "productionDeployment": "dbb230f0-4155-42b3-9ee3-09d2a0433ed1",
+    "matchingSuccess": true,
+    "currentDayReviewCountBefore": 0
+  },
+  "eligibilityGate": "Latest supplied shared-health state remains AssociateNotEligible; December2 sanitized cross-chat status also reported403. No recovery proof found; no credentials read, probes or offer refresh performed.",
+  "verificationPlan": [
+    "Production/preview build and check",
+    "Desktop/mobile product box,official images,rating,table,FAQ and affiliate attributes",
+    "Successful exact-commit Cloudflare main deployment",
+    "Production/preview check:live for2026-12-09"
+  ],
+  "validation": {
+    "checkedAt": "2026-12-09T13:52:39.479Z",
+    "production": "npm run build and npm run check passed:105 reviews,30 articles,152 HTML pages,151 sitemap URLs",
+    "preview": "npm run build and npm run check passed under separate preview origin/base path; docs restored to preview profile",
+    "browser": [
+      {
+        "route": "traxxas/x-maxx-ultimate/",
+        "viewport": "desktop",
+        "title": "Traxxas X-Maxx Ultimate review",
+        "width": 1440,
+        "scrollWidth": 1425,
+        "quickSpecs": 6,
+        "scores": 5,
+        "faqs": 6,
+        "sections": 14,
+        "photos": [
+          {
+            "src": "/rc-car-king/assets/reviews/xmaxx-ultimate-20261209-front.jpg",
+            "complete": true,
+            "width": 1500
+          },
+          {
+            "src": "/rc-car-king/assets/reviews/xmaxx-ultimate-20261209-side.jpg",
+            "complete": true,
+            "width": 1500
+          },
+          {
+            "src": "/rc-car-king/assets/reviews/xmaxx-ultimate-20261209-action.jpg",
+            "complete": true,
+            "width": 1500
+          }
+        ],
+        "affiliate": [
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          }
+        ]
+      },
+      {
+        "route": "traxxas/x-maxx-ultimate/",
+        "viewport": "mobile",
+        "title": "Traxxas X-Maxx Ultimate review",
+        "width": 390,
+        "scrollWidth": 390,
+        "quickSpecs": 6,
+        "scores": 5,
+        "faqs": 6,
+        "sections": 14,
+        "photos": [
+          {
+            "src": "/rc-car-king/assets/reviews/xmaxx-ultimate-20261209-front.jpg",
+            "complete": true,
+            "width": 1500
+          },
+          {
+            "src": "/rc-car-king/assets/reviews/xmaxx-ultimate-20261209-side.jpg",
+            "complete": true,
+            "width": 1500
+          },
+          {
+            "src": "/rc-car-king/assets/reviews/xmaxx-ultimate-20261209-action.jpg",
+            "complete": true,
+            "width": 1500
+          }
+        ],
+        "affiliate": [
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          },
+          {
+            "tag": "coffeedant03-20",
+            "sponsored": true,
+            "nofollow": true
+          }
+        ]
+      }
+    ],
+    "visual": "Inspected desktop product boxes,official photos,rating reasons,mobile overviews,FAQs,cost tables and specs; desktop1425/1440px and mobile390/390px without page overflow",
+    "affiliate": "Exact archived ASIN/tag retained with sponsored and nofollow; no unverified Amazon price,stock or discount displayed",
+    "mobileCostTable": {
+      "width": 348,
+      "full": 530,
+      "left": 182,
+      "focusable": true
+    },
+    "mobileTable": "Keyboard-focusable region,350px-scale wrapper; actual horizontal scroll to reference-price column verified and screenshot inspected"
+  }
+}
