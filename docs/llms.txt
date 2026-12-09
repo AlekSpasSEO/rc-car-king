@@ -27,6 +27,7 @@ Current reviews cover complete cars and body-inclusive kits. Editorial ratings d
 ## Guides and listicles
 - [Guides](https://alekspasseo.github.io/rc-car-king/guides/)
 - [Listicles](https://alekspasseo.github.io/rc-car-king/listicles/)
+- [RC servo savers: what they do and how to trace steering play](https://alekspasseo.github.io/rc-car-king/guides/rc-servo-saver-steering-play/): Understand servo savers, horns and steering play, with exact Axial SCX30 and Associated Pro2 examples, an unpowered inspection workflow and common mistakes.
 - [RC screws explained: size, head, thread and shoulder](https://alekspasseo.github.io/rc-car-king/guides/rc-screws-size-head-thread-shoulder/): Identify RC fasteners by size, head, thread and shoulder, with exact Maxx Slash and Tamiya WR-02CB examples, a sorting workflow and common mistakes.
 - [How to check RC gear mesh: fixed and adjustable mounts](https://alekspasseo.github.io/rc-car-king/guides/rc-car-gear-mesh-fixed-adjustable-mounts/): Check RC pinion and spur mesh with exact Mini Maxx 107154-1 and Slash 58234-8 manual examples, an unpowered inspection workflow and troubleshooting.
 - [6 checks before choosing where to drive your RC car](https://alekspasseo.github.io/rc-car-king/listicles/where-to-drive-rc-car-location-checklist/): Choose an RC driving spot by checking access, space, surface, weather, control and recovery, with exact Mini Maxx, Slash and Kraton manual examples.

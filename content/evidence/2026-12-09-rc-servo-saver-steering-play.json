@@ -1,0 +1,140 @@
+{
+  "article": "rc-servo-saver-steering-play",
+  "checked": "2026-12-09",
+  "archiveIntent": "understand-servo-saver-location-and-compliance-versus-free-play-before-steering-repair",
+  "findings": [
+    {
+      "sourceIndexes": [
+        0
+      ],
+      "verified": "Downloaded current PDF, 22 pages. Rendered page17 shows71047 saver,91469 link and illustrated horn orientation; page2 explicitly metal-gear Reedy servo and spring-style saver. No universal orientation or setting transferred."
+    },
+    {
+      "sourceIndexes": [
+        1,
+        4
+      ],
+      "verified": "Official supplement downloaded/rendered: September2025 factory change AXI-3307 toAXI-3755; familiesAXI-2048/2260/2261; exactAXI-2048T2 product support lists sheet. Actual secondhand fitment not inferred."
+    },
+    {
+      "sourceIndexes": [
+        3
+      ],
+      "verified": "71047 manufacturer listing identifies23T and25T horn pieces,arm,retainer,springsA/B/C; used only as technical reference, no price,availability,or part buying recommendation."
+    },
+    {
+      "sourceIndexes": [
+        2
+      ],
+      "verified": "Search-visible RC Car Action technical text supports protective purpose, possible locations and inspecting locked/overtightened saver before gear upgrades. No generic adjustment recipe adopted."
+    }
+  ],
+  "manuals": [
+    {
+      "file": "associated.pdf",
+      "bytes": 15725459,
+      "sha256": "e6e2a839ab9037a8db48137881838e6a76cc2c5fc321c865ce187cbb7a006e45"
+    },
+    {
+      "file": "axial.pdf",
+      "bytes": 132445,
+      "sha256": "458e77a5553a40ddeb27572970d446dcdb7b00882593b14b03a0984bcfcafe2f"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Associated Electrics · Pro2 SC10SW manual, 24 February 2026 edition, pages 2 and 17",
+      "url": "https://img2.associatedelectrics.com/pdf/cars_and_trucks/Pro2SC10swrtr/Black/Pro2_SC10sw_Manual_2_24_2026.pdf",
+      "kind": "Manufacturer complete-truck steering assembly and factory servo/saver description",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Axial · SCX30 Servo Saver Slip Sheet, September 2025",
+      "url": "https://www.axialadventure.com/on/demandware.static/-/Sites-horizon-master/default/dw9f8decc3/Manuals/AXI-2261-SERVO-SAVER-SLIP-SHEET.pdf",
+      "kind": "Manufacturer factory change from AXI-3307 arm to AXI-3755 saver; AXI-2048/2260/2261",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "RC Car Action · Stripped servo gears: fix the servo saver before upgrading to metal",
+      "url": "https://www.rccaraction.com/articles/tech-center-103",
+      "kind": "Attributable technical context on saver function and locked/overtightened assemblies; no testing adopted",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Associated Electrics · 71047 servo-saver technical contents",
+      "url": "https://60years.associatedelectrics.com/servo-saver/",
+      "kind": "Manufacturer reference identifying horn interfaces, arm, retainer and spring components; no buying recommendation",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "Axial · exact SCX30 Ford Bronco AXI-2048T2 support downloads",
+      "url": "https://www.axialadventure.com/product/axial-1-30-scx30-ford-bronco-4x4-rtr-brushed-rock-crawler-battery-and-charger-included-gray/AXI-2048T2.html",
+      "kind": "Manufacturer complete-car identity and separate servo-saver supplement listing",
+      "checked": "2026-12-09"
+    },
+    {
+      "name": "RC Car King · steering trim, dual rate and gyro",
+      "url": "https://rccarking.com/guides/rc-steering-trim-dual-rate-gyro/",
+      "kind": "Related guide: radio controls after mechanical issues are resolved",
+      "checked": "2026-12-09"
+    }
+  ],
+  "editorialDecisions": [
+    "Current Europe/Skopje date9December used after context date advanced; no backdating8December.",
+    "Before creation HEAD and origin/main77002e57e468c227a8019b9b55439ad0fc72ca10 matched successful production deployment076d92d6-0795-4742-9a8a-912b92fdbd2c; current guide quota empty.",
+    "No API probes, credentials, refresh or unverified buying links needed.",
+    "Original accessible HTML concept map; no copied source diagrams republished.",
+    "Workflow stays unpowered and gentle; no universal spring preload,torque,force or clearance value."
+  ],
+  "verificationPlan": [
+    "Production and preview build/check",
+    "Desktop/mobile map,steps,table,FAQ and review links",
+    "Exact successful Cloudflare deployment SHA",
+    "Production and preview check:live for2026-12-09"
+  ],
+  "coreWords": 1500,
+  "validation": {
+    "checkedAt": "2026-12-09T13:21:26.614Z",
+    "production": "Build/check passed:102 reviews,30 articles,149 HTML pages,148 sitemap URLs",
+    "preview": "Build/check passed with preserved GitHub preview origin,base path and noindex",
+    "browser": [
+      {
+        "viewport": "desktop",
+        "title": "RC servo savers: what they do and how to trace steering play",
+        "width": 1440,
+        "scrollWidth": 1425,
+        "concepts": 4,
+        "steps": 6,
+        "rows": 5,
+        "faqs": 4,
+        "sources": 6,
+        "reviewLinks": 2,
+        "table": {
+          "width": 830,
+          "full": 830,
+          "left": 0,
+          "focusable": true
+        }
+      },
+      {
+        "viewport": "mobile",
+        "title": "RC servo savers: what they do and how to trace steering play",
+        "width": 390,
+        "scrollWidth": 390,
+        "concepts": 4,
+        "steps": 6,
+        "rows": 5,
+        "faqs": 4,
+        "sources": 6,
+        "reviewLinks": 2,
+        "table": {
+          "width": 350,
+          "full": 530,
+          "left": 180,
+          "focusable": true
+        }
+      }
+    ],
+    "visual": "Inspected desktop heading and original map, mobile ordered steps, horizontally scrollable comparison table and opened FAQ; no page overflow"
+  }
+}
