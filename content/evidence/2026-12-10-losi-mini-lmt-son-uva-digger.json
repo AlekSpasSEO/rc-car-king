@@ -1,0 +1,124 @@
+{
+  "publicationDate": "2026-12-10",
+  "vehicle": {
+    "brand": "Losi",
+    "model": "Mini LMT Son Uva Digger",
+    "sku": "LOS01026T2",
+    "variant": "Blue Son Uva Digger complete LOS01026T2 RTR with battery and charger"
+  },
+  "baselineCommit": "3b52f8b413f1d61085cc32b870338fad834ec63d",
+  "baselineProductionDeployment": "43ca8bba-290e-4d44-a7ae-4dbb219ea934",
+  "quotaBefore": 0,
+  "coreProseWords": 1954,
+  "archivedIdentity": {
+    "provider": "Amazon Creators API",
+    "checkedAt": "2026-10-15T11:15:59.668Z",
+    "marketplace": "www.amazon.com",
+    "asin": "B0CQ8VT2JJ",
+    "brand": "Losi",
+    "title": "Losi 1/18 Mini LMT Son Uva Digger 2S 4X4 RTR Brushed Monster Truck Battery & Charger Included Blue LOS01026T2",
+    "itemPartNumber": "LOS01026T2",
+    "model": "LOS01026T2",
+    "detailPageUrl": "https://www.amazon.com/dp/B0CQ8VT2JJ?tag=coffeedant03-20&linkCode=osi&th=1&psc=1"
+  },
+  "manual": {
+    "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw73c2e2be/Manuals/LOS01026_MANUAL_EN.pdf",
+    "sha256": "c800eeddb42825d49219c9a2fa64f874191cdc037cb63236ad0fe2cbdacbac42"
+  },
+  "media": [
+    {
+      "file": "public/assets/reviews/mini-lmt-sonuva-20261210-front.jpg",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw7a14235a/Images/LOS/LOS01026_A9_5GI7UOM7.jpg",
+      "bytes": 299550,
+      "sha256": "5a7113d50dff58f4dcab02491779a7bf68e04da5a22920deaad708250edf6d75"
+    },
+    {
+      "file": "public/assets/reviews/mini-lmt-sonuva-20261210-rear.jpg",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw671a22c0/Images/LOS/LOS01026_A10_5GI7UOM7.jpg",
+      "bytes": 219354,
+      "sha256": "d3b3b7283455d4ea6e07b069ff82c4fc28ce3f8d2c58e17d36cc213f92457e83"
+    },
+    {
+      "file": "public/assets/reviews/mini-lmt-sonuva-20261210-action.jpg",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw2b5aefa4/Images/LOS/LOS01026_A8_5GI7UOM7.jpg",
+      "bytes": 170617,
+      "sha256": "cad21dbdc2921adc41f80a2eeba1a5ee8c1f6b564748a77685e082ba1fcfe8b2"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Losi / Horizon Hobby · exact LOS01026T2 product",
+      "url": "https://www.horizonhobby.com/product/1-18-mini-lmt-son-uva-digger-2s-4x4-rtr-brushed-monster-truck-battery-and-charger-included-blue/LOS01026T2.html",
+      "kind": "Manufacturer Current exact package, dimensions, hardware, shared official photo gallery and USD reference",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Losi · LOS01026T1/T2 English manual, updated July 2023",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw73c2e2be/Manuals/LOS01026_MANUAL_EN.pdf",
+      "kind": "Manufacturer Exact original Mini LMT manual; included parts, charging page4, controls, cage access and maintenance",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "RC Driver · Greg Vogel, Mini LMT coverage, 19 February 2024",
+      "url": "https://www.rcdriver.com/losi-mini-lmt-monster-truck/",
+      "kind": "Independent original-platform teardown and running coverage; not our hands-on evidence",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Archived Amazon Creators API · B0CQ8VT2JJ",
+      "url": "https://www.amazon.com/dp/B0CQ8VT2JJ?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+      "kind": "Historical exact blue LOS01026T2 complete-vehicle identity; no fresh retail claim",
+      "checked": "2026-10-15",
+      "affiliate": true
+    },
+    {
+      "name": "RC Car King · Mini LMT Grave Digger full review",
+      "url": "https://rccarking.com/losi/mini-lmt-grave-digger/",
+      "kind": "Alternative complete vehicle; shared original platform and different livery",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "RC Car King · Mini LMT Megalodon full review",
+      "url": "https://rccarking.com/losi/mini-lmt-megalodon/",
+      "kind": "Alternative complete vehicle with exact variant distinctions",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "RC Car King · Micro-B full review",
+      "url": "https://rccarking.com/losi/micro-b/",
+      "kind": "Different complete miniature buggy format",
+      "checked": "2026-12-10"
+    }
+  ],
+  "findings": [
+    "T2 is blue original Mini LMT platform, not a drivetrain upgrade over T1.",
+    "Product copy says nothing required, but manufacturer illustration and manualpage 4 require separate5V>=1AUSBsupply.",
+    "Shared official gallery includes wrong green livery; only blue Son Uva photos selected."
+  ],
+  "validation": {
+    "productionBuild": "PASS:108 published reviews,30 articles,155 pages",
+    "productionCheck": "PASS:109 content records,154 sitemap URLs,metadata/schema/internal links,offer-expiry mocks and consent checks",
+    "previewBuild": "PASS:restored GitHub /rc-car-king profile",
+    "previewCheck": "PASS:same complete validation in noindex preview profile",
+    "desktopMobile": {
+      "viewports": [
+        "1440×1100",
+        "390×844"
+      ],
+      "allThreePagesPassed": true,
+      "correctOfficialPhotos": 3,
+      "quickSpecs": 6,
+      "scoreCategories": 5,
+      "faqCount": 6,
+      "horizontalPageOverflow": false,
+      "mobileCostTable": {
+        "containerWidth": 348,
+        "tableWidth": 530,
+        "scrollLeft": 182,
+        "keyboardFocusable": true
+      },
+      "inspected": "Top product boxes, overview, buy/skip, costs, rating cards, FAQ; screenshots in ignored output/daily-2026-12-10."
+    },
+    "publicationGate": "After push verify exact SHA Cloudflare success and read-only check:live for2026-12-10 production and preserved GitHub preview."
+  }
+}

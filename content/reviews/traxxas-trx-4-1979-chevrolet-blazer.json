@@ -1,0 +1,543 @@
+{
+  "brand": "Traxxas",
+  "brandSlug": "traxxas",
+  "model": "TRX-4 1979 Chevrolet Blazer",
+  "modelSlug": "trx-4-1979-chevrolet-blazer",
+  "sku": "82276-4",
+  "headlineLines": [
+    "THE 1979 BLAZER.",
+    "LOCK, SHIFT, TAKE THE TRAIL."
+  ],
+  "title": "Traxxas TRX-4 1979 Chevrolet Blazer review: a clipless classic with controls worth learning",
+  "dek": "The black 82276-4 pairs a clipless K5 Blazer body with portal axles, remote differential locks and a two-speed transmission. It suits trail drivers who want those controls and the scale presentation, with battery equipment budgeted separately.",
+  "type": "Crawler",
+  "use": "Crawling",
+  "terrain": [
+    "Off-road"
+  ],
+  "motor": "Brushed",
+  "power": "Electric",
+  "drive": "4WD",
+  "scale": "1/10",
+  "format": "Ready-to-run",
+  "skill": "Scale trail driver interested in selectable lockers and high/low range",
+  "price": {
+    "amount": 499.95,
+    "currency": "USD",
+    "basis": "Traxxas US manufacturer reference for 82276-4 complete crawler, battery and charger excluded",
+    "source": "https://traxxas.com/trx-4-1979-chevrolet-blazer-82276-4",
+    "checked": "2026-12-10"
+  },
+  "purchaseNote": "Choose the black complete 82276-4 clipless 1979 Blazer. The linked historical Amazon identity is not a current availability or price check. Older 82076-4, later 1972 interiors and High Trail trucks are different packages.",
+  "overview": "The current 82276-4 is a complete scale crawler with a clipless 1979 K5 Blazer shell, Titan 21T reverse-rotation 550 brushed motor, XL-5 HV ESC, TQi four-channel radio, portal axles, selectable T-Lock differentials and a two-speed gearbox. Its appeal is deliberate trail driving with useful control choices, rather than a competition-crawler weight-saving exercise.",
+  "verdict": "A strong scale-trail choice when you want the body and the extra controls",
+  "verdictText": "Buy the Blazer for its licensed shape, 1.9-inch tires and selectable drivetrain. Learn low range and the three locker positions before adding weight or power. Skip it if simplicity, minimum body overhang or a battery-inclusive box matters more than the scale presentation.",
+  "pros": [
+    "Licensed clipless 1979 K5 Blazer body with detailed chrome trim",
+    "Portal axles, remote T-Lock differentials and two-speed transmission",
+    "TQi four-channel radio with cruise control; 2075X metal-geared steering servo",
+    "Oil-filled aluminum GTS shocks, inner fenders and exact current manual"
+  ],
+  "cons": [
+    "Drive battery, compatible charger and four transmitter AAs are separate",
+    "Extra shift and locker mechanisms add setup and service obligations",
+    "Scale bumpers and body overhang constrain line choice",
+    "Product-page copy has errors; use the exact manual for operating limits"
+  ],
+  "bestFor": [
+    "Scale-trail drivers who specifically want the 1979 K5 Blazer",
+    "Owners who will use selectable differentials and high/low range",
+    "Buyers willing to inspect and maintain a more complex trail drivetrain"
+  ],
+  "avoidIf": [
+    "You want a light, minimally bodied competition crawler",
+    "You prefer fixed lockers and a simpler single-speed vehicle",
+    "The vehicle-only reference exhausts your startup budget"
+  ],
+  "quickSpecs": [
+    [
+      "Exact vehicle",
+      "82276-4 · black clipless RTR"
+    ],
+    [
+      "Motor / ESC",
+      "Titan 21T 550 · XL-5 HV"
+    ],
+    [
+      "Drivetrain",
+      "Portal 4WD · T-Lock diffs"
+    ],
+    [
+      "Transmission",
+      "Remote high / low"
+    ],
+    [
+      "Radio / steering",
+      "TQi 4-channel · 2075X"
+    ],
+    [
+      "Wheelbase / tires",
+      "312mm · 1.9-inch Canyon Trail"
+    ]
+  ],
+  "rating": {
+    "audience": "Scale-trail driver choosing a licensed Blazer and selectable drivetrain",
+    "disclosure": "Research-led editorial assessment with five equally weighted categories. No measured crawling, speed, runtime, crash or reliability results are claimed.",
+    "dimensions": [
+      {
+        "label": "Scale presentation",
+        "score": 9,
+        "reason": "The licensed clipless K5 shell, chrome details, Rally-style wheels and full inner fenders form a coherent scale package."
+      },
+      {
+        "label": "Drivetrain flexibility",
+        "score": 9,
+        "reason": "Selectable front/both differential locks and two-speed gearing provide real choices for mixed trail conditions."
+      },
+      {
+        "label": "Controls and documentation",
+        "score": 8,
+        "reason": "TQi supplies dedicated shift/locker controls and cruise control; the exact R02 manual resolves conflicting page copy."
+      },
+      {
+        "label": "Ownership simplicity",
+        "score": 6.5,
+        "reason": "Multiple servos, cables and portal assemblies require more attention than a fixed-locker single-speed crawler."
+      },
+      {
+        "label": "Complete startup value",
+        "score": 7.5,
+        "reason": "The $639.90 vehicle/completer subtotal is understandable for its features but excludes AAs and charging containment."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "overview",
+      "nav": "The Blazer buying case",
+      "heading": "Buy the selectable trail drivetrain and the K5 shape together",
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ],
+      "paragraphs": [
+        "The TRX-4 1979 Chevrolet Blazer makes the clearest case to someone who wants a recognizable scale truck and enjoys operating it through a varied trail. The licensed K5 body supplies the character, while remote differential locks and high/low range provide decisions to make from the transmitter. You can approach an obstacle with open differentials, change the traction strategy and return to easier turning when the ground improves.",
+        "That flexibility is the reason to compare this model with a simpler crawler. It is not automatically an advantage for every owner. More servos, linkages, cable actuation and a shifting transmission mean more mechanisms to understand and maintain. A driver who will leave every setting in one position may get better value from a fixed-locker single-speed truck. The attractive shell should not obscure that practical choice.",
+        "This review covers the black 82276-4 with the current clipless 1979 body. Tim Gluth’s RC Newb launch coverage discusses the older Blazer’s scale presentation, two-speed gearbox and remote locks. It is useful historical context, not evidence of the current clipless mounts or a physical test of this exact package. Those details come from current Traxxas documentation."
+      ]
+    },
+    {
+      "id": "package",
+      "nav": "Exact model and contents",
+      "heading": "82276-4 is a complete crawler, not a replacement Blazer body",
+      "sourceIndexes": [
+        0,
+        1,
+        3
+      ],
+      "paragraphs": [
+        "Traxxas lists the complete vehicle with a painted 1979 Chevrolet K5 Blazer body, XL-5 HV ESC, Titan 21T reverse-rotation motor and TQi four-channel radio. The current model uses hidden body latches; it should not be confused with the older 82076-4 body-clip package. It also is not the lifted 1972 High Trail Blazer or the newer 1972 truck with an interior. Year, model number and mounting arrangement all matter when buying or ordering spares.",
+        "The box contains the assembled truck and basic maintenance tools. It does not supply a drive battery, compatible charger or four AA alkaline transmitter batteries. Optional LED lighting and the Traxxas Link wireless module are separate additions, even though the product page promotes both. The installed 2075X metal-geared digital steering servo is a concrete specification; do not replace it in your mental checklist with an accessory shown lower on the page.",
+        "The archived Amazon title, model and part number identify a black complete 82276-4 crawler. We retain that earlier exact-product identity without claiming a new listing or availability check. Before ordering, confirm the selected package and body color on the destination page. A Blazer shell, lighting kit or another truck returned by a keyword search is not the reviewed vehicle."
+      ]
+    },
+    {
+      "id": "drivetrain",
+      "nav": "Motor, portals and gears",
+      "heading": "Low range is the working gear for crawling",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "The Titan 21T reverse-rotation 550 brushed motor and XL-5 HV ESC are a trail-focused combination, rather than a brushless speed system. Shaft drive feeds the portal axles, where reduction at the wheel ends raises the axle housing relative to the tire centers. That creates clearance beneath the central differential housings without requiring a similarly large increase in tire diameter. It does not make every part beneath the truck equally clear of rocks.",
+        "The two-speed transmission is remotely shifted with the transmitter’s red rocker. The current manual directs drivers to use low gear primarily for maximum torque, including climbing and crawling, and warns that extended high-gear operation can overheat the motor or ESC and accelerate motor wear. High gear is for appropriate open-trail movement, not a cure for a wheel wedged against a rock. Reduce speed before shifting down for smoother operation.",
+        "Battery compatibility is another place to use the exact manual. Its XL-5 HV specification supports six or seven NiMH cells, or 2S/3S LiPo. The product page’s broader four-to-seven-cell sentence conflicts with that operating specification. This review follows the manual’s narrower limit. For LiPo operation, enable and confirm Low-Voltage Detection as instructed; a plug that fits does not establish the correct battery mode."
+      ]
+    },
+    {
+      "id": "controls",
+      "nav": "T-Lock, brake modes and setup",
+      "heading": "Learn open, front-locked and both-locked before the first difficult line",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "The three-position T-Lock switch selects both differentials open, the front locked, or both locked. Open differentials let left and right wheels turn at different speeds, helping the truck negotiate a turn. Locking an axle ties those wheel speeds together, which can help when one tire has poor traction but also increases turning resistance. There is no rear-only selection in this control arrangement.",
+        "The manual recommends open differentials for most driving, adding locks when the terrain calls for them. If a wheel is spinning freely while the truck is stuck, release the throttle and let the wheels stop before locking; then apply throttle slowly as the mechanism engages. Do not demand a shift while the driveline is fighting a bind. These are operating tools that reward deliberate inputs, not switches that make every line easier automatically.",
+        "The XL-5 HV defaults to Trail Mode, with drag brake at neutral and a forward/brake/reverse sequence. Crawl Mode changes to hill-holding neutral and immediate reverse, so the trigger behavior is meaningfully different. Training Mode limits forward and reverse power. Use the exact mode procedure in the manual rather than borrowing instructions from another Traxxas ESC. Before driving, support the truck securely, check steering and throttle direction, verify the battery mode and test every drivetrain control gently."
+      ]
+    },
+    {
+      "id": "steering",
+      "nav": "Suspension and tire choice",
+      "heading": "Keep the standard ride height useful before adding weight",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "The Blazer has a chassis-mounted 2075X steering servo, a front three-link suspension with panhard bar and a triangulated rear four-link arrangement. Aluminum GTS oil-filled shocks have threaded preload collars. The suspension locates solid portal axles, so this is a different starting point from independent-suspension bashers. Check free movement and steering clearance through articulation before assuming more travel will improve the truck.",
+        "Preload changes the loaded ride height; it does not change the coil spring’s rate. Use the battery you intend to run when checking the stance, and keep both sides consistent. Raising the body simply for a tall appearance can worsen stability and create new clearance problems. The stock 312mm wheelbase and 1.9-inch Canyon Trail tires are a defined scale-trail package, not a blank instruction to copy High Trail parts.",
+        "Traxxas lists direct steering without a servo saver. Set travel correctly and avoid holding the steering against an obstruction, particularly with the tires wedged under load. Before buying a more powerful servo or adding axle weight, identify whether the real limitation is the chosen line, binding linkage, tire condition or an adjustment. Additional mass changes loads and balance; it is not a universal first upgrade."
+      ]
+    },
+    {
+      "id": "terrain",
+      "nav": "Trails and obstacles",
+      "heading": "Portals help clearance; the body still decides some lines",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "Roots, compacted dirt, modest rocks and walking-speed trail routes are the natural places to consider this Blazer. Its portal housings provide useful clearance, but scale bumpers and body overhang remain physical limits. A tall obstacle may contact the bumper before a front tire begins climbing. Change the approach angle and examine the route instead of treating throttle as the only available adjustment.",
+        "Select the drivetrain around the obstacle. Open diffs preserve the easiest turning on a firm trail; front lock or both locks may help when available grip becomes uneven. Return to an appropriate open setting after the difficult section rather than dragging locked tires around every corner. The gearbox and differential controls let you preserve trail manners instead of committing to one configuration for the entire outing.",
+        "Manufacturer waterproof language needs the maintenance instructions beside it. Wet use requires checking the battery’s suitability, avoiding prohibited conditions, drying the truck and servicing bearings and driveline components as directed. The transmitter is a separate piece of equipment with its own limits. We have not established a water depth, a sidehill angle, a maximum climb or a runtime result through testing, and the body photographs should not be read as evidence that we have."
+      ]
+    },
+    {
+      "id": "body",
+      "nav": "Clipless body and service",
+      "heading": "The hidden latches improve access without removing scale-body compromises",
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ],
+      "paragraphs": [
+        "The licensed 1979 shape brings a detailed grille, chrome bumpers and trim, clear windows, mirrors and wipers. Rally-style chrome wheels and molded inner fenders complete the presentation. The current product page accidentally calls it a Chevrolet Bronco in one feature line; its model title, package description, photographs and 82276-4 manual consistently identify the Chevrolet Blazer. The error is not repeated as a specification.",
+        "To remove the current body, reach beneath the front and rear inner fenders, release the hidden latches outward and lift the shell evenly as the manual illustrates. Refit it in alignment with the sliders and bumpers and confirm each latch has engaged. Do not pull one end against a locked mount or assume an older body-clip instruction applies. Easy access makes checking the battery retention and cable routing more convenient.",
+        "After driving, disconnect the battery and inspect wheel nuts, links, damper shafts, steering hardware and the visible driveline. If a differential will not lock or the gearbox chatters, inspect the mechanism and follow the exact service adjustments before continuing under load. Portal gears, cables and extra servos add defined maintenance tasks; a reputation for the broader platform is not a substitute for inspecting your own truck."
+      ]
+    },
+    {
+      "id": "cost",
+      "nav": "Startup budget",
+      "heading": "A $639.90 vehicle-and-completer basis still needs transmitter AAs",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "Traxxas’ public US references checked on 10 December 2026 list the 82276-4 at $499.95 and the offered 3S LiPo completer with EZ-Peak charger as a $139.95 addition. That produces a $639.90 vehicle-and-battery/charger subtotal before tax and shipping. Four AA alkaline transmitter batteries are also required. These are manufacturer reference amounts, not an Amazon offer or a promise that a particular retailer can ship the black truck today.",
+        "The product-page completer establishes a manufacturer-matched route for someone starting without battery equipment. Confirm the exact pack and charger contents at purchase and follow their individual instructions. The truck’s main battery compartment is listed as 159×47mm with 23/26mm retention heights; check the actual pack, lead routing and hold-down position rather than choosing from capacity alone. LiPo charging containment and an appropriate charging location remain separate planning items.",
+        "If you already own compatible equipment, check chemistry, cell count, dimensions, connector and charger support before crediting it against the budget. Optional lights and the wireless module can wait until you know what you want from the trail experience. This purchase is easier to justify when the two-speed and remote lockers are useful immediately, not when you plan to pay for them and then convert to a simpler configuration."
+      ],
+      "table": {
+        "caption": "Dated USD startup basis · 10 December 2026 · Traxxas references",
+        "columns": [
+          "Item",
+          "Assumption",
+          "USD reference"
+        ],
+        "rows": [
+          [
+            "82276-4 Blazer",
+            "Complete truck; drive battery and charger separate",
+            "$499.95"
+          ],
+          [
+            "Manufacturer 3S LiPo / EZ-Peak completer",
+            "Exact option offered with this product; confirm supplied items",
+            "$139.95"
+          ],
+          [
+            "Priced equipment subtotal",
+            "Before tax and shipping",
+            "$639.90"
+          ],
+          [
+            "Four AA alkaline batteries",
+            "Required for transmitter",
+            "Additional, quote locally"
+          ],
+          [
+            "LiPo containment / charging location",
+            "Follow battery and charger instructions",
+            "Additional if not already suitable"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternatives",
+      "nav": "Other complete crawlers",
+      "heading": "The TRX-4 Sport is the useful simplicity comparison",
+      "sourceIndexes": [
+        4,
+        5,
+        6
+      ],
+      "paragraphs": [
+        "The complete TRX-4 Sport is the first alternative when the Blazer’s extra controls seem unnecessary. Its simpler fixed-locker, single-speed approach changes the ownership proposition, while the pickup body makes a different scale choice. Read the exact Sport review rather than assuming every TRX-4 uses the Blazer’s radio, shifting system or differential controls. Simpler can be a practical advantage when your routes do not need selectable driveline behavior.",
+        "The TRX-4 2021 Ford Bronco is a complete alternative for someone who likes the more detailed modern body and wants to compare another trail-focused TRX-4 package. Body proportions, wheelbase, electronics details and included equipment need their own check. The Blazer’s classic shape is a legitimate reason to prefer it, but appearance alone should not erase the transport and terrain implications.",
+        "The TRX-4 Sport High Trail offers a lifted complete vehicle with a different stance and tire format. It is worth examining if that appearance and terrain use are the actual goal, rather than buying the Blazer and immediately rebuilding it toward another factory configuration. None of these alternatives is a spare shell or a bare chassis: compare the whole running vehicle and its startup requirements."
+      ]
+    },
+    {
+      "id": "verdict",
+      "nav": "Buy or skip",
+      "heading": "A satisfying choice for a driver who wants to operate the truck",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "I would choose the black 82276-4 for deliberate scale trail driving when the K5 Blazer body and selectable drivetrain both matter. Begin in low range, learn the three T-Lock positions and keep the factory suspension as the baseline. The useful first improvement is a driver who recognizes when an open differential, a lock or a different approach line is appropriate.",
+        "I would choose something simpler if the truck will spend every outing with both diffs locked and no reason to shift. I would also look elsewhere for a stripped competition crawler or a battery-inclusive gift. The Blazer’s body, additional mechanisms and separate power equipment are central purchase characteristics, not small footnotes after the price.",
+        "Our recommendation rests on the exact current product and R02 manual, with older independent reporting clearly limited to historical context. We have not tested speed, runtime, climbing performance or durability. With those limits visible, the Blazer earns its place as a well-specified scale-trail vehicle whose controls are worth understanding before the first demanding obstacle."
+      ]
+    }
+  ],
+  "specs": [
+    [
+      "Exact model",
+      "82276-4"
+    ],
+    [
+      "Variant",
+      "Black · complete clipless 1979 Chevrolet K5 Blazer"
+    ],
+    [
+      "Scale",
+      "1/10"
+    ],
+    [
+      "Motor",
+      "Titan 21T reverse-rotation 550 brushed"
+    ],
+    [
+      "ESC",
+      "XL-5 HV"
+    ],
+    [
+      "Manual battery limits",
+      "6–7-cell NiMH or 2S/3S LiPo"
+    ],
+    [
+      "Battery connector",
+      "Traxxas High-Current Connector"
+    ],
+    [
+      "Radio",
+      "TQi 2.4GHz four-channel"
+    ],
+    [
+      "Receiver",
+      "6533"
+    ],
+    [
+      "Steering servo",
+      "2075X metal gear digital"
+    ],
+    [
+      "Transmission",
+      "Remote-shift two-speed high/low"
+    ],
+    [
+      "Differentials",
+      "Remote T-Lock · open / front locked / both locked"
+    ],
+    [
+      "Axles",
+      "Portal · shaft-driven 4WD"
+    ],
+    [
+      "Frame",
+      "1.5mm steel ladder rails"
+    ],
+    [
+      "Front suspension",
+      "Three-link with panhard bar"
+    ],
+    [
+      "Rear suspension",
+      "Triangulated four-link"
+    ],
+    [
+      "Shocks",
+      "Aluminum oil-filled GTS · threaded collars"
+    ],
+    [
+      "Length / width / height",
+      "524 / 249 / 255mm"
+    ],
+    [
+      "Wheelbase",
+      "312mm"
+    ],
+    [
+      "Listed center clearance",
+      "80mm"
+    ],
+    [
+      "Listed weight",
+      "3.37kg; current manufacturer figure"
+    ],
+    [
+      "Wheels / tires",
+      "1.9-inch wheels · Canyon Trail S1 tires"
+    ],
+    [
+      "Wheel hex",
+      "12mm"
+    ],
+    [
+      "Battery compartment",
+      "159×47mm · 23/26mm height positions"
+    ],
+    [
+      "Body mounts",
+      "Clipless hidden latches"
+    ],
+    [
+      "Battery / charger / transmitter AAs",
+      "Not supplied"
+    ],
+    [
+      "Lights / wireless module",
+      "Optional, not included"
+    ],
+    [
+      "Speed / runtime / climbing angle",
+      "Not measured here"
+    ]
+  ],
+  "faqs": [
+    {
+      "question": "Is 82276-4 the old body-clip Blazer?",
+      "answer": "No. This review covers the current complete 82276-4 with hidden clipless body latches. The older 82076-4 and later 1972/High Trail variants have different package identities and should not be substituted."
+    },
+    {
+      "question": "Which batteries does the current manual allow?",
+      "answer": "The R02 manual specifies six or seven NiMH cells, or 2S/3S LiPo, within the compartment and connector requirements. Its narrower limit takes precedence over a conflicting four-to-seven-cell sentence on the product page. Confirm Low-Voltage Detection for LiPo use."
+    },
+    {
+      "question": "Can I lock only the rear differential?",
+      "answer": "The supplied three-position control offers both open, front locked or both locked. There is no rear-only position in the standard control arrangement."
+    },
+    {
+      "question": "Should I crawl in high gear?",
+      "answer": "The manual recommends primarily low gear for torque and warns that extended high-gear use can overheat the motor/ESC and increase motor wear. High range is for appropriate open-trail use; reduce speed before shifting down."
+    },
+    {
+      "question": "Are lights, battery and charger included?",
+      "answer": "The drive battery, charger and four AA alkaline transmitter batteries are separate. The promoted LED kit and Traxxas Link wireless module are optional additions, not installed features of this package."
+    },
+    {
+      "question": "Is Trail Mode the same as Crawl Mode?",
+      "answer": "No. Trail Mode is the factory default with drag brake at neutral and a forward/brake/reverse sequence. Crawl Mode provides hill-holding neutral and immediate reverse. Follow the exact XL-5 HV mode instructions and learn the changed trigger behavior."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Traxxas · current TRX-4 1979 Chevrolet Blazer 82276-4",
+      "url": "https://traxxas.com/trx-4-1979-chevrolet-blazer-82276-4",
+      "kind": "Manufacturer Exact current package, dimensions, clipless photographs and USD vehicle/completer references; copy conflicts identified",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Traxxas · 82276-4 owner manual, English R02",
+      "url": "https://traxxas.com/media/productattach/C-82276-4/2/82276-4-OM-EN-R02.pdf",
+      "kind": "Manufacturer Exact battery limits, clipless latches, XL-5 HV modes, high/low and T-Lock operation; especially pages13–21",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "RC Newb · Tim Gluth, original 1979 K5 Blazer launch coverage",
+      "url": "https://rcnewb.com/the-traxxas-trx-4-lineup-branches-out-with-the-1979-chevy-k5-blazer/",
+      "kind": "Historical independent original-Blazer context; does not establish current clipless hardware or testing",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Archived Amazon Creators API · B0DKR4GTWV",
+      "url": "https://www.amazon.com/dp/B0DKR4GTWV?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+      "kind": "Previously verified black complete 82276-4 identity; no fresh retail claim",
+      "checked": "2026-10-12",
+      "affiliate": true
+    },
+    {
+      "name": "RC Car King · TRX-4 Sport full review",
+      "url": "https://rccarking.com/traxxas/trx-4-sport/",
+      "kind": "Alternative complete fixed-locker single-speed crawler",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "RC Car King · TRX-4 2021 Ford Bronco full review",
+      "url": "https://rccarking.com/traxxas/trx-4-ford-bronco-2021/",
+      "kind": "Alternative complete scale trail vehicle",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "RC Car King · TRX-4 Sport High Trail full review",
+      "url": "https://rccarking.com/traxxas/trx-4-sport-high-trail/",
+      "kind": "Alternative complete lifted crawler",
+      "checked": "2026-12-10"
+    }
+  ],
+  "updated": "2026-12-10",
+  "published": "2026-12-10",
+  "updatedAt": "2026-12-10T08:21:10.865Z",
+  "publishedAt": "2026-12-10T08:21:10.865Z",
+  "status": "published",
+  "handsOn": false,
+  "vehicleScope": "Complete RC car",
+  "reviewType": "Research-led specification review",
+  "author": {
+    "name": "The Garage Editor",
+    "role": "RC Car King editorial voice",
+    "note": "Original research-led buying analysis. No physical testing or ownership experience is claimed."
+  },
+  "amazon": {
+    "asin": "B0DKR4GTWV",
+    "marketplace": "www.amazon.com",
+    "variant": "Black complete clipless 82276-4 1979 Chevrolet Blazer",
+    "sku": "82276-4",
+    "apiSku": "82276-4",
+    "identityNote": "Archived exact manufacturer PartNumber and model match the reviewed complete vehicle; no fresh catalog or offer check is claimed.",
+    "detailPageUrl": "https://www.amazon.com/dp/B0DKR4GTWV?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+    "provider": "Amazon Creators API",
+    "verifiedAt": "2026-10-12T23:04:25.467Z",
+    "partnerTag": "coffeedant03-20"
+  },
+  "image": "reviews/trx4-blazer79-20261210-front.jpg",
+  "imageCaption": "Official Traxxas photograph of the black complete clipless 82276-4 Blazer.",
+  "imageAlt": "Official Traxxas photograph of the black complete clipless 82276-4 Blazer.",
+  "imageCredit": {
+    "name": "Traxxas",
+    "url": "https://traxxas.com/media/catalog/product/B/l/Blazer-studio-3qtr-black_54127466.jpg",
+    "kind": "Official manufacturer photography"
+  },
+  "gallery": [
+    {
+      "image": "reviews/trx4-blazer79-20261210-side.jpg",
+      "alt": "Official Traxxas side view of the black 1979 Blazer and its 1.9-inch wheels.",
+      "caption": "Official Traxxas side view of the black 1979 Blazer and its 1.9-inch wheels.",
+      "source": "https://traxxas.com/media/catalog/product/B/l/Blazer-studio-side-black_54127468.jpg",
+      "creditName": "Traxxas",
+      "credit": {
+        "name": "Traxxas",
+        "url": "https://traxxas.com/media/catalog/product/B/l/Blazer-studio-side-black_54127468.jpg"
+      }
+    },
+    {
+      "image": "reviews/trx4-blazer79-20261210-action.jpg",
+      "alt": "Traxxas promotional photograph of the black 82276-4 outdoors; not an RC Car King demonstration.",
+      "caption": "Traxxas promotional photograph of the black 82276-4 outdoors; not an RC Car King demonstration.",
+      "source": "https://traxxas.com/media/catalog/product/8/2/82276-4-Blazer-Action-Black-E-6485_54127470.jpg",
+      "creditName": "Traxxas",
+      "credit": {
+        "name": "Traxxas",
+        "url": "https://traxxas.com/media/catalog/product/8/2/82276-4-Blazer-Action-Black-E-6485_54127470.jpg"
+      }
+    }
+  ],
+  "evidenceNote": "Current exact manufacturer documentation establishes the reviewed package, motor, drivetrain and operating limits. Outside reporting is attributed with generation and testing limits stated in the article. The Amazon identity is reused from the dated archived exact-product record; no fresh catalog call, price or availability check is claimed. Official manufacturer photographs are credited. Editorial scores assess documented equipment and buyer fit; we have not driven, measured, crash-tested or owned this vehicle.",
+  "revisionNote": "First published 10 December 2026 using current manufacturer research and explicitly historical exact affiliate identity. No backdating or catch-up publication.",
+  "seo": {
+    "title": "Traxxas TRX-4 1979 Chevrolet Blazer Review | RC Car King",
+    "description": "Review of black 82276-4: clipless K5 body, portal axles, T-Lock differentials, two-speed gearing, exact battery limits and startup costs."
+  }
+}

@@ -16,12 +16,12 @@ Current reviews cover complete cars and body-inclusive kits. Editorial ratings d
 
 ## Brand archives
 - [ARRMA](https://alekspasseo.github.io/rc-car-king/arrma/)
+- [Losi](https://alekspasseo.github.io/rc-car-king/losi/)
 - [Traxxas](https://alekspasseo.github.io/rc-car-king/traxxas/)
 - [Tamiya](https://alekspasseo.github.io/rc-car-king/tamiya/)
 - [Axial](https://alekspasseo.github.io/rc-car-king/axial/)
 - [Kyosho](https://alekspasseo.github.io/rc-car-king/kyosho/)
 - [Team Associated](https://alekspasseo.github.io/rc-car-king/team-associated/)
-- [Losi](https://alekspasseo.github.io/rc-car-king/losi/)
 - [Redcat Racing](https://alekspasseo.github.io/rc-car-king/redcat/)
 
 ## Guides and listicles
@@ -59,6 +59,9 @@ Current reviews cover complete cars and body-inclusive kits. Editorial ratings d
 - [RC steering trim, dual rate and gyro: a first-run setup guide](https://alekspasseo.github.io/rc-car-king/guides/rc-steering-trim-dual-rate-gyro/): Set up RC steering in the right order: direction, trim, dual rate and gyro. Includes exact-model examples, troubleshooting and a first-run checklist.
 
 ## Reviews
+- [ARRMA TLR Tuned Typhon 6S RTR](https://alekspasseo.github.io/rc-car-king/arrma/tlr-tuned-typhon-6s-rtr/): Review of ARA8406: TLR Tuned hardware, 2050Kv brushless power, exact 4S/6S battery arrangements, track fit and a dated startup budget.
+- [Losi Mini LMT Son Uva Digger](https://alekspasseo.github.io/rc-car-king/losi/mini-lmt-son-uva-digger/): Review of blue LOS01026T2: solid axles, 2S brushed power, supplied battery and charger, USB power requirements, terrain and ownership.
+- [Traxxas TRX-4 1979 Chevrolet Blazer](https://alekspasseo.github.io/rc-car-king/traxxas/trx-4-1979-chevrolet-blazer/): Review of black 82276-4: clipless K5 body, portal axles, T-Lock differentials, two-speed gearing, exact battery limits and startup costs.
 - [ARRMA Mojave 6S EXB V3](https://alekspasseo.github.io/rc-car-king/arrma/mojave-6s-exb-v3/): Review of ARRMA Mojave 6S EXB ARA7704V3T1: factory upgrades, exact 4S/6S hardcase requirements, radio, ownership and a dated startup basket.
 - [Traxxas TRX-4 Sport High Trail Edition](https://alekspasseo.github.io/rc-car-king/traxxas/trx-4-sport-high-trail/): Review of the red TRX-4 Sport High Trail 82044-4: factory lift, locked axles, XL-5 HV modes, terrain fit, required equipment and startup costs.
 - [Traxxas X-Maxx Ultimate](https://alekspasseo.github.io/rc-car-king/traxxas/x-maxx-ultimate/): Research-led X-Maxx Ultimate 77097-4 review: factory hardware, VXL-8s power, source conflicts, setup limits and a dated complete-purchase basket.

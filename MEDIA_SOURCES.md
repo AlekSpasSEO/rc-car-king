@@ -185,3 +185,16 @@ The [dated media manifest](content/evidence/2026-12-04-review-media.json) credit
 - public/assets/reviews/mojave-exb-v3-20261209-front.jpg — ARRMA / Horizon Hobby official product-page media, checked 9 December 2026. Source: https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw6855048b/Images/ARA/ARA7704V3T1_A2_0561E7N2.jpg
 - public/assets/reviews/mojave-exb-v3-20261209-chassis.jpg — ARRMA / Horizon Hobby official product-page media, checked 9 December 2026. Source: https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw3fcfaff2/Images/ARA/ARA7704V3T1_A92_0561E7N2.jpg
 - public/assets/reviews/mojave-exb-v3-20261209-detail.jpg — ARRMA / Horizon Hobby official product-page media, checked 9 December 2026. Source: https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw6fe6f65e/Images/ARA/ARA7704V3T1_A38_0561E7N2.jpg
+
+
+## 10 December 2026 review batch
+
+- public/assets/reviews/typhon-tlr-20261210-front.jpg — ARRMA / Horizon Hobby official product-page media, checked 10 December 2026. Source: https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw25372140/Images/ARA/ARA8406_A16_AQQVY25M.jpg
+- public/assets/reviews/typhon-tlr-20261210-required.jpg — ARRMA / Horizon Hobby official product-page media, checked 10 December 2026. Source: https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw5b11bdd0/Images/ARA/ARA8406_A0_AQQVY25M.jpg
+- public/assets/reviews/typhon-tlr-20261210-action.jpg — ARRMA / Horizon Hobby official product-page media, checked 10 December 2026. Source: https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dwdad0733d/Images/ARA/ARA8406_A4_AQQVY25M.jpg
+- public/assets/reviews/mini-lmt-sonuva-20261210-front.jpg — Losi / Horizon Hobby official product-page media, checked 10 December 2026. Source: https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw7a14235a/Images/LOS/LOS01026_A9_5GI7UOM7.jpg
+- public/assets/reviews/mini-lmt-sonuva-20261210-rear.jpg — Losi / Horizon Hobby official product-page media, checked 10 December 2026. Source: https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw671a22c0/Images/LOS/LOS01026_A10_5GI7UOM7.jpg
+- public/assets/reviews/mini-lmt-sonuva-20261210-action.jpg — Losi / Horizon Hobby official product-page media, checked 10 December 2026. Source: https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw2b5aefa4/Images/LOS/LOS01026_A8_5GI7UOM7.jpg
+- public/assets/reviews/trx4-blazer79-20261210-front.jpg — Traxxas official product-page media, checked 10 December 2026. Source: https://traxxas.com/media/catalog/product/B/l/Blazer-studio-3qtr-black_54127466.jpg
+- public/assets/reviews/trx4-blazer79-20261210-side.jpg — Traxxas official product-page media, checked 10 December 2026. Source: https://traxxas.com/media/catalog/product/B/l/Blazer-studio-side-black_54127468.jpg
+- public/assets/reviews/trx4-blazer79-20261210-action.jpg — Traxxas official product-page media, checked 10 December 2026. Source: https://traxxas.com/media/catalog/product/8/2/82276-4-Blazer-Action-Black-E-6485_54127470.jpg

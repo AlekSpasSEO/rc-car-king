@@ -1,0 +1,536 @@
+{
+  "brand": "ARRMA",
+  "brandSlug": "arrma",
+  "model": "TLR Tuned Typhon 6S RTR",
+  "modelSlug": "tlr-tuned-typhon-6s-rtr",
+  "sku": "ARA8406",
+  "headlineLines": [
+    "TLR TUNED TYPHON.",
+    "A REASON TO LEARN SETUP."
+  ],
+  "title": "ARRMA TLR Tuned Typhon 6S RTR review: buy the adjustments, then learn to use them",
+  "dek": "The ARA8406 puts a 7075-T6 chassis, adjustable suspension hardware and Spektrum brushless electronics in one complete buggy. Its strongest case is an interested driver with a suitable track, rather than a beginner chasing the largest voltage label.",
+  "type": "Buggy",
+  "use": "Racing",
+  "terrain": [
+    "Off-road",
+    "On-road"
+  ],
+  "motor": "Brushless",
+  "power": "Electric",
+  "drive": "4WD",
+  "scale": "1/8",
+  "format": "Ready-to-run",
+  "skill": "Intermediate basher interested in buggy setup and club practice",
+  "price": {
+    "amount": 699.99,
+    "currency": "USD",
+    "basis": "Horizon Hobby US manufacturer reference for ARA8406; drive battery and charger excluded",
+    "source": "https://www.horizonhobby.com/product/1-8-tlr-tuned-typhon-6s-4x4-blx-buggy-rtr-red-blue/ARA8406.html",
+    "checked": "2026-12-10"
+  },
+  "purchaseNote": "Select ARA8406, red/blue complete RTR. The linked identity was verified in October; present stock, seller and price have not been refreshed. The pink/purple ARA8306 roller is a different package.",
+  "overview": "This is the complete TLR Tuned Typhon with a Firma 4074 2050Kv motor, 150A Smart ESC, SLT3 radio and SR315 receiver. The hardware that makes it interesting is underneath: a 3mm 7075-T6 chassis, adjustable suspension hangers, substantial shocks and three gear differentials. I would choose it to learn a 1/8 buggy on a suitable circuit, starting with 4S and the factory setup.",
+  "verdict": "A convincing setup-learning buggy if the venue and complete budget fit",
+  "verdictText": "Buy ARA8406 when the suspension inserts, serviceable drivetrain and complete electronics solve your actual next step. Skip it if you only need a small casual runabout or expect the TLR name to guarantee race eligibility. Battery, charging equipment and suitable tires for your venue belong in the decision.",
+  "pros": [
+    "7075-T6 chassis, towers and steering rack; adjustable suspension hangers",
+    "Factory 2050Kv brushless system and three gear differentials",
+    "SLT3 throttle limits; SR315 supports SLT and DSMR",
+    "Detailed tuning manual, spare geometry inserts and wing wicker bills"
+  ],
+  "cons": [
+    "Drive battery, charger and LiPo charging bag are separate purchases",
+    "No stability-control gyro or sensored motor in this package",
+    "Large, low buggy needs an appropriate surface and recovery space",
+    "TLR Tuned branding does not establish club-class eligibility"
+  ],
+  "bestFor": [
+    "Drivers moving from casual bashing toward organized buggy practice",
+    "Owners interested in documenting and changing suspension geometry",
+    "Buyers who want installed electronics rather than a roller project"
+  ],
+  "avoidIf": [
+    "Your only venue is deep grass or a small shared driveway",
+    "You expect a race kit or pink/purple roller package",
+    "Your budget stops at the vehicle-only reference price"
+  ],
+  "quickSpecs": [
+    [
+      "Exact package",
+      "ARA8406 · red/blue RTR"
+    ],
+    [
+      "Motor / ESC",
+      "4074 2050Kv · Firma 150A"
+    ],
+    [
+      "Drivetrain",
+      "4WD · three gear differentials"
+    ],
+    [
+      "Battery",
+      "4S or 6S LiPo · not included"
+    ],
+    [
+      "Chassis",
+      "3mm 7075-T6 aluminum"
+    ],
+    [
+      "Wheelbase",
+      "328mm · 1/8 scale"
+    ]
+  ],
+  "rating": {
+    "audience": "Intermediate driver buying a complete buggy to learn setup and track practice",
+    "disclosure": "Research-led editorial assessment. Five equally weighted category scores determine the overall rating. No physical testing, lap times, speed, runtime or durability results are claimed.",
+    "dimensions": [
+      {
+        "label": "Tuning hardware",
+        "score": 9,
+        "reason": "Adjustable hangers, included inserts, tunable wing and substantial shocks give the owner specific setup tools."
+      },
+      {
+        "label": "Installed electronics",
+        "score": 8,
+        "reason": "A defined 2050Kv/150A system and dual-protocol receiver make this a complete electronics package, although the motor is sensorless."
+      },
+      {
+        "label": "Controls",
+        "score": 7.5,
+        "reason": "SLT3 offers practical throttle limits and adjustments; stabilization and a more advanced transmitter are not included."
+      },
+      {
+        "label": "Service documentation",
+        "score": 8.5,
+        "reason": "The exact ARA8406 manual covers geometry, differentials, dampers, radio and battery arrangements in useful detail."
+      },
+      {
+        "label": "Startup value",
+        "score": 7,
+        "reason": "The $994.97 battery-and-charger example precedes the required charging bag and venue costs, so the hardware needs a clear purpose."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "overview",
+      "nav": "The buying case",
+      "heading": "The TLR parts matter when you want to change the setup",
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ],
+      "paragraphs": [
+        "The useful question about the TLR Tuned Typhon is what you intend to do after the first few battery packs. If the answer is learn braking points, compare corner entries and understand why the buggy changes direction, the ARA8406 has a sensible purpose. ARRMA packages its adjustable chassis hardware with installed radio and brushless electronics, avoiding the separate component selection needed for the earlier roller. That convenience does not make it a competition kit, but it gives an interested driver a complete starting point.",
+        "The headline additions include the 7075-T6 chassis plate, shock towers and steering rack, adjustable suspension hangers and upgraded shock internals. Those are specific construction and tuning choices. They are more relevant to this purchase than an unqualified speed figure. I would assess the vehicle as an intermediate learning platform whose extra adjustments need methodical use; changing several settings at once can leave a novice further from a useful baseline.",
+        "Tim Mohr’s September 2022 Big Squid RC announcement identifies ARA8406 as the new RTR and lists the same core hardware. It is launch coverage, not a comparison test. Earlier TLR Typhon roller track videos involve another electronics installation and cannot establish how this factory RTR performs."
+      ]
+    },
+    {
+      "id": "package",
+      "nav": "Exact RTR package",
+      "heading": "Red/blue ARA8406 includes electronics, but not driving energy",
+      "sourceIndexes": [
+        0,
+        1,
+        3
+      ],
+      "paragraphs": [
+        "Check the box number before comparing prices. ARA8406 is the red/blue complete ready-to-run model. The pink/purple ARA8306 roller requires its own electronics selection. Similar naming and photos make these easy to mix up, particularly when a retailer groups several completion levels together. The archived Amazon identity for this review explicitly names ARA8406 and says battery and charger are not included; that historical match is retained without a current offer claim.",
+        "The RTR includes the Firma 150A Smart ESC, Firma 4074 2050Kv motor, SLT3 transmitter, SR315 receiver and S652 metal-geared steering servo. Four transmitter AA batteries are supplied. The manual also shows basic hex keys, a wheel wrench, wing wicker bills and suspension tuning inserts. Keep the small inserts and their instructions together: they are part of the reason to buy this version and easily disappear during the first bench session.",
+        "You still need the correct LiPo arrangement, compatible balance-charging equipment and the charging bag shown in the manual. A battery that plugs in but prevents the body fitting properly is not a satisfactory match. Confirm the physical tray envelope, wire routing and strap security before buying extra packs."
+      ]
+    },
+    {
+      "id": "drivetrain",
+      "nav": "Motor and differentials",
+      "heading": "2050Kv, three differentials and a sensible 4S starting point",
+      "sourceIndexes": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "paragraphs": [
+        "The factory motor is a sensorless Firma 4074 rated at 2050Kv, paired with a 150A Smart ESC. Kv describes motor speed per volt under a simplified unloaded condition; it is not vehicle speed. Battery voltage, gearing, tire diameter, load and heat all affect the result. The manufacturer’s speed headline is therefore not a measured outcome in this review. There is no need to buy a 6S battery merely to validate the number printed on the box.",
+        "The exact manual supports one 4S or one 6S LiPo, or matched pairs of 2S or 3S packs. It specifies a 158×48×51mm maximum tray envelope, 5000mAh minimum capacity and 30C minimum discharge rating, with 100C recommended. A supplied bridge connector completes the unused input when using one pack. Follow the illustrated arrangement rather than improvising adapters. Our single-pack 4S example below fits the stated dimensional envelope and avoids buying two packs for the first outing.",
+        "Front, center and rear gear differentials divide drive through the four-wheel-drive system. The center unit permits front and rear axle speeds to differ; it is not a locker or a substitute for traction. Diff fluid changes influence how drive is shared under load. Record the baseline, keep the correct assembly instructions handy, and treat differential tuning as a later response to a repeatable handling issue."
+      ]
+    },
+    {
+      "id": "controls",
+      "nav": "Radio and first setup",
+      "heading": "Start with the throttle limiter and preserve the factory baseline",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "SLT3 provides 50%, 75% and full throttle limits, making the lowest setting the sensible first choice while you learn the available space. SR315 is a separate dual-protocol receiver supporting SLT and DSMR. That offers a future radio path, but the supplied setup does not include a stability-control gyro. A Smart ESC also does not mean every telemetry function appears on the SLT3 transmitter; distinguish compatibility with optional equipment from features in the box.",
+        "Before connecting a charged battery, inspect wheel retention, tire bonding, suspension travel and any loose transport hardware. With the buggy securely supported and wheels clear, turn the transmitter on, power the car and check steering direction, neutral and brake response as the manual describes. Correct a control problem on the stand before the car reaches the ground. Calibration is a defined procedure, not something to attempt while the tires touch the bench.",
+        "The ESC programming table covers brake strength, reverse strength, punch, timing and BEC output. Leave that baseline alone initially. A higher timing number is not a free upgrade, and BEC changes require compatibility checks for every powered component. Take the manual, a charged compatible pack and a short written setup record to the venue; one clean change after consistent driving is more useful than a bag of unexplained adjustments."
+      ]
+    },
+    {
+      "id": "steering",
+      "nav": "Suspension and tuning",
+      "heading": "The suspension inserts reward notes more than guesswork",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "The independent suspension uses oil-filled aluminum dampers mounted to TLR Tuned towers with EXB shock stand-offs. ARRMA documents machined tapered pistons, machined guides and X-ring seals. These details explain the package premium without proving a lap-time advantage. Threaded spring collars change preload and static ride height; they do not alter the spring’s rate or repair a damper with a leaking seal.",
+        "The included hanger inserts let an owner change geometry at the arm pivots. The manual also covers camber, front toe, Ackermann, droop, sway bars and rear-wing positions. These adjustments interact. For a first track visit, check that left and right sides are consistent, photograph the supplied positions and ask about the local surface before moving the pivots. A setup intended for one grip level can become awkward elsewhere.",
+        "The S652 servo drives an aluminum steering rack, and ARRMA quotes its torque at 7.4V. Treat that as a manufacturer rating at the named voltage, rather than a measured result or a reason to reprogram the BEC. Set steering travel to avoid forcing the linkage against its limits. If the car will not hold a line, inspect mechanical play, tire condition and alignment before assuming a new servo is necessary."
+      ]
+    },
+    {
+      "id": "terrain",
+      "nav": "Track and terrain",
+      "heading": "Choose the surface before choosing the maximum voltage",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "The low buggy layout and dBoots EXABYTE tires make prepared dirt and suitable compacted off-road areas the clearest starting point. The manufacturer calls the tires multi-surface race compound. That description does not make one tread ideal for every clay, carpet, asphalt or loose-dirt track. Ask the venue which tires work and whether its rules require a particular tire before treating the supplied set as your complete racing plan.",
+        "ARRMA promotes 4S for track use and 6S for bashing. A local club still decides whether this exact buggy, battery, dimensions and electronics are eligible. Obtain that answer before buying the car for an entry fee or organized class. A practice session with permission can be valuable even when a competitive class requires another specification. The TLR logo is a hardware description, not a race organizer’s approval.",
+        "Grass height matters more than a broad off-road label. Long vegetation drags on a low chassis and increases power-system load; large loose stones can catch the underside or deflect the car. Plan an unobstructed recovery area and choose manageable jumps before adding voltage. Wet use also creates bearing and driveline maintenance obligations. Water-resistant electronics do not turn the whole vehicle into a submersible or make the transmitter weatherproof."
+      ]
+    },
+    {
+      "id": "body",
+      "nav": "Body and ownership",
+      "heading": "Keep the shell, wing and service access in working order",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "The factory red/blue shell and tall rear wing give ARA8406 a recognizably different presentation from the roller. The body is painted and trimmed, so there is no separate shell or paint purchase to finish this vehicle. The wing has documented adjustment positions and supplied wicker bills. Leave it at the baseline initially, then use one configuration consistently before deciding whether an aerodynamic change helps your driving.",
+        "The sliding aluminum motor mount is a useful service feature, and 17mm wheel hexes give a defined wheel interface. Neither removes the need to check the complete wheel and tire dimensions, offset and suitability before substituting a set. With the battery disconnected, remove trapped debris and inspect driveshafts, outdrives, damper shafts, rod ends and the chassis after an outing. Look for an actual cause before ordering aluminum replacements for every visible plastic part.",
+        "Ownership cost is driven by where and how the buggy is used. Abrasive surfaces consume tire tread; repeated poor landings create work regardless of the chassis alloy. Keep a maintenance record and inspect fasteners and bearings at sensible intervals for the conditions. There is no crash-survival or long-term reliability dataset behind this review, so the hardware list is not presented as a guarantee of impact resistance."
+      ]
+    },
+    {
+      "id": "cost",
+      "nav": "Complete startup budget",
+      "heading": "A single-pack 4S basket is $994.97 before the charging bag",
+      "sourceIndexes": [
+        0,
+        1,
+        4,
+        5
+      ],
+      "paragraphs": [
+        "Public US manufacturer references checked on 10 December 2026 give a $699.99 vehicle, a $114.99 SPMX54S100H5 5000mAh 4S 100C Smart G2 hardcase battery and a $179.99 SPMXC2020 S1200 G2 AC charger. The resulting $994.97 subtotal includes the drive battery and compatible G2 charging hardware, with transmitter batteries already in the RTR. These are dated manufacturer references, not an Amazon quote, availability promise or delivered checkout total.",
+        "The example battery measures 138×46×35mm against the manual’s 158×48×51mm tray limit. Its IC5 connection, cell count and named capacity/discharge rating match the documented requirements. Verify the delivered pack and lead routing before installation. The S1200 G2 has an AC supply and IC3/IC5 output selection; follow the battery and charger instructions and the Smart G2 connection procedure rather than guessing a charge rate from an inconsistent website field.",
+        "Add the manual’s LiPo charging bag at a current local quote, plus tax, shipping and any track access or surface-specific tires. Those unpriced items are not hidden inside the subtotal. If you already own a genuinely compatible pack and charger, subtract those purchases only after checking the complete requirements. The economical choice depends on usable equipment you own, not merely a matching connector."
+      ],
+      "table": {
+        "caption": "Dated USD startup basis · 10 December 2026 · manufacturer references",
+        "columns": [
+          "Item",
+          "Package / assumption",
+          "USD reference"
+        ],
+        "rows": [
+          [
+            "ARA8406 RTR",
+            "Four transmitter AAs included",
+            "$699.99"
+          ],
+          [
+            "SPMX54S100H5",
+            "5000mAh 4S 100C G2 hardcase IC5",
+            "$114.99"
+          ],
+          [
+            "SPMXC2020 S1200 G2",
+            "AC Smart G2 charger, IC5 output",
+            "$179.99"
+          ],
+          [
+            "Priced equipment subtotal",
+            "Before bag, tax and shipping",
+            "$994.97"
+          ],
+          [
+            "LiPo charging bag / venue needs",
+            "Required bag; quote locally; tires and entry conditional",
+            "Additional, not priced"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternatives",
+      "nav": "Complete alternatives",
+      "heading": "Compare the simpler Typhon before paying for tuning hardware",
+      "sourceIndexes": [
+        6,
+        7
+      ],
+      "paragraphs": [
+        "The Typhon 223S is the first complete alternative I would read about if the main goal is a usable buggy for casual driving. Its own power system, chassis and controls make it a separate purchase, not this TLR Tuned model with a smaller battery. Compare the full review and complete basket rather than carrying the ARA8406 manual across to it. Money left for a suitable venue and tires can be more valuable than geometry adjustments you will not use.",
+        "The Typhon GROM 223S serves a different question: whether a compact buggy better fits your transport and running space. Its smaller scale changes the terrain it can sensibly tackle and the size of the service work. It is not a shortcut to the same 1/8 track experience. Choose size around the available venue before comparing the power labels.",
+        "An experienced club racer should also compare a complete, class-legal vehicle selected with the organizer’s input. This review does not recommend a bare chassis as a finished car. The ARA8406 makes the most sense in the middle: you want the installed electronics, understand the extra battery bill and intend to learn from its mechanical adjustments rather than immediately replacing them."
+      ]
+    },
+    {
+      "id": "verdict",
+      "nav": "Buy or skip",
+      "heading": "Buy it for a repeatable practice plan",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "I would put the ARA8406 on the shortlist for a driver who has located a suitable buggy venue and wants an assembled platform with meaningful setup choices. Start on a documented 4S arrangement, keep the factory geometry and radio limits conservative, and spend the first sessions learning consistent braking and corner placement. The tuning parts become valuable when you can identify a repeatable problem and change one cause.",
+        "I would pass if the purchase depends on an assumed race class, a giant speed headline or a vehicle-only budget. Deep grass, a cramped street and a lack of charging equipment are practical constraints that the aluminum package cannot solve. A simpler complete buggy can be a better answer when you are still establishing where you can run.",
+        "The verdict is about documented buyer fit. We have not driven this Typhon, timed a lap, measured its speed or tested an impact. Its clear specification, useful manual and genuine tuning hardware support a strong research-led recommendation for the intended audience, with enough reservations to keep the expensive first basket honest."
+      ]
+    }
+  ],
+  "specs": [
+    [
+      "Manufacturer SKU",
+      "ARA8406"
+    ],
+    [
+      "Reviewed variant",
+      "Red/blue complete RTR"
+    ],
+    [
+      "Scale / layout",
+      "1/8 buggy · independent suspension"
+    ],
+    [
+      "Motor",
+      "Firma 4074 2050Kv · sensorless"
+    ],
+    [
+      "ESC",
+      "Firma 150A Smart · SPMXSE1150 in manual"
+    ],
+    [
+      "Transmitter",
+      "Spektrum SLT3"
+    ],
+    [
+      "Receiver",
+      "Spektrum SR315 · SLT/DSMR"
+    ],
+    [
+      "Servo",
+      "Spektrum S652 metal gear"
+    ],
+    [
+      "Drivetrain",
+      "4WD · front/center/rear gear differentials"
+    ],
+    [
+      "Chassis",
+      "3mm 7075-T6 aluminum"
+    ],
+    [
+      "Length / width / height",
+      "515 / 312 / 189mm"
+    ],
+    [
+      "Wheelbase",
+      "328mm"
+    ],
+    [
+      "Listed weight",
+      "3.63kg; manufacturer figure"
+    ],
+    [
+      "Battery arrangements",
+      "1×4S, 1×6S, 2×2S or 2×3S LiPo"
+    ],
+    [
+      "Minimum battery specification",
+      "5000mAh · 30C; manual recommends 100C"
+    ],
+    [
+      "Maximum tray envelope",
+      "158×48×51mm"
+    ],
+    [
+      "Battery connector",
+      "IC5; manufacturer also lists EC5 compatibility"
+    ],
+    [
+      "Battery / charger",
+      "Not included"
+    ],
+    [
+      "Radio batteries",
+      "Four AA included"
+    ],
+    [
+      "Pinion / spur",
+      "16T / 50T · Mod 1; product specification"
+    ],
+    [
+      "Tires",
+      "dBoots EXABYTE race compound"
+    ],
+    [
+      "Wheel hex",
+      "17mm"
+    ],
+    [
+      "Shock construction",
+      "Oil-filled aluminum · machined pistons and guides"
+    ],
+    [
+      "Stabilization",
+      "No gyro included"
+    ],
+    [
+      "Speed / runtime",
+      "Not measured here; dependent on setup and use"
+    ]
+  ],
+  "faqs": [
+    {
+      "question": "Is ARA8406 a roller or a complete RTR?",
+      "answer": "ARA8406 is the red/blue complete RTR with installed Spektrum motor, ESC, radio, receiver and steering servo. ARA8306 is the differently colored roller. The RTR still needs a drive battery, charger and the charging equipment identified in its manual."
+    },
+    {
+      "question": "Which batteries does the exact Typhon manual support?",
+      "answer": "One 4S or 6S LiPo, or matched pairs of 2S or 3S packs. The manual lists a 158×48×51mm maximum tray envelope, 5000mAh minimum and 30C minimum with 100C recommended. Follow its connector and single-pack bridge diagrams."
+    },
+    {
+      "question": "Can I enter a local 1/8 race with it?",
+      "answer": "Ask the organizer about ARA8406, its dimensions, electronics, battery arrangement and tires before purchase. Manufacturer track positioning does not guarantee eligibility for a particular club or sanctioned class."
+    },
+    {
+      "question": "Does the supplied radio include stability control?",
+      "answer": "No. The SLT3 and SR315 combination provides control adjustments and dual receiver protocols, but this package does not include a stabilization gyro."
+    },
+    {
+      "question": "Is the editorial score based on track testing?",
+      "answer": "No. The score evaluates documented tuning hardware, installed electronics, controls, service information and complete-basket value. We have not measured speed, lap times, runtime, crash resistance or reliability."
+    }
+  ],
+  "sources": [
+    {
+      "name": "ARRMA / Horizon Hobby · exact ARA8406 RTR product",
+      "url": "https://www.horizonhobby.com/product/1-8-tlr-tuned-typhon-6s-4x4-blx-buggy-rtr-red-blue/ARA8406.html",
+      "kind": "Current manufacturer package, hardware, dimensions, photos and USD vehicle reference",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "ARRMA · ARA8406 TLR Tuned Typhon owner manual",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dwe0dd278f/Manuals/ARA8406_TLR_TUNED_TYPHON_MANUAL_MULTI.pdf",
+      "kind": "Manufacturer Exact RTR manual; visually checked pages2,6–7,11–12; tuning contents page5",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Big Squid RC · Tim Mohr, RTR announcement, 22 September 2022",
+      "url": "https://www.bigsquidrc.com/arrma-1-8-tlr-tuned-typhon-6s-blx-buggy-rtr/",
+      "kind": "Independent launch coverage for ARA8406; no physical comparison results adopted",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Archived Amazon Creators API · B0BJ7FJTGS",
+      "url": "https://www.amazon.com/dp/B0BJ7FJTGS?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+      "kind": "Historical exact complete-vehicle identity only; no fresh offer verification",
+      "checked": "2026-10-12",
+      "affiliate": true
+    },
+    {
+      "name": "Spektrum · SPMX54S100H5 4S hardcase G2 battery",
+      "url": "https://www.horizonhobby.com/product/14.8v-5000mah-4s-100c-smart-g2-hardcase-lipo-battery-ic5/SPMX54S100H5.html",
+      "kind": "Manufacturer dimensions, capacity, connector and dated USD reference; no unsupported charging values adopted",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Spektrum · SPMXC2020 S1200 G2 AC charger",
+      "url": "https://www.horizonhobby.com/product/s1200-g2-ac-1x200w-smart-charger/SPMXC2020.html",
+      "kind": "Manufacturer Smart G2 compatibility, AC input, IC5 output and dated USD reference",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "RC Car King · Typhon 223S full review",
+      "url": "https://rccarking.com/arrma/typhon-223s/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "RC Car King · Typhon GROM 223S full review",
+      "url": "https://rccarking.com/arrma/typhon-grom-223s/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-10"
+    }
+  ],
+  "updated": "2026-12-10",
+  "published": "2026-12-10",
+  "updatedAt": "2026-12-10T08:21:10.865Z",
+  "publishedAt": "2026-12-10T08:21:10.865Z",
+  "status": "published",
+  "handsOn": false,
+  "vehicleScope": "Complete RC car",
+  "reviewType": "Research-led specification review",
+  "author": {
+    "name": "The Garage Editor",
+    "role": "RC Car King editorial voice",
+    "note": "Original research-led buying analysis. No physical testing or ownership experience is claimed."
+  },
+  "amazon": {
+    "asin": "B0BJ7FJTGS",
+    "marketplace": "www.amazon.com",
+    "variant": "Red/blue complete ARA8406 RTR",
+    "sku": "ARA8406",
+    "apiSku": "ARA8406",
+    "identityNote": "Archived exact manufacturer PartNumber and model match the reviewed complete vehicle; no fresh catalog or offer check is claimed.",
+    "detailPageUrl": "https://www.amazon.com/dp/B0BJ7FJTGS?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+    "provider": "Amazon Creators API",
+    "verifiedAt": "2026-10-12T23:04:57.672Z",
+    "partnerTag": "coffeedant03-20"
+  },
+  "image": "reviews/typhon-tlr-20261210-front.jpg",
+  "imageCaption": "Official ARRMA photograph of the complete red/blue ARA8406 RTR.",
+  "imageAlt": "Official ARRMA photograph of the complete red/blue ARA8406 RTR.",
+  "imageCredit": {
+    "name": "ARRMA / Horizon Hobby",
+    "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw25372140/Images/ARA/ARA8406_A16_AQQVY25M.jpg",
+    "kind": "Official manufacturer photography"
+  },
+  "gallery": [
+    {
+      "image": "reviews/typhon-tlr-20261210-required.jpg",
+      "alt": "Official ARRMA required-equipment illustration: a drive battery and charger are separate purchases.",
+      "caption": "Official ARRMA required-equipment illustration: a drive battery and charger are separate purchases.",
+      "source": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw5b11bdd0/Images/ARA/ARA8406_A0_AQQVY25M.jpg",
+      "creditName": "ARRMA / Horizon Hobby",
+      "credit": {
+        "name": "ARRMA / Horizon Hobby",
+        "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw5b11bdd0/Images/ARA/ARA8406_A0_AQQVY25M.jpg"
+      }
+    },
+    {
+      "image": "reviews/typhon-tlr-20261210-action.jpg",
+      "alt": "ARRMA promotional photograph of ARA8406 on dirt; not an RC Car King demonstration.",
+      "caption": "ARRMA promotional photograph of ARA8406 on dirt; not an RC Car King demonstration.",
+      "source": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dwdad0733d/Images/ARA/ARA8406_A4_AQQVY25M.jpg",
+      "creditName": "ARRMA / Horizon Hobby",
+      "credit": {
+        "name": "ARRMA / Horizon Hobby",
+        "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dwdad0733d/Images/ARA/ARA8406_A4_AQQVY25M.jpg"
+      }
+    }
+  ],
+  "evidenceNote": "Current exact manufacturer documentation establishes the reviewed package, motor, drivetrain and operating limits. Outside reporting is attributed with generation and testing limits stated in the article. The Amazon identity is reused from the dated archived exact-product record; no fresh catalog call, price or availability check is claimed. Official manufacturer photographs are credited. Editorial scores assess documented equipment and buyer fit; we have not driven, measured, crash-tested or owned this vehicle.",
+  "revisionNote": "First published 10 December 2026 using current manufacturer research and explicitly historical exact affiliate identity. No backdating or catch-up publication.",
+  "seo": {
+    "title": "ARRMA TLR Tuned Typhon 6S RTR Review | RC Car King",
+    "description": "Review of ARA8406: TLR Tuned hardware, 2050Kv brushless power, exact 4S/6S battery arrangements, track fit and a dated startup budget."
+  }
+}

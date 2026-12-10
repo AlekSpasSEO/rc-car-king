@@ -1,0 +1,125 @@
+{
+  "publicationDate": "2026-12-10",
+  "vehicle": {
+    "brand": "Traxxas",
+    "model": "TRX-4 1979 Chevrolet Blazer",
+    "sku": "82276-4",
+    "variant": "Black complete clipless 82276-4 1979 Chevrolet Blazer"
+  },
+  "baselineCommit": "3b52f8b413f1d61085cc32b870338fad834ec63d",
+  "baselineProductionDeployment": "43ca8bba-290e-4d44-a7ae-4dbb219ea934",
+  "quotaBefore": 0,
+  "coreProseWords": 1965,
+  "archivedIdentity": {
+    "provider": "Amazon Creators API",
+    "checkedAt": "2026-10-12T23:04:25.467Z",
+    "marketplace": "www.amazon.com",
+    "asin": "B0DKR4GTWV",
+    "brand": "Traxxas",
+    "title": "Traxxas TRX-4 Chevrolet Blazer 1/10 Scale 4X4 Crawler (Black)",
+    "itemPartNumber": "82276-4",
+    "model": "82276-4",
+    "detailPageUrl": "https://www.amazon.com/dp/B0DKR4GTWV?tag=coffeedant03-20&linkCode=osi&th=1&psc=1"
+  },
+  "manual": {
+    "url": "https://traxxas.com/media/productattach/C-82276-4/2/82276-4-OM-EN-R02.pdf",
+    "sha256": "2a41432b05a64fe304bf532505f39b5b1061b3614f40c5bc054ba37440682bcc"
+  },
+  "media": [
+    {
+      "file": "public/assets/reviews/trx4-blazer79-20261210-front.jpg",
+      "url": "https://traxxas.com/media/catalog/product/B/l/Blazer-studio-3qtr-black_54127466.jpg",
+      "bytes": 220196,
+      "sha256": "38f4dcc18f168f9330fd6bd11892762937f169b9c36d3bcc38fc2bc73df68b4c"
+    },
+    {
+      "file": "public/assets/reviews/trx4-blazer79-20261210-side.jpg",
+      "url": "https://traxxas.com/media/catalog/product/B/l/Blazer-studio-side-black_54127468.jpg",
+      "bytes": 181845,
+      "sha256": "8b45446f3f0a86694bacd1f59eaf69583df0cfe924dd51e92c0997ee7cecd19f"
+    },
+    {
+      "file": "public/assets/reviews/trx4-blazer79-20261210-action.jpg",
+      "url": "https://traxxas.com/media/catalog/product/8/2/82276-4-Blazer-Action-Black-E-6485_54127470.jpg",
+      "bytes": 334485,
+      "sha256": "d1c0cc048b4fe0e1816592ecc456e3a98b30c0c0b0825fabb3127b34a74e4151"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Traxxas · current TRX-4 1979 Chevrolet Blazer 82276-4",
+      "url": "https://traxxas.com/trx-4-1979-chevrolet-blazer-82276-4",
+      "kind": "Manufacturer Exact current package, dimensions, clipless photographs and USD vehicle/completer references; copy conflicts identified",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Traxxas · 82276-4 owner manual, English R02",
+      "url": "https://traxxas.com/media/productattach/C-82276-4/2/82276-4-OM-EN-R02.pdf",
+      "kind": "Manufacturer Exact battery limits, clipless latches, XL-5 HV modes, high/low and T-Lock operation; especially pages13–21",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "RC Newb · Tim Gluth, original 1979 K5 Blazer launch coverage",
+      "url": "https://rcnewb.com/the-traxxas-trx-4-lineup-branches-out-with-the-1979-chevy-k5-blazer/",
+      "kind": "Historical independent original-Blazer context; does not establish current clipless hardware or testing",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Archived Amazon Creators API · B0DKR4GTWV",
+      "url": "https://www.amazon.com/dp/B0DKR4GTWV?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+      "kind": "Previously verified black complete 82276-4 identity; no fresh retail claim",
+      "checked": "2026-10-12",
+      "affiliate": true
+    },
+    {
+      "name": "RC Car King · TRX-4 Sport full review",
+      "url": "https://rccarking.com/traxxas/trx-4-sport/",
+      "kind": "Alternative complete fixed-locker single-speed crawler",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "RC Car King · TRX-4 2021 Ford Bronco full review",
+      "url": "https://rccarking.com/traxxas/trx-4-ford-bronco-2021/",
+      "kind": "Alternative complete scale trail vehicle",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "RC Car King · TRX-4 Sport High Trail full review",
+      "url": "https://rccarking.com/traxxas/trx-4-sport-high-trail/",
+      "kind": "Alternative complete lifted crawler",
+      "checked": "2026-12-10"
+    }
+  ],
+  "findings": [
+    "Exact82276-4currentclipless model; older82076-4and1972HighTrail/interior variants excluded.",
+    "Pagecopy says ChevroletBronco; exactmanualandproductidentity establish1979ChevroletBlazer.",
+    "Productcopy4–7NiMH conflictswithmanual6–7cells; narrower exactmanual limit adopted.",
+    "Olderindependentcoverage usedonlyforhistoricalcontext."
+  ],
+  "validation": {
+    "productionBuild": "PASS:108 published reviews,30 articles,155 pages",
+    "productionCheck": "PASS:109 content records,154 sitemap URLs,metadata/schema/internal links,offer-expiry mocks and consent checks",
+    "previewBuild": "PASS:restored GitHub /rc-car-king profile",
+    "previewCheck": "PASS:same complete validation in noindex preview profile",
+    "desktopMobile": {
+      "viewports": [
+        "1440×1100",
+        "390×844"
+      ],
+      "allThreePagesPassed": true,
+      "correctOfficialPhotos": 3,
+      "quickSpecs": 6,
+      "scoreCategories": 5,
+      "faqCount": 6,
+      "horizontalPageOverflow": false,
+      "mobileCostTable": {
+        "containerWidth": 348,
+        "tableWidth": 530,
+        "scrollLeft": 182,
+        "keyboardFocusable": true
+      },
+      "inspected": "Top product boxes, overview, buy/skip, costs, rating cards, FAQ; screenshots in ignored output/daily-2026-12-10."
+    },
+    "publicationGate": "After push verify exact SHA Cloudflare success and read-only check:live for2026-12-10 production and preserved GitHub preview."
+  }
+}

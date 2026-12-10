@@ -1,0 +1,131 @@
+{
+  "publicationDate": "2026-12-10",
+  "vehicle": {
+    "brand": "ARRMA",
+    "model": "TLR Tuned Typhon 6S RTR",
+    "sku": "ARA8406",
+    "variant": "Red/blue complete ARA8406 RTR"
+  },
+  "baselineCommit": "3b52f8b413f1d61085cc32b870338fad834ec63d",
+  "baselineProductionDeployment": "43ca8bba-290e-4d44-a7ae-4dbb219ea934",
+  "quotaBefore": 0,
+  "coreProseWords": 1994,
+  "archivedIdentity": {
+    "provider": "Amazon Creators API",
+    "checkedAt": "2026-10-12T23:04:57.672Z",
+    "marketplace": "www.amazon.com",
+    "asin": "B0BJ7FJTGS",
+    "brand": "ARRMA",
+    "title": "ARRMA RC Car 1/8 TLR Tuned Typhon 6S 4WD BLX Buggy RTR (Battery and Charger Not Included), Red/Blue, ARA8406, Cars, Electric Kit Other",
+    "itemPartNumber": "ARA8406",
+    "model": "ARA8406",
+    "detailPageUrl": "https://www.amazon.com/dp/B0BJ7FJTGS?tag=coffeedant03-20&linkCode=osi&th=1&psc=1"
+  },
+  "manual": {
+    "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dwe0dd278f/Manuals/ARA8406_TLR_TUNED_TYPHON_MANUAL_MULTI.pdf",
+    "sha256": "3fd58889c46218d8b4c7d408d9beb924a15aa732db82eb12c30c7be325891ba7"
+  },
+  "media": [
+    {
+      "file": "public/assets/reviews/typhon-tlr-20261210-front.jpg",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw25372140/Images/ARA/ARA8406_A16_AQQVY25M.jpg",
+      "bytes": 271990,
+      "sha256": "e84a7bcb1cbb0eb405100307da84a200cb3602059fc0c08ec680ddb6427f88db"
+    },
+    {
+      "file": "public/assets/reviews/typhon-tlr-20261210-required.jpg",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw5b11bdd0/Images/ARA/ARA8406_A0_AQQVY25M.jpg",
+      "bytes": 160000,
+      "sha256": "a5968bb11362da62bfa55d40311c3c14e2c357660e288c61d01812d5fa4f5297"
+    },
+    {
+      "file": "public/assets/reviews/typhon-tlr-20261210-action.jpg",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dwdad0733d/Images/ARA/ARA8406_A4_AQQVY25M.jpg",
+      "bytes": 270504,
+      "sha256": "470a9b834fb8059f2b11eadee6547b65d379297ec44b345f06f0a415be6104a2"
+    }
+  ],
+  "sources": [
+    {
+      "name": "ARRMA / Horizon Hobby · exact ARA8406 RTR product",
+      "url": "https://www.horizonhobby.com/product/1-8-tlr-tuned-typhon-6s-4x4-blx-buggy-rtr-red-blue/ARA8406.html",
+      "kind": "Current manufacturer package, hardware, dimensions, photos and USD vehicle reference",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "ARRMA · ARA8406 TLR Tuned Typhon owner manual",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dwe0dd278f/Manuals/ARA8406_TLR_TUNED_TYPHON_MANUAL_MULTI.pdf",
+      "kind": "Manufacturer Exact RTR manual; visually checked pages2,6–7,11–12; tuning contents page5",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Big Squid RC · Tim Mohr, RTR announcement, 22 September 2022",
+      "url": "https://www.bigsquidrc.com/arrma-1-8-tlr-tuned-typhon-6s-blx-buggy-rtr/",
+      "kind": "Independent launch coverage for ARA8406; no physical comparison results adopted",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Archived Amazon Creators API · B0BJ7FJTGS",
+      "url": "https://www.amazon.com/dp/B0BJ7FJTGS?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+      "kind": "Historical exact complete-vehicle identity only; no fresh offer verification",
+      "checked": "2026-10-12",
+      "affiliate": true
+    },
+    {
+      "name": "Spektrum · SPMX54S100H5 4S hardcase G2 battery",
+      "url": "https://www.horizonhobby.com/product/14.8v-5000mah-4s-100c-smart-g2-hardcase-lipo-battery-ic5/SPMX54S100H5.html",
+      "kind": "Manufacturer dimensions, capacity, connector and dated USD reference; no unsupported charging values adopted",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Spektrum · SPMXC2020 S1200 G2 AC charger",
+      "url": "https://www.horizonhobby.com/product/s1200-g2-ac-1x200w-smart-charger/SPMXC2020.html",
+      "kind": "Manufacturer Smart G2 compatibility, AC input, IC5 output and dated USD reference",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "RC Car King · Typhon 223S full review",
+      "url": "https://rccarking.com/arrma/typhon-223s/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "RC Car King · Typhon GROM 223S full review",
+      "url": "https://rccarking.com/arrma/typhon-grom-223s/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-10"
+    }
+  ],
+  "findings": [
+    "Exact ARA8406 RTR distinct from ARA8306 roller.",
+    "Manual pages6–7: tray158×48×51mm;1×4S/6S or2×2S/3S. Page11:5000mAh 30C minimum, 100C recommended.",
+    "Startup4S battery dimensions138×46×35mm and G2 charger verified on current manufacturer pages.",
+    "Battery webpage has inconsistent charge-current/rate and watt-hour fields; none adopted as operating settings."
+  ],
+  "validation": {
+    "productionBuild": "PASS:108 published reviews,30 articles,155 pages",
+    "productionCheck": "PASS:109 content records,154 sitemap URLs,metadata/schema/internal links,offer-expiry mocks and consent checks",
+    "previewBuild": "PASS:restored GitHub /rc-car-king profile",
+    "previewCheck": "PASS:same complete validation in noindex preview profile",
+    "desktopMobile": {
+      "viewports": [
+        "1440×1100",
+        "390×844"
+      ],
+      "allThreePagesPassed": true,
+      "correctOfficialPhotos": 3,
+      "quickSpecs": 6,
+      "scoreCategories": 5,
+      "faqCount": 5,
+      "horizontalPageOverflow": false,
+      "mobileCostTable": {
+        "containerWidth": 348,
+        "tableWidth": 530,
+        "scrollLeft": 182,
+        "keyboardFocusable": true
+      },
+      "inspected": "Top product boxes, overview, buy/skip, costs, rating cards, FAQ; screenshots in ignored output/daily-2026-12-10."
+    },
+    "publicationGate": "After push verify exact SHA Cloudflare success and read-only check:live for2026-12-10 production and preserved GitHub preview."
+  }
+}
