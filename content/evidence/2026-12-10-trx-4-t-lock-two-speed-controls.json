@@ -1,0 +1,121 @@
+{
+  "article": "trx-4-t-lock-two-speed-controls",
+  "checked": "2026-12-10",
+  "archiveIntent": "operate-stock-82276-4-t-lock-and-two-speed-controls-with-low-range-practice-engagement-precautions-and-service-stop-points",
+  "baselineCommit": "c65521eeb106045da0dda73a07d438e71d5ef651",
+  "baselineProductionDeployment": "66ab70f7-9a7b-4820-b7d5-dbf310f62109",
+  "quotaBefore": 0,
+  "archiveOverlapCheck": {
+    "differentials": "Existing guide explains layouts across cars and briefly covers T-Lock. New guide covers the stock82276-4 driver workflow, mechanical gear selection and controlled practice.",
+    "xl5hv": "Existing guide covers electronic profile selection on92076-4; new guide explicitly separates mechanical controls and does not duplicate its button sequence.",
+    "scope": "Stock complete82276-4 only; modified radios, Sport, SportHighTrail andTRX-4M not assumed identical."
+  },
+  "findings": [
+    {
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "verified": "Current exact product HTTP200; exact manual HTTP200. Rendered pages16,21,29. Page21 maps upper rocker Low/lower High; top switch back open/middle front lock/forward both. Stop freewheeling wheel before locking and apply throttle slowly; reduce speed before high-to-low. Low recommended for most driving and crawling. No unsupported voltage,charger,servo setting or bypass given."
+    },
+    {
+      "sourceIndexes": [
+        1
+      ],
+      "verified": "Page16: stable elevated model, all wheels clear, no full throttle while elevated. Page29: factory preset T-Lock servos; distinct front/rear open horn orientations; operational guide stops before service changes."
+    },
+    {
+      "sourceIndexes": [
+        2
+      ],
+      "verified": "TimGluth original Blazer launch coverage confirms historical context only; no current hardware or hands-on inference."
+    }
+  ],
+  "manual": {
+    "url": "https://traxxas.com/media/productattach/C-82276-4/2/82276-4-OM-EN-R02.pdf",
+    "bytes": 13433966,
+    "sha256": "2a41432b05a64fe304bf532505f39b5b1061b3614f40c5bc054ba37440682bcc"
+  },
+  "originalDiagram": "Accessible three-card HTML concept map:gear,T-Lock,ESCprofile. No reused or generated demonstration photos.",
+  "sources": [
+    {
+      "name": "Traxxas · current 82276-4 1979 Chevrolet Blazer",
+      "url": "https://traxxas.com/trx-4-1979-chevrolet-blazer-82276-4",
+      "kind": "Manufacturer exact complete-vehicle identity, installed two-speed transmission, T-Lock and supplied TQi radio",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Traxxas · 82276-4 English owner manual, R02",
+      "url": "https://traxxas.com/media/productattach/C-82276-4/2/82276-4-OM-EN-R02.pdf",
+      "kind": "Manufacturer operating authority: page 16 initial radio check; page 21 gears, T-Lock and load precautions; page 29 service boundary",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "RC Newb · Tim Gluth, original 1979 K5 Blazer coverage",
+      "url": "https://rcnewb.com/the-traxxas-trx-4-lineup-branches-out-with-the-1979-chevy-k5-blazer/",
+      "kind": "Independent historical model context only; not current clipless-hardware or operating-procedure authority",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "RC Car King · open, locked and center differentials",
+      "url": "https://rccarking.com/guides/rc-car-differentials-open-locked-center/",
+      "kind": "Related mechanical explanation; this article adds exact Blazer driver practice rather than another general differential survey",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "RC Car King · XL-5 HV Trail and Crawl modes",
+      "url": "https://rccarking.com/guides/trx-4-xl-5-hv-trail-crawl-brake-modes/",
+      "kind": "Related electronic-profile explanation for its separately named model; verify the exact manual before transferring a procedure",
+      "checked": "2026-12-10"
+    }
+  ],
+  "validation": {
+    "productionBuild": "PASS:108 reviews,31 articles,156 pages",
+    "productionCheck": "PASS:155 sitemap URLs,metadata,Article/WebPage/Breadcrumb/FAQ schema,review links,discovery,offer-expiry mocks and analytics consent",
+    "previewBuild": "PASS:GitHub /rc-car-king profile restored",
+    "previewCheck": "PASS:same full checks under preview noindex profile",
+    "desktopMobile": {
+      "reports": [
+        {
+          "viewport": "desktop",
+          "title": "TRX-4 T-Lock and two-speed: how to use the Blazer’s controls",
+          "width": 1440,
+          "scrollWidth": 1425,
+          "concepts": 3,
+          "steps": 6,
+          "rows": 5,
+          "faqs": 5,
+          "sources": 5,
+          "reviewLinks": 2,
+          "table": {
+            "width": 830,
+            "full": 830,
+            "left": 0,
+            "focusable": true
+          }
+        },
+        {
+          "viewport": "mobile",
+          "title": "TRX-4 T-Lock and two-speed: how to use the Blazer’s controls",
+          "width": 390,
+          "scrollWidth": 390,
+          "concepts": 3,
+          "steps": 6,
+          "rows": 5,
+          "faqs": 5,
+          "sources": 5,
+          "reviewLinks": 2,
+          "table": {
+            "width": 350,
+            "full": 530,
+            "left": 180,
+            "focusable": true
+          }
+        }
+      ],
+      "visualInspection": "PASS:desktop top,concept map and scope; mobile top,ordered steps,scrolling table and expanded FAQ. Existing design and review filters preserved."
+    },
+    "publicationGate": "After push require exact SHA Cloudflare success and read-only check:live --date2026-12-10 for production and GitHub preview."
+  },
+  "coreWords": 1603
+}

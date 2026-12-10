@@ -27,6 +27,7 @@ Current reviews cover complete cars and body-inclusive kits. Editorial ratings d
 ## Guides and listicles
 - [Guides](https://alekspasseo.github.io/rc-car-king/guides/)
 - [Listicles](https://alekspasseo.github.io/rc-car-king/listicles/)
+- [TRX-4 T-Lock and two-speed: how to use the Blazer’s controls](https://alekspasseo.github.io/rc-car-king/guides/trx-4-t-lock-two-speed-controls/): Learn the 82276-4 Blazer’s T-Lock positions, high/low switch, engagement precautions and a gentle practice routine, with exact manual references.
 - [RC servo savers: what they do and how to trace steering play](https://alekspasseo.github.io/rc-car-king/guides/rc-servo-saver-steering-play/): Understand servo savers, horns and steering play, with exact Axial SCX30 and Associated Pro2 examples, an unpowered inspection workflow and common mistakes.
 - [RC screws explained: size, head, thread and shoulder](https://alekspasseo.github.io/rc-car-king/guides/rc-screws-size-head-thread-shoulder/): Identify RC fasteners by size, head, thread and shoulder, with exact Maxx Slash and Tamiya WR-02CB examples, a sorting workflow and common mistakes.
 - [How to check RC gear mesh: fixed and adjustable mounts](https://alekspasseo.github.io/rc-car-king/guides/rc-car-gear-mesh-fixed-adjustable-mounts/): Check RC pinion and spur mesh with exact Mini Maxx 107154-1 and Slash 58234-8 manual examples, an unpowered inspection workflow and troubleshooting.

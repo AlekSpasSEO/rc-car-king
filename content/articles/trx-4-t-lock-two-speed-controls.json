@@ -1,0 +1,282 @@
+{
+  "kind": "guide",
+  "slug": "trx-4-t-lock-two-speed-controls",
+  "intentKey": "operate-stock-82276-4-t-lock-and-two-speed-controls-with-low-range-practice-engagement-precautions-and-service-stop-points",
+  "status": "published",
+  "title": "TRX-4 T-Lock and two-speed: how to use the Blazer’s controls",
+  "dek": "Learn the stock 82276-4 Blazer’s gear and differential switches, practice deliberate changes, and recognize when a reluctant mechanism needs inspection.",
+  "seo": {
+    "title": "TRX-4 T-Lock & Two-Speed Controls Guide | RC Car King",
+    "description": "Learn the 82276-4 Blazer’s T-Lock positions, high/low switch, engagement precautions and a gentle practice routine, with exact manual references."
+  },
+  "answer": "On the stock Traxxas TRX-4 1979 Chevrolet Blazer 82276-4, use low range for most driving and for crawling. The top T-Lock switch selects both differentials open, front locked, or both locked. Open diffs suit most driving; add a lock when loose ground or an obstacle calls for it. If one wheel is freewheeling while the truck is stuck, release the throttle and let the wheels stop before locking, then apply throttle slowly until engagement. The red rocker selects low or high gear; reduce speed before shifting from high to low. These are mechanical controls, separate from the XL-5 HV’s Trail and Crawl profiles.",
+  "scope": "This is an operating and first-practice guide for the stock complete 82276-4 clipless 1979 Blazer with its supplied TQi radio, two-speed transmission and T-Lock equipment. The procedures come from its current English R02 manual, checked 10 December 2026. Verify another model or modified transmitter separately. TRX-4 Sport, Sport High Trail and TRX-4M names do not establish the same controls. This is not a servo installation, cable adjustment, electrical setup or differential rebuild tutorial. No hands-on performance test is claimed.",
+  "prerequisites": [
+    "Stock 82276-4 Blazer and supplied TQi radio; exact owner manual open to pages 16 and 21, with page 29 available if previous service is suspected.",
+    "Correctly prepared vehicle, suitable charged battery and verified battery mode under the manual’s normal setup instructions; this guide does not replace those checks.",
+    "A stable stand for the manual’s initial radio check, plus a clear permitted practice area with a flat section, a broad gentle turn and a modest unobstructed trail feature.",
+    "A notebook or phone to record gear, T-Lock position, surface and symptoms; keep hands and clothing clear of powered wheels and moving parts."
+  ],
+  "conceptCaption": "Original control map: three separate decisions on the stock 82276-4; not a wiring diagram or measured performance comparison",
+  "concepts": [
+    {
+      "name": "GEAR ROCKER",
+      "description": "High or low changes the transmission’s mechanical reduction. Low is the main working range."
+    },
+    {
+      "name": "T-LOCK SWITCH",
+      "description": "Open, front locked or both locked changes left-to-right speed freedom at the axles."
+    },
+    {
+      "name": "ESC PROFILE",
+      "description": "Trail or Crawl changes neutral braking and reverse behavior. It does not shift or lock the drivetrain."
+    }
+  ],
+  "sections": [
+    {
+      "id": "three-decisions",
+      "heading": "Separate the three controls before choosing a setting",
+      "sourceIndexes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "paragraphs": [
+        "A lower gear changes the reduction between the motor and the wheels. A differential lock ties the left and right axle outputs together. An ESC profile changes how the trigger commands power, braking and reverse. The controls can be used together, but none substitutes for another. Selecting Crawl Mode does not move the transmission into low range, and selecting both locks does not create a hill-holding brake.",
+        "The buying context is useful, but it is not an operating manual. Tim Gluth’s original Blazer coverage at RC Newb highlighted the two-speed gearbox and remote locks as part of the scale-trail package. That reporting concerns the earlier Blazer. Here, switch positions and precautions come from the current 82276-4 R02 manual rather than being carried forward from an older body or a similar radio photograph.",
+        "Our broader differential guide explains open and locked mechanisms; the XL-5 HV guide explains profile behavior on its named model. This article supplies the missing driver workflow: identify the switches, establish an ordinary low/open baseline, make one deliberate change and return to the useful trail setting."
+      ]
+    },
+    {
+      "id": "control-positions",
+      "heading": "Read the switches from the driver’s normal grip",
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "paragraphs": [
+        "Hold the supplied transmitter as you would when driving. The three-position switch on top operates T-Lock. The red rocker above the grip operates high/low range. Use the manual’s illustrated directions rather than remembering which switch appeared left or right in someone else’s photo. If a different transmitter or a previous owner’s programming is involved, stop and verify that installation.",
+        "The factory top-switch sequence has no rear-only selection. Its forward position adds the rear lock while retaining the front lock. Also distinguish a requested position from a completed mechanical change: moving the switch is a command, and the mechanism may need the gentle movement described in the manual to finish engaging or disengaging."
+      ],
+      "table": {
+        "caption": "Stock 82276-4 TQi controls · current R02 manual · checked 10 December 2026",
+        "columns": [
+          "Control position",
+          "Requested state",
+          "Practical meaning"
+        ],
+        "rows": [
+          [
+            "Top T-Lock switch back",
+            "Both axle differentials open",
+            "Normal starting point for most driving and turning"
+          ],
+          [
+            "Top switch middle",
+            "Front differential locked",
+            "Adds the front lock; rear remains open"
+          ],
+          [
+            "Top switch forward",
+            "Both differentials locked",
+            "Front and rear locks requested; no rear-only mode"
+          ],
+          [
+            "Red rocker upper part pressed",
+            "Low gear",
+            "Main range for torque, climbing and crawling"
+          ],
+          [
+            "Red rocker lower part pressed",
+            "High gear",
+            "Appropriate open-trail movement; manage load and heat"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "practice-sequence",
+      "heading": "Use a short practice loop before a demanding trail",
+      "sourceIndexes": [
+        1
+      ],
+      "paragraphs": [
+        "The following is an editorial practice plan built around the manual’s operating limits, not a measured handling test. Use a modest obstacle that the truck can approach without wedging a tire or trapping the chassis. Keep the same route and low trigger inputs so you can recognize which control you changed. You do not need a steep climb to learn a switch."
+      ],
+      "steps": [
+        {
+          "heading": "Confirm the actual equipment with the power off",
+          "paragraphs": [
+            "Check the 82276-4 model identity and the supplied radio against the manual. Note any substituted transmitter, servo or locking hardware. Locate the controls without powering the truck, and inspect for obvious obstruction or damage. A stock label on the body does not prove that a secondhand driveline is still in its factory configuration."
+          ]
+        },
+        {
+          "heading": "Complete the manual’s initial radio check",
+          "paragraphs": [
+            "Use the stable stand and exact page 16 procedure, with all tires clear and hands away from moving parts. Check steering, neutral and gentle drive response. The manual warns against full throttle while the vehicle is elevated. Complete its normal setup checks before the ground practice; a radio fault or incorrect battery mode takes priority over learning the locker switches."
+          ]
+        },
+        {
+          "heading": "Begin on flat ground in low range with both diffs open",
+          "paragraphs": [
+            "Select low with the upper part of the red rocker and request both diffs open with the top switch back. Move slowly through a broad turn on the clear flat section. This establishes your baseline for that surface. You are learning the ordinary control state, not trying to prove a minimum turning circle or compare measured traction."
+          ]
+        },
+        {
+          "heading": "Add a front lock only when the route gives you a reason",
+          "paragraphs": [
+            "Approach the modest feature in low gear. If uneven grip makes the open arrangement struggle, try the middle T-Lock position for the front lock. If the truck is stuck with one wheel spinning freely, release throttle and wait for the wheels to stop before requesting the lock. Apply throttle slowly while the mechanism engages. Do not keep spinning a tire and snap the lock in under that condition."
+          ]
+        },
+        {
+          "heading": "Try both locks deliberately, then return to open",
+          "paragraphs": [
+            "When the obstacle calls for both axle locks, select the forward top-switch position and allow gentle engagement. Avoid repeated switch flicking to force a result. After the difficult section, request both open again and apply throttle slowly as the mechanism disengages. Compare the broad turn with the same low inputs. If there is binding, chatter or uncertain engagement, end the exercise and investigate."
+          ]
+        },
+        {
+          "heading": "Learn the gear rocker on the clear section, then finish",
+          "paragraphs": [
+            "Use high only where the open trail, space and load make it appropriate. Although the manual permits low-to-high changes at any speed, an introductory control exercise needs no fast shift. Reduce speed before returning from high to low. Finish the practice in low/open, follow the manual’s shutdown sequence, disconnect the drive battery and record any inconsistent response before the next outing."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "choose-the-state",
+      "heading": "Use low range and open diffs as useful defaults",
+      "sourceIndexes": [
+        1,
+        3
+      ],
+      "paragraphs": [
+        "Low is the working range because the transmission supplies greater reduction for crawling loads. Traxxas warns that extended high-gear use can overheat the motor or ESC and cause premature motor wear. Slow movement with a heavily loaded motor is not automatically gentle use just because the truck looks slow. Select low for the job instead of holding a small trigger input in high against a difficult obstacle.",
+        "Open differentials let the inside and outside tires accommodate different paths in a turn. A lock removes that freedom on its axle. The manual recommends both open for most driving and notes that steering precision and high-speed handling are reduced with locks engaged. Returning to open on an easier section is part of using the equipment well, rather than treating the most locked setting as the most capable setting everywhere.",
+        "Neither choice creates tire contact. If the bumper is hung up or the chassis rests on an obstacle, changing locks may not address the reason the truck stopped. Reassess the line or recover it safely after stopping. Repeatedly adding throttle to a bound mechanism turns a driving decision into a possible repair."
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "heading": "Describe the symptom before changing a servo setting",
+      "sourceIndexes": [
+        1
+      ],
+      "paragraphs": [
+        "A wider or more resistant turn after selecting a lock can be the expected consequence of tying axle outputs together. Return to open and reassess on the same ordinary surface. That does not make every steering problem normal: sudden binding, a new noise or a failure to return to the previous behavior deserves inspection. Record the surface and requested positions so the symptom can be reproduced without a demanding obstacle.",
+        "If a lock seems reluctant while a wheel is freewheeling, follow the stop-spinning and gentle-engagement precaution first. A switch click is not proof that the collar has engaged. Do not grab a powered tire to test the lock, force a linkage by hand or increase servo travel blindly. If normal gentle operation does not complete the change, stop using it under load.",
+        "If the truck struggles or becomes hot during crawling, check whether high gear was selected and stop to let the system cool as the manual directs. Do not disable thermal or battery protection to continue. Missing drive, continuing chatter or an unknown previous-owner setup is a reason to consult the exact transmission and T-Lock service instructions or manufacturer support, rather than keep repeating the same powered attempt."
+      ]
+    },
+    {
+      "id": "common-mistakes",
+      "heading": "Avoid settings that hide the original problem",
+      "sourceIndexes": [
+        0,
+        1,
+        4
+      ],
+      "paragraphs": [
+        "Changing gear, lock position and ESC profile together makes a confusing experiment. Keep the electronic profile stable during this practice and record it. Otherwise a changed reverse response or neutral brake can be mistaken for a gearbox or locker issue. Use the separate profile guide and your exact manual if you need to understand that behavior.",
+        "Do not use the TQi multi-function knob as an undocumented differential adjustment. The gear rocker and top switch have specific functions on this stock installation. Likewise, turning a trim or reversing a channel because a mechanism hesitates can create a new control problem without fixing a binding cable or incorrectly fitted horn.",
+        "Finally, do not generalize the map to every truck carrying a TRX badge. The complete Sport is a useful comparison precisely because its fixed-locker, single-speed arrangement changes the task. An aftermarket radio, altered servo installation or other model needs its own instructions. Similar transmitter shapes and matching body styles do not establish identical control mapping."
+      ]
+    },
+    {
+      "id": "service-boundary",
+      "heading": "A factory-set mechanism is not a universal adjustment exercise",
+      "sourceIndexes": [
+        1
+      ],
+      "paragraphs": [
+        "Page29 of the exact manual explains that the T-Lock servos are installed and preset at the factory. It also shows different open-position horn orientations for the front and rear assemblies when servicing them. That distinction matters after a rebuild: copying one axle’s horn position to the other is not a valid shortcut.",
+        "This operating guide deliberately stops before removing a horn, changing cable adjustment or programming travel. Those tasks require the actual assembly, the correct service sequence and confirmation of any modified parts. If operation changed after maintenance, give that history to support and use the illustrated procedure rather than trying to overpower an uncertain installation.",
+        "A successful first session is modest: you can name the current gear and lock state, change them gently for a reason, return to open for easier trail turning and recognize when to stop. That understanding makes the extra controls useful without needing an invented climb angle, speed or durability claim."
+      ]
+    }
+  ],
+  "checklist": {
+    "title": "Before the next trail outing",
+    "items": [
+      "Exact model, radio and any modifications are identified; the control map matches the installed equipment.",
+      "Low/open is understood as the normal practice baseline, with Trail/Crawl profile treated separately.",
+      "The freewheeling-wheel precaution and slower high-to-low shift are understood.",
+      "Front lock and both locks can be requested gently without persistent chatter or binding.",
+      "Returning to open and the normal shutdown/battery-disconnection routine are part of the plan.",
+      "Any inconsistent behavior is recorded and referred to the exact service instructions before another loaded attempt."
+    ]
+  },
+  "reviewLinks": [
+    {
+      "route": "traxxas/trx-4-1979-chevrolet-blazer/",
+      "title": "TRX-4 1979 Chevrolet Blazer 82276-4",
+      "note": "The complete current clipless vehicle used for this guide’s exact control instructions."
+    },
+    {
+      "route": "traxxas/trx-4-sport/",
+      "title": "TRX-4 Sport",
+      "note": "A complete fixed-locker, single-speed alternative; this guide’s switch map is not transferred to it."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Does Crawl Mode select low gear or lock the differentials?",
+      "answer": "No. The XL-5 HV profile controls power, braking and reverse behavior. The red rocker selects transmission range and the top T-Lock switch commands the axle locks on this stock 82276-4."
+    },
+    {
+      "question": "Can I use rear lock only with the stock top switch?",
+      "answer": "No. Its three positions request both open, front locked, or both locked. The forward position adds the rear lock while keeping the front locked."
+    },
+    {
+      "question": "Do I have to stop for every gear change?",
+      "answer": "The exact manual allows low-to-high shifts at any speed and directs you to reduce speed before high-to-low changes for smoother operation. For initial practice, use a clear area and low inputs rather than treating shifting as a speed exercise."
+    },
+    {
+      "question": "What if one wheel is spinning while the truck is stuck?",
+      "answer": "Release the throttle and allow the wheels to stop before locking the differential, then apply throttle slowly until engagement. Persistent binding, chatter or uncertain engagement calls for inspection, not repeated force."
+    },
+    {
+      "question": "Should I leave both diffs locked for the whole outing?",
+      "answer": "The manual recommends open differentials for most driving and adding locks when loose terrain or an obstacle needs them. Open diffs preserve the best normal turning behavior; return to the appropriate state after the difficult section."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Traxxas · current 82276-4 1979 Chevrolet Blazer",
+      "url": "https://traxxas.com/trx-4-1979-chevrolet-blazer-82276-4",
+      "kind": "Manufacturer exact complete-vehicle identity, installed two-speed transmission, T-Lock and supplied TQi radio",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "Traxxas · 82276-4 English owner manual, R02",
+      "url": "https://traxxas.com/media/productattach/C-82276-4/2/82276-4-OM-EN-R02.pdf",
+      "kind": "Manufacturer operating authority: page 16 initial radio check; page 21 gears, T-Lock and load precautions; page 29 service boundary",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "RC Newb · Tim Gluth, original 1979 K5 Blazer coverage",
+      "url": "https://rcnewb.com/the-traxxas-trx-4-lineup-branches-out-with-the-1979-chevy-k5-blazer/",
+      "kind": "Independent historical model context only; not current clipless-hardware or operating-procedure authority",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "RC Car King · open, locked and center differentials",
+      "url": "https://rccarking.com/guides/rc-car-differentials-open-locked-center/",
+      "kind": "Related mechanical explanation; this article adds exact Blazer driver practice rather than another general differential survey",
+      "checked": "2026-12-10"
+    },
+    {
+      "name": "RC Car King · XL-5 HV Trail and Crawl modes",
+      "url": "https://rccarking.com/guides/trx-4-xl-5-hv-trail-crawl-brake-modes/",
+      "kind": "Related electronic-profile explanation for its separately named model; verify the exact manual before transferring a procedure",
+      "checked": "2026-12-10"
+    }
+  ],
+  "evidenceNote": "Research-led operating explanation based on the current exact 82276-4 product and English R02 manual. The practice sequence is an editorial organization of the manufacturer’s limits, not an observed test. Older independent reporting provides historical context only. The original accessible diagram separates control functions; it is not a demonstration, wiring diagram or measured result. No direct buying links, retail prices or vehicle rating are needed.",
+  "revisionNote": "First published 10 December 2026. A distinct guide to operating the stock Blazer’s two-speed and T-Lock controls, complementing the existing differential-theory and electronic-profile articles. No backdating, servo-adjustment recipe or unsupported protection bypass.",
+  "updated": "2026-12-10",
+  "published": "2026-12-10",
+  "updatedAt": "2026-12-10T10:07:29.457Z",
+  "publishedAt": "2026-12-10T10:07:29.457Z"
+}
