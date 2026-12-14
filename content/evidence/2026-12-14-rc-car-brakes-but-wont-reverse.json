@@ -1,0 +1,250 @@
+{
+  "article": "rc-car-brakes-but-wont-reverse",
+  "checked": "2026-12-14",
+  "archiveIntent": "distinguish-normal-brake-stop-neutral-reverse-sequence-from-disabled-reverse-and-control-faults-with-stock-slash-modified-bl2s-practice",
+  "baselineCommit": "d11f7c749a9ffbb655b046e00dc42bd53d9cd078",
+  "baselineProductionDeployment": "ae05e0be-723c-49ee-8f66-371e26141e4d",
+  "quotaBefore": 0,
+  "archiveOverlapCheck": {
+    "steersButNoDrive": "Existing guide diagnoses absent drive in both directions; this guide distinguishes braking/reverse sequence and intentionally disabled reverse when forward drive works.",
+    "xl5hv": "Existing exact Bronco guide gives five-profile selection and neutral braking; this guide links that exception without repeating its programming procedure.",
+    "steeringPractice": "Existing return-pass guide trains steering viewpoint; this guide addresses longitudinal stop/neutral/reverse control and symptom recording."
+  },
+  "findings": [
+    {
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ],
+      "verified": "104354-74 stock TQ/BL-2s. R03 p17: moving-forward brake, fully stopped neutral, new forward push for proportional reverse. P19 reverse-to-forward protection, motor-disconnected stand requirement for programming test. P20 protection requires complete stop, released trigger and opposite request. Profiles 1/2/3 preserve brake availability; Race disables reverse."
+    },
+    {
+      "sourceIndexes": [
+        3,
+        4
+      ],
+      "verified": "ARA8606V5 exact current product HTTP200. Linked V5 manual rendered p13 shows FWD/BRK versus FWD/BRK/REV, shaded latter default; brake and reverse strength are separate. No standalone retail Firma chart, Traxxas button sequence, numerical voltage or BEC setting copied into driver procedure."
+    }
+  ],
+  "sourceConflictsHandled": [
+    "Slash R03 p19 transmitter-reset text refers to MENU/SET while stock TQ differs; standalone 3383 reference includes older transmitter controls. Guide deliberately excludes reset, channel changes, calibration and electrical modifications; exact normal driver operation is independently consistent on R03 pp17/19/20 and 3383 p3.",
+    "ARRMA factory table is an OEM vehicle reference; an older standalone Firma manual lists different options. Guide uses exact V5 table only, without copying retail chart defaults or assuming the used car retains factory settings."
+  ],
+  "manuals": [
+    {
+      "url": "https://traxxas.com/media/productattach/C-104354-74/2/104354-74-OM-EN-R03.pdf",
+      "bytes": 8747276,
+      "sha256": "491fc3c2e153cae51b00b5ceece0d0c1cc905b5bc3f19bcb91427eda7968bd59",
+      "relevantPages": [
+        16,
+        17,
+        19,
+        20
+      ]
+    },
+    {
+      "url": "https://traxxas.com/media/productattach/3382/8/KC3145-R00-3383-BL-2s-ESC-Installation%20Instructions-WEB-EN.pdf",
+      "bytes": 639757,
+      "sha256": "912e0997e357d5ac4107b94ac48a39596bd1b6573c975033e0df02541e6985f1",
+      "relevantPages": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw765272c6/Manuals/ARRMA-6SV5-Manual-MULTI.pdf",
+      "bytes": 33742115,
+      "sha256": "e0e845156868a606318122b0671b42928afb3046096967a98eb2813eacfe1d09",
+      "relevantPages": [
+        9,
+        10,
+        12,
+        13,
+        14
+      ]
+    }
+  ],
+  "downloads": [
+    {
+      "name": "slash-product",
+      "url": "https://traxxas.com/slash-modified-bl-2s-104354-74",
+      "finalUrl": "https://traxxas.com/slash-modified-bl-2s-104354-74",
+      "status": 200,
+      "bytes": 553356,
+      "sha256": "7e4706f8fa68afabcf9e440cc4a6533c1b8acbeb418716a8e2da7e218d4f8cfe"
+    },
+    {
+      "name": "slash-controller",
+      "url": "https://traxxas.com/media/productattach/3382/8/KC3145-R00-3383-BL-2s-ESC-Installation%20Instructions-WEB-EN.pdf",
+      "finalUrl": "https://traxxas.com/media/productattach/3382/8/KC3145-R00-3383-BL-2s-ESC-Installation%20Instructions-WEB-EN.pdf",
+      "status": 200,
+      "bytes": 639757,
+      "sha256": "912e0997e357d5ac4107b94ac48a39596bd1b6573c975033e0df02541e6985f1"
+    },
+    {
+      "name": "typhon-product",
+      "url": "https://www.horizonhobby.com/product/arrma-1-8-typhon-6s-4x4-rtr-brushless-buggy-black/ARA8606V5.html",
+      "finalUrl": "https://www.horizonhobby.com/product/arrma-1-8-typhon-6s-4x4-rtr-brushless-buggy-black/ARA8606V5.html",
+      "status": 200,
+      "bytes": 2296935,
+      "sha256": "522ae062cd76219d38d28e2c0a456ad914f724bf9bc17b918662abe3678a9da8"
+    }
+  ],
+  "liveReferences": [
+    {
+      "url": "https://rccarking.com/guides/trx-4-xl-5-hv-trail-crawl-brake-modes/",
+      "status": 200
+    },
+    {
+      "url": "https://rccarking.com/guides/rc-car-steers-but-wont-move/",
+      "status": 200
+    },
+    {
+      "url": "https://rccarking.com/traxxas/slash-modified-bl-2s/",
+      "status": 200
+    },
+    {
+      "url": "https://rccarking.com/arrma/typhon-6s-blx-v5/",
+      "status": 200
+    },
+    {
+      "url": "https://rccarking.com/traxxas/trx-4-ford-bronco-2021/",
+      "status": 200
+    }
+  ],
+  "originalDiagram": "Three accessible HTML concept cards: brake to stop, return to neutral, request reverse. Original explanatory diagram, not measured timing or fabricated demonstration photography.",
+  "sources": [
+    {
+      "name": "Traxxas · Slash Modified BL-2s 104354-74",
+      "url": "https://traxxas.com/slash-modified-bl-2s-104354-74",
+      "kind": "Manufacturer exact complete-vehicle identity and installed TQ/BL-2s equipment",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Traxxas · 104354-74 owner manual R03, pages 16–20",
+      "url": "https://traxxas.com/media/productattach/C-104354-74/2/104354-74-OM-EN-R03.pdf",
+      "kind": "Manufacturer operating authority: TQ trigger mapping, stopped–neutral–reverse sequence, BL-2s protection, profiles and motor-disconnected programming-test precaution",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Traxxas · BL-2s 3383 instructions, R00",
+      "url": "https://traxxas.com/media/productattach/3382/8/KC3145-R00-3383-BL-2s-ESC-Installation%20Instructions-WEB-EN.pdf",
+      "kind": "Manufacturer controller reference cross-check: profile meanings and reverse-operation protection; not a generic transmitter-reset procedure",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Horizon Hobby · ARRMA Typhon V5 ARA8606V5",
+      "url": "https://www.horizonhobby.com/product/arrma-1-8-typhon-6s-4x4-rtr-brushless-buggy-black/ARA8606V5.html",
+      "kind": "Manufacturer exact complete-vehicle identity and stock Spektrum radio/Firma equipment",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "ARRMA · 6S V5 multilingual owner manual, pages 10, 12–14",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw765272c6/Manuals/ARRMA-6SV5-Manual-MULTI.pdf",
+      "kind": "Manufacturer model-linked authority for separate FWD/BRK and FWD/BRK/REV choices, shaded defaults, neutral and troubleshooting; no Traxxas programming transferred",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "RC Car King · exact TRX-4 Bronco XL-5 HV profile guide",
+      "url": "https://rccarking.com/guides/trx-4-xl-5-hv-trail-crawl-brake-modes/",
+      "kind": "Related model-specific exception explaining Trail/Crawl and immediate reverse; not a universal operating sequence",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "RC Car King · steering responds but no drive",
+      "url": "https://rccarking.com/guides/rc-car-steers-but-wont-move/",
+      "kind": "Related troubleshooting for loss of drive in both directions, distinct from the brake/reverse sequence",
+      "checked": "2026-12-14"
+    }
+  ],
+  "commercialData": "No buying links or price/availability claims added. Existing complete-vehicle reviews linked for context; no catalog probe or offer refresh performed.",
+  "validation": {
+    "productionBuild": "passed",
+    "productionCheck": "passed",
+    "previewBuild": "passed",
+    "previewCheck": "passed",
+    "counts": {
+      "publishedReviews": 111,
+      "articles": 32,
+      "pages": 160,
+      "sitemapUrls": 159
+    },
+    "desktopMobile": {
+      "status": "passed",
+      "reports": [
+        {
+          "viewport": "desktop",
+          "title": "RC car brakes but won’t reverse: sequence or setting?",
+          "width": 1440,
+          "scrollWidth": 1425,
+          "concepts": 3,
+          "steps": 6,
+          "rows": 10,
+          "faqs": 6,
+          "sources": 7,
+          "reviewLinks": 3,
+          "table": {
+            "width": 830,
+            "full": 830,
+            "left": 0,
+            "focusable": true
+          },
+          "tables": [
+            {
+              "width": 830,
+              "full": 830,
+              "left": 0,
+              "focusable": true,
+              "focused": true
+            },
+            {
+              "width": 830,
+              "full": 830,
+              "left": 0,
+              "focusable": true,
+              "focused": true
+            }
+          ]
+        },
+        {
+          "viewport": "mobile",
+          "title": "RC car brakes but won’t reverse: sequence or setting?",
+          "width": 390,
+          "scrollWidth": 390,
+          "concepts": 3,
+          "steps": 6,
+          "rows": 10,
+          "faqs": 6,
+          "sources": 7,
+          "reviewLinks": 3,
+          "table": {
+            "width": 350,
+            "full": 530,
+            "left": 180,
+            "focusable": true
+          },
+          "tables": [
+            {
+              "width": 350,
+              "full": 530,
+              "left": 180,
+              "focusable": true,
+              "focused": true
+            },
+            {
+              "width": 350,
+              "full": 530,
+              "left": 180,
+              "focusable": true,
+              "focused": true
+            }
+          ]
+        }
+      ],
+      "visualInspection": "Desktop and mobile title, answer, original control map, mode table, six-step procedure, troubleshooting, completion checklist, open FAQ and dated source ledger inspected; no horizontal page overflow. Both mobile tables scroll and accept keyboard focus."
+    },
+    "deployment": "Require matching successful production SHA and read-only check:live -- --date 2026-12-14 for production and GitHub preview."
+  }
+}

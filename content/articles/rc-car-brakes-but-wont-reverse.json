@@ -1,0 +1,345 @@
+{
+  "kind": "guide",
+  "slug": "rc-car-brakes-but-wont-reverse",
+  "intentKey": "distinguish-normal-brake-stop-neutral-reverse-sequence-from-disabled-reverse-and-control-faults-with-stock-slash-modified-bl2s-practice",
+  "status": "published",
+  "title": "RC car brakes but won’t reverse: sequence or setting?",
+  "dek": "Learn the stop–neutral–reverse sequence, check whether reverse is enabled, and know when to stop changing settings. Includes an exact Slash Modified BL-2s practice routine.",
+  "seo": {
+    "title": "RC Car Brakes but Won’t Reverse? | RC Car King",
+    "description": "Check the brake–neutral–reverse sequence and drive mode before diagnosing a fault, with stock Slash Modified BL-2s steps and exact Typhon V5 comparisons."
+  },
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "publishedAt": "2026-12-14T14:07:11.898Z",
+  "updatedAt": "2026-12-14T14:07:11.898Z",
+  "answer": "If an electric RC car brakes but will not reverse, first check its documented trigger sequence and driving mode. On the stock Traxxas Slash Modified BL-2s 104354-74, brake until the car stops, release the trigger to neutral, then push it forward again for reverse. Holding the brake command continuously does not complete that sequence. Race Mode deliberately removes reverse. A car that still behaves incorrectly after its exact setup is confirmed needs further inspection; repeated trigger jabs are not a repair.",
+  "scope": "This is a driver-control and symptom-checking guide, not ESC calibration or a repair tutorial. The ground-practice procedure is specifically for the stock 104354-74 with its TQ radio and BL-2s controller, already configured correctly. The ARRMA Typhon 6S V5 ARA8606V5 provides a separate mode-table example, not permission to copy Traxxas programming onto Spektrum electronics. Modified cars, nitro vehicles and crawler immediate-reverse modes require their own instructions. No stopping-distance, delay-time or physical driving test is claimed.",
+  "prerequisites": [
+    "Identify the exact vehicle SKU and installed ESC; obtain the matching owner manual and note any radio, motor or controller changes.",
+    "Begin with a correctly configured, undamaged vehicle and the manufacturer-supported battery arrangement; charging and battery-protection changes are outside this guide.",
+    "Complete the manufacturer’s pre-run radio, steering and range checks before the ground exercise; the car must remain stationary with the trigger released.",
+    "Use a dry, level, permitted driving area with room ahead and behind the car, clear of people, animals, traffic and obstacles.",
+    "Have two soft, low course markers if useful, plus a notebook for the selected mode, trigger sequence and any warning indication. No programming accessory or new purchase is required."
+  ],
+  "conceptCaption": "Original control map for the stock Slash Modified BL-2s in a reverse-enabled profile. These are successive driver actions, not equal time intervals or a universal ESC state diagram.",
+  "concepts": [
+    {
+      "name": "BRAKE TO A STOP",
+      "description": "While moving forward, push the TQ trigger forward to request braking. Keep watching the car."
+    },
+    {
+      "name": "RETURN TO NEUTRAL",
+      "description": "Once fully stopped, let the trigger return to its resting position. A continuous brake hold skips this action."
+    },
+    {
+      "name": "REQUEST REVERSE",
+      "description": "Push forward again gently. Reverse must be enabled in the selected BL-2s profile."
+    }
+  ],
+  "sections": [
+    {
+      "id": "one-trigger-two-jobs",
+      "heading": "The same trigger movement can request two different things",
+      "sourceIndexes": [
+        1,
+        2
+      ],
+      "paragraphs": [
+        "On the stock TQ transmitter, pulling the trigger requests forward drive; pushing it away from your finger is the brake/reverse side. That label can be confusing on a first outing. It does not mean a forward-moving car should instantly drive backward whenever you push. The controller uses the current operating condition and the sequence of commands to decide what happens next.",
+        "Braking reduces forward motion. Reverse drive makes the vehicle travel backward. You need to distinguish those outcomes while watching the vehicle, rather than judge them by how far your finger has moved. With the documented Slash sequence, returning to neutral after stopping separates the two requests. A long brake hold and two separate pushes are different inputs.",
+        "Traxxas also documents reverse-operation protection and a programmed delay when changing from reverse to forward. The useful habit is to stop completely, release the trigger and then request the other direction. The manual does not give us a stopwatch target for this guide. Do not invent a one-second rule or try to beat the protection with rapid alternating commands."
+      ]
+    },
+    {
+      "id": "reverse-enabled",
+      "heading": "Check that the selected mode actually includes reverse",
+      "sourceIndexes": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "paragraphs": [
+        "The Slash Modified’s BL-2s has three profiles. Sport includes full forward and reverse output; Race retains forward drive and brakes but removes reverse; Training limits forward and reverse output to 50% while retaining the listed full brake availability. Those percentages describe the controller profile, not measured road speed or stopping distance. Training is not a 50% brake setting.",
+        "The Typhon V5’s own manual uses a different menu. Its page 13 running-mode row offers FWD/BRK and FWD/BRK/REV, with the latter shaded as the factory default. The same table separately lists brake strength and reverse strength. Running mode determines whether reverse exists; a strength setting controls an available function. A used car’s current selection still needs checking, even when the manual identifies a factory default.",
+        "Use the current instructions for the installed controller to confirm or deliberately select the intended mode before practice. This guide does not give a shared button sequence: Traxxas EZ-Set profile selection and the ARRMA/Spektrum programming menu are different procedures. Record what you selected rather than assume a previous owner or last session left it unchanged."
+      ],
+      "table": {
+        "caption": "Documented mode meanings checked 14 December 2026. Complete stock vehicles; these are control options, not a performance comparison.",
+        "columns": [
+          "Exact setup",
+          "Mode",
+          "Reverse / brake meaning"
+        ],
+        "rows": [
+          [
+            "Slash Modified 104354-74 · BL-2s",
+            "1 · Sport",
+            "Reverse enabled; listed 100% brakes"
+          ],
+          [
+            "Slash Modified 104354-74 · BL-2s",
+            "2 · Race",
+            "Reverse disabled; listed 100% brakes"
+          ],
+          [
+            "Slash Modified 104354-74 · BL-2s",
+            "3 · Training",
+            "50% forward/reverse output; listed 100% brakes"
+          ],
+          [
+            "Typhon V5 ARA8606V5 · stock Firma",
+            "FWD/BRK",
+            "Forward and brake; no reverse"
+          ],
+          [
+            "Typhon V5 ARA8606V5 · stock Firma",
+            "FWD/BRK/REV",
+            "Reverse included; brake/reverse strengths are separate settings"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "slash-practice",
+      "heading": "Practice the stock Slash Modified sequence in six steps",
+      "sourceIndexes": [
+        1,
+        2
+      ],
+      "paragraphs": [
+        "Do this only after the prerequisite checks pass and a reverse-enabled profile has been confirmed. The purpose is to learn a control sequence at gentle speed, not test maximum brakes. Place the car on its wheels in the clear practice area. If you need to inspect wiring or touch the drivetrain, finish driving and disconnect power first."
+      ],
+      "steps": [
+        {
+          "heading": "Establish a stationary starting point",
+          "paragraphs": [
+            "Follow the Slash manual’s normal power-up order: transmitter first, then connect the drive battery and turn on the model. Leave the trigger released. If the car creeps, the radio behaves incorrectly or a warning appears, stop here and resolve that condition from the exact manual before driving. Do not hold a moving car by hand."
+          ]
+        },
+        {
+          "heading": "Make a short, gentle forward pass",
+          "paragraphs": [
+            "Point the car along the clear lane and use only enough trigger for a slow, easily observed pass. Keep a clear recovery area beyond the intended stop. Course markers are visual references, not targets to strike. There is no fixed lane length here: choose space suitable for this car and the actual surface."
+          ]
+        },
+        {
+          "heading": "Apply the brake and watch for a complete stop",
+          "paragraphs": [
+            "Push the trigger forward progressively to request braking. Observe the vehicle until it has stopped fully. Do not call it stopped merely because it has slowed or because the trigger reached its end. If it does not brake predictably, end the exercise rather than continue toward an obstacle."
+          ]
+        },
+        {
+          "heading": "Let the trigger return to neutral",
+          "paragraphs": [
+            "With the car stationary, release the brake input and let the trigger settle at its natural resting position. Keep your eyes on the model. This separate action is the part easily missed when a driver holds the brake and expects it to turn into reverse automatically."
+          ]
+        },
+        {
+          "heading": "Request a little reverse",
+          "paragraphs": [
+            "Check that the space behind the car remains clear, then push the trigger forward again gently. The documented reverse-enabled Slash setup should now provide proportional reverse. If it does not, return to neutral and stop the exercise. More force or repeated full-trigger commands do not establish which setting or component is responsible."
+          ]
+        },
+        {
+          "heading": "Stop, then finish the run deliberately",
+          "paragraphs": [
+            "Return to neutral to stop reverse travel and allow the car to stop before requesting forward drive again. Respect the documented direction-change protection. When finished, turn off the model, disconnect its drive battery and turn off the transmitter last. Record whether the sequence worked consistently before considering another check."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "three-settings",
+      "heading": "Neutral, channel reversing and ESC calibration are different",
+      "sourceIndexes": [
+        1,
+        2,
+        4
+      ],
+      "paragraphs": [
+        "Neutral is the released-trigger reference. Channel reversing changes the direction of the radio’s command; it does not add a reverse feature to a forward/brake driving mode. ESC calibration teaches the controller the radio’s neutral and travel endpoints. These are separate jobs, so changing all three together makes a fault harder to describe.",
+        "The stock Slash TQ is factory configured. Its manual says channel reversing should not normally need adjustment. Do not flip a throttle direction setting as an experiment to make the car back up. If controls or electronics have been changed, use the matching radio and ESC instructions to restore a known setup before returning to this driving exercise.",
+        "Also separate the power-on LED from the selected driving profile. On this BL-2s, a solid green or red power-on indication relates to low-voltage detection. It does not identify Sport versus Race. Never disable LiPo protection to chase a different light or recover reverse. If battery configuration is uncertain, stop and resolve compatibility first."
+      ]
+    },
+    {
+      "id": "symptom-check",
+      "heading": "Use the symptom to decide what happens next",
+      "sourceIndexes": [
+        1,
+        2,
+        4
+      ],
+      "paragraphs": [
+        "A useful observation includes what the vehicle did, what your finger did and whether the behavior changed. “Brakes on the first push, reverses after neutral and another push” is different from “forward and braking work, but reverse never does.” A clear report helps separate expected operation from a setting or control problem without declaring the ESC defective.",
+        "Watch warning indicators from a safe position, then use the exact manual’s table. BL-2s slow red flashing can indicate low-voltage protection, while its thermal indications differ. The Typhon manual uses its own pulse patterns. A color alone, detached from whether it is solid or flashing and from the controller identity, is not a universal fault code."
+      ],
+      "table": {
+        "caption": "First checks, not a component diagnosis. Stop powered practice if the response becomes unexpected.",
+        "columns": [
+          "Observation",
+          "First distinction",
+          "Next action"
+        ],
+        "rows": [
+          [
+            "Brake held continuously; no reverse",
+            "The neutral-and-second-request sequence was not completed",
+            "On the documented Slash setup, stop, release, then make a gentle new request"
+          ],
+          [
+            "Forward and brakes work; reverse never engages",
+            "Reverse may be disabled in the driving mode",
+            "Confirm the exact controller’s mode before further ground practice"
+          ],
+          [
+            "Car moves with the trigger released",
+            "Neutral/control setup is not established",
+            "Stop; consult the matching radio/ESC setup instructions"
+          ],
+          [
+            "Motor output fades or stops with a warning",
+            "Protection or another fault may be active",
+            "End the run and interpret the exact manual’s indication; do not bypass protection"
+          ],
+          [
+            "Grinding, binding, damaged wiring or intermittent control",
+            "A simple sequence explanation is insufficient",
+            "Shut down, disconnect the drive battery and seek model-specific inspection"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "common-mistakes",
+      "heading": "Avoid the shortcuts that hide the answer",
+      "sourceIndexes": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "paragraphs": [
+        "Do not turn the transmitter’s throttle limiter up to solve missing reverse. Available output and permission to reverse are separate matters. Likewise, a reverse-strength percentage cannot create reverse in a forward/brake-only mode. Restore one documented baseline at a time and keep a note of changes.",
+        "Do not treat crawler behavior as the standard for every electric car. Our separate XL-5 HV guide explains Trail and Crawl profiles on the exact TRX-4 Bronco, including Crawl’s immediate-reverse behavior. That is an exception with its own operating instructions. It is not a reason to make a sport buggy or dirt-oval car change direction abruptly.",
+        "Finally, keep ground practice separate from bench programming checks. The Slash R03 manual’s page 19 programming-test instructions specify a stable stand and disconnected motor wires. Do not copy a full-trigger LED test onto a powered car on the floor, or turn it into a free-spinning wheels-in-the-air demonstration. The gentle driving routine above does not require calibration, wire changes or a factory reset."
+      ]
+    },
+    {
+      "id": "completion-record",
+      "heading": "Keep a control record before changing hardware",
+      "sourceIndexes": [
+        1,
+        4
+      ],
+      "paragraphs": [
+        "Write down the vehicle SKU, installed ESC, radio, confirmed mode and the exact sequence that succeeded or failed. Add whether the issue exists from the beginning of a run or appears only later, and record any warning pattern without guessing its cause. This is more useful for manufacturer support than a list of unrelated settings you have tried.",
+        "If a correctly identified, correctly configured car still fails its documented control check, finish the run and follow its troubleshooting or service route. For loss of drive in both directions, our separate steering-but-no-drive guide covers that broader symptom. This article’s successful endpoint is a predictable brake–stop–neutral–reverse response on the supported Slash setup, or a specific reason to stop and investigate."
+      ]
+    }
+  ],
+  "checklist": {
+    "title": "You have finished the check when…",
+    "items": [
+      "The exact vehicle, radio, ESC and relevant manual are identified.",
+      "Reverse is confirmed as enabled, or its intentional absence is documented.",
+      "The car stays stationary at neutral and passes the manufacturer’s radio checks.",
+      "On the stock reverse-enabled Slash, braking, a complete stop, neutral and a new reverse request are distinct actions.",
+      "Any warning, binding, unexpected movement or unreliable response has ended the exercise.",
+      "No protection setting, throttle direction, wiring or calibration was changed simply to force reverse.",
+      "The result and current mode are recorded for the next session or model-specific support."
+    ]
+  },
+  "reviewLinks": [
+    {
+      "route": "traxxas/slash-modified-bl-2s/",
+      "title": "Traxxas Slash Modified BL-2s · 104354-74",
+      "note": "The stock TQ/BL-2s complete vehicle used for the ground-practice sequence."
+    },
+    {
+      "route": "arrma/typhon-6s-blx-v5/",
+      "title": "ARRMA Typhon 6S BLX V5 · ARA8606V5",
+      "note": "Separate stock Firma running-mode example; use its own programming and troubleshooting tables."
+    },
+    {
+      "route": "traxxas/trx-4-ford-bronco-2021/",
+      "title": "Traxxas TRX-4 2021 Ford Bronco · 92076-4",
+      "note": "A contrasting complete crawler with model-specific XL-5 HV profiles; do not transfer its immediate-reverse behavior to another ESC."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Why does my RC car need two pushes before reversing?",
+      "answer": "On the documented stock Slash Modified BL-2s setup, the first forward trigger push brakes a forward-moving car. After a complete stop, release to neutral and push again for reverse. Confirm your own controller’s instructions; the sequence is not universal."
+    },
+    {
+      "question": "Does Race Mode mean the reverse system is broken?",
+      "answer": "No. On BL-2s Profile 2, reverse is deliberately disabled while forward drive and brakes remain. Confirm the selected profile before diagnosing a fault."
+    },
+    {
+      "question": "Will Training Mode reduce the Slash Modified’s brakes to 50%?",
+      "answer": "The BL-2s profile table lists 50% forward and reverse output with 100% brakes in Training Mode. These are controller settings, not measured vehicle speed or stopping-distance promises."
+    },
+    {
+      "question": "Can I tell Sport from Race by a solid green BL-2s light?",
+      "answer": "No. The power-on green/red indication identifies low-voltage-detection configuration, not the selected driving profile. Do not change battery protection to try to restore reverse."
+    },
+    {
+      "question": "Should I reverse the throttle channel if reverse does not work?",
+      "answer": "Do not use channel reversing as a trial fix. It changes the radio command direction and does not enable reverse in the ESC’s driving mode. Confirm the exact setup and follow its manufacturer instructions if configuration work is required."
+    },
+    {
+      "question": "Is a pause before changing direction always normal?",
+      "answer": "No. Some controllers document direction-change protection; others offer different behavior. Grinding, creeping at neutral, warnings, intermittent response or failure after the proper sequence still needs model-specific investigation."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Traxxas · Slash Modified BL-2s 104354-74",
+      "url": "https://traxxas.com/slash-modified-bl-2s-104354-74",
+      "kind": "Manufacturer exact complete-vehicle identity and installed TQ/BL-2s equipment",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Traxxas · 104354-74 owner manual R03, pages 16–20",
+      "url": "https://traxxas.com/media/productattach/C-104354-74/2/104354-74-OM-EN-R03.pdf",
+      "kind": "Manufacturer operating authority: TQ trigger mapping, stopped–neutral–reverse sequence, BL-2s protection, profiles and motor-disconnected programming-test precaution",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Traxxas · BL-2s 3383 instructions, R00",
+      "url": "https://traxxas.com/media/productattach/3382/8/KC3145-R00-3383-BL-2s-ESC-Installation%20Instructions-WEB-EN.pdf",
+      "kind": "Manufacturer controller reference cross-check: profile meanings and reverse-operation protection; not a generic transmitter-reset procedure",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Horizon Hobby · ARRMA Typhon V5 ARA8606V5",
+      "url": "https://www.horizonhobby.com/product/arrma-1-8-typhon-6s-4x4-rtr-brushless-buggy-black/ARA8606V5.html",
+      "kind": "Manufacturer exact complete-vehicle identity and stock Spektrum radio/Firma equipment",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "ARRMA · 6S V5 multilingual owner manual, pages 10, 12–14",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw765272c6/Manuals/ARRMA-6SV5-Manual-MULTI.pdf",
+      "kind": "Manufacturer model-linked authority for separate FWD/BRK and FWD/BRK/REV choices, shaded defaults, neutral and troubleshooting; no Traxxas programming transferred",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "RC Car King · exact TRX-4 Bronco XL-5 HV profile guide",
+      "url": "https://rccarking.com/guides/trx-4-xl-5-hv-trail-crawl-brake-modes/",
+      "kind": "Related model-specific exception explaining Trail/Crawl and immediate reverse; not a universal operating sequence",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "RC Car King · steering responds but no drive",
+      "url": "https://rccarking.com/guides/rc-car-steers-but-wont-move/",
+      "kind": "Related troubleshooting for loss of drive in both directions, distinct from the brake/reverse sequence",
+      "checked": "2026-12-14"
+    }
+  ],
+  "evidenceNote": "Research-led driver guidance using current manufacturer documents and an original accessible control map. The six-step ground exercise is an editorial practice routine built around the exact stock Slash Modified procedure, not a claimed demonstration or measured brake test. ARRMA’s mode table stays separate; no standalone Firma chart, calibration sequence, voltage limit or protection bypass is transplanted into the vehicle instructions.",
+  "revisionNote": "First published 14 December 2026. Distinguishes normal brake/neutral/reverse operation, intentionally disabled reverse and symptoms requiring model-specific investigation."
+}
