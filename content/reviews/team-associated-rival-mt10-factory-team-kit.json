@@ -1,0 +1,577 @@
+{
+  "brand": "Team Associated",
+  "brandSlug": "team-associated",
+  "model": "Rival MT10 Factory Team Kit",
+  "modelSlug": "rival-mt10-factory-team-kit",
+  "sku": "20524",
+  "type": "Monster truck",
+  "use": "Bashing",
+  "terrain": [
+    "Off-road"
+  ],
+  "motor": "Not included",
+  "drive": "4WD",
+  "scale": "1/10",
+  "format": "Body-inclusive assembly kit",
+  "skill": "Builder wanting a monster-truck project and a chosen electronics package",
+  "title": "Team Associated Rival MT10 Factory Team Kit review: a builder’s truck with a bigger finishing bill",
+  "dek": "The 20524 kit includes a clear body, gold aluminum hardware and a three-differential 4WD driveline. Choose it for the assembly project and component freedom, with the missing power and radio equipment priced before purchase.",
+  "price": {
+    "amount": 359.99,
+    "currency": "USD",
+    "basis": "Associated Electrics US manufacturer kit reference; electronics, power equipment and finishing supplies separate",
+    "checked": "2026-12-14",
+    "source": "https://60years.associatedelectrics.com/rival-mt10-factory-team-kit/"
+  },
+  "purchaseNote": "Complete body-inclusive unassembled 20524 kit; no motor or radio electronics supplied. The manufacturer page lists an expected date of late January 2027 as checked 14 December 2026. Its reference price is not a current Amazon offer or shipping promise.",
+  "overview": "The Factory Team MT10 is a build project with a clear body, gray chassis components, gold aluminum supports and suspension hardware, CVA driveshafts and three sealed gear differentials. It is not an RTR with a gold trim package. I would choose it when building and selecting the electronics are part of the attraction, then compare the complete finishing basket against the Rival MT10 RTR.",
+  "verdict": "A purposeful monster-truck kit for an owner who wants the build",
+  "verdictText": "Buy 20524 for the assembly, clear-body finish and specific Factory Team hardware. Skip it if you want an immediately usable truck or cannot fund the missing electronics and finishing work. The dated $840.93 equipment subtotal still precedes pinion, paint, consumables, AAs and charging accessories.",
+  "pros": [
+    "Clear body and decals included; a complete vehicle kit rather than bare chassis",
+    "CVA front/rear shafts, steel center shaft and three sealed differentials",
+    "Gold aluminum supports, suspension hardware and threaded shocks",
+    "Builder chooses the motor, ESC, radio and steering servo"
+  ],
+  "cons": [
+    "No motor, ESC, servo, receiver, transmitter, drive battery or charger",
+    "48P motor pinion and body-finishing supplies must be purchased",
+    "Shared Classic/FT manual requires attention to the gray Factory Team parts",
+    "Manufacturer's expected-date notice needs checking before an order"
+  ],
+  "bestFor": [
+    "Builders who enjoy assembling and finishing a complete monster truck",
+    "Owners with a verified compatible electronics collection",
+    "Buyers who specifically want the Factory Team hardware and gray/gold presentation"
+  ],
+  "avoidIf": [
+    "You want to drive immediately after charging a pack",
+    "Your budget covers only the unassembled kit price",
+    "You assume painted promotional photos show everything included"
+  ],
+  "quickSpecs": [
+    [
+      "Exact kit",
+      "20524 · clear body included"
+    ],
+    [
+      "Motor / ESC",
+      "Not included · builder selected"
+    ],
+    [
+      "Drivetrain",
+      "Shaft 4WD · three gear diffs"
+    ],
+    [
+      "Wheelbase / width",
+      "285 /325mm"
+    ],
+    [
+      "Suspension",
+      "Independent · aluminum oil shocks"
+    ],
+    [
+      "Power allowance",
+      "2–3S LiPo under chosen electronics limits"
+    ]
+  ],
+  "rating": {
+    "audience": "Builder wanting a monster-truck project and a chosen electronics package",
+    "disclosure": "Research-led editorial buying assessment. Five equally weighted category scores determine the overall rating. No speed, handling, runtime, impact resistance or long-term reliability was measured.",
+    "dimensions": [
+      {
+        "label": "Builder specification",
+        "score": 9,
+        "reason": "The clear body, CVA shafts, gold supports and suspension hardware make a concrete project specification."
+      },
+      {
+        "label": "Assembly information",
+        "score": 8,
+        "reason": "A detailed shared manual identifies part branches, fluids and hardware, but Classic/FT distinctions require care."
+      },
+      {
+        "label": "Component freedom",
+        "score": 8.5,
+        "reason": "The builder can select the electronics while taking responsibility for fit, gearing, connections and operating limits."
+      },
+      {
+        "label": "Getting started",
+        "score": 5.5,
+        "reason": "Assembly, body work and a long list of missing equipment make this a substantial commitment."
+      },
+      {
+        "label": "Complete-project value",
+        "score": 7,
+        "reason": "The $840.93 priced basket illustrates why the kit should be chosen for its build and hardware, rather than vehicle-only price."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "overview",
+      "nav": "The buying case",
+      "heading": "The value is in building the MT10 you actually want",
+      "paragraphs": [
+        "The Rival MT10 Factory Team kit is attractive for a different reason from the familiar MT10 RTR. It turns the vehicle into a deliberate assembly project, includes the body rather than leaving the buyer to find a shell, and supplies a defined collection of Factory Team hardware. The owner chooses the electronics and learns how the drivetrain, suspension and chassis go together along the way.",
+        "That freedom has a price beyond the box. A motor, ESC, steering servo, radio system, battery and charger are all separate purchases, and the body needs finishing. If the objective is simply a ready monster truck for the weekend, the established RTR deserves the first comparison. If assembly and component selection are part of your hobby, the kit offers something the RTR cannot supply in the same way.",
+        "Tim Mohr’s April 2026 Big Squid RC announcement identifies both the Factory Team20524 and Classic20519 kits, including their clear bodies, gold aluminum hardware and CVA shafts. That is independent launch coverage, not a test establishing better handling or impact resistance. Our recommendation is based on documented contents and the project you are choosing."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "package",
+      "nav": "Exact package",
+      "heading": "A clear body is included; installed electronics are not",
+      "paragraphs": [
+        "The 20524 product page specifies a clear body and new livery decal sheet. It therefore fits the complete, body-inclusive kit category. The painted orange/purple truck in manufacturer photography is a completed example. Paint and any installed radio, motor, ESC or battery visible in those photos should not be counted as items in your box. The review’s image captions make that distinction explicit.",
+        "The kit uses the Factory Team gray chassis components and gold hardware. The assembly book is shared with the white-plastic Classic kit and shows alternate part numbers in several steps. The opening feature list even includes Classic-style white, dyeable components. Use the 20524 product identity and the correct illustrated gray branch rather than assuming every generic statement on the shared introduction describes both boxes.",
+        "The archived listing identifies ASC20524 with the complete Factory Team kit title and manufacturer UPC784695205246. The manufacturer’s base item number is20524; ASC is the documented distributor prefix retained in our identity record. This is a historical package match, not fresh verification of a seller’s inventory, shipping date or price."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "drivetrain",
+      "nav": "Motor and driveline",
+      "heading": "Three differentials and a power system you must specify",
+      "paragraphs": [
+        "The shaft-driven 4WD layout includes front, center and rear sealed gear differentials. The center unit accommodates a speed difference between the front and rear drivetrains, while the axle units act left to right. Steel CVA driveshafts at the front and rear and a steel center shaft are specified. These parts describe the kit’s mechanical path; they do not prescribe a motor or establish a guaranteed power limit for any electronics you install.",
+        "The manufacturer recommends a Reedy 907 540-SL4 sensorless motor and 27018 SC600-BL2 ESC as one completion route. The motor is3300 Kv, and that ESC documents 2S/3S LiPo support,3.5mm motor sockets, a T-plug battery connection and a 6V BEC. Those are useful matching details for the example budget. They are not supplied equipment or a reason to transfer the operating instructions of the RTR without checking.",
+        "The assembly manual separately requires a 48-pitch motor pinion chosen around the motor. A matching pitch and shaft bore are necessary, but they do not by themselves settle a suitable tooth count. Use the completed power system’s instructions and manufacturer guidance for gearing. We have not selected a universal pinion or claimed a speed and temperature result for this unbuilt configuration."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "controls",
+      "nav": "Controls",
+      "heading": "Treat the radio installation as part of the build plan",
+      "paragraphs": [
+        "The kit needs a surface radio and receiver as well as a steering servo. The dated cost example uses a Spektrum SLT3/SR315 package, because the transmitter and receiver are sold together and their contents are documented. It is an illustrative completion choice, not a claim that Associated has factory-installed Spektrum electronics in this kit.",
+        "The manufacturer's recommended Reedy 2513MG servo is also a separate item. Confirm its mounting, horn interface, linkage geometry and permitted supply voltage during assembly. The example ESC’s6V BEC should be evaluated at that voltage; a servo rating at7.4V does not describe the torque available from a 6V supply. No improvised rewiring or increased BEC voltage is required to understand the shopping list.",
+        "Before any powered check, finish the mechanical assembly, secure the wiring and follow the actual radio and ESC setup procedures with the vehicle supported appropriately. Establish neutral, direction, braking and travel before driving. Choosing your own electronics is useful because you can choose the controls you want; it also makes those integration checks your responsibility rather than something the RTR factory has already performed."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "steering",
+      "nav": "Suspension and steering",
+      "heading": "Build the gray Factory Team branches one assembly at a time",
+      "paragraphs": [
+        "The manual begins with hardware identification and bag-specific steps. A tray for each open bag and a note of left/right assemblies will be more useful than rushing to produce a rolling truck. Look for supplementary sheets in the bags before assembly: the manufacturer explicitly notes that updates may be included there.",
+        "The Factory Team package adds gold aluminum chassis supports, caster blocks, steering spindles and suspension pieces. Follow the indicated orientation and fastener type at each interface rather than treating gold finish as proof that two parts are interchangeable. Our fastener-identification guide explains why a matching hex driver does not establish the correct thread, length or shoulder.",
+        "The oil-filled aluminum dampers and adjustable steel links provide a setting baseline to build accurately. The manual identifies different differential fluids by location; keep the correct fluid with its assembly and do not treat three sealed diffs as an instruction to fill all three identically. After assembly, check free suspension travel and consistent static settings before beginning a tuning experiment. The kit’s value is partly the knowledge gained by doing those jobs carefully."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "terrain",
+      "nav": "Terrain",
+      "heading": "Monster-truck terrain still needs a realistic size comparison",
+      "paragraphs": [
+        "The manufacturer lists a 507mm length,325mm width and 285mm wheelbase. Those absolute dimensions explain more about transport and driving space than 1/10 alone. Compare them with your actual route, storage shelf and carrying arrangement. Large tires create a monster-truck presentation, but they do not make an obstacle appropriate simply because the vehicle is described as off-road.",
+        "Independent suspension and oil-filled shocks are intended to manage uneven terrain, with a wheelie bar available to constrain the rearward pitching associated with acceleration. Adjust its position under the assembly instructions and begin with a route that offers a clear landing and recovery area. We have not established a jump height, a rollover threshold or a crash-survival claim for this kit.",
+        "The manufacturer mentions asphalt, lawn and dirt use. Grass height and density still change load, and tire contact on a grippy surface can make abrupt inputs demanding. Establish the completed car on manageable terrain before extending the route. Since the owner selects the electronics, thermal limits and battery protections come from those actual components, not from the generic promise of a powerful monster truck."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "body",
+      "nav": "Body and ownership",
+      "heading": "The clear-body project is a separate finishing stage",
+      "paragraphs": [
+        "Body finishing is a real part of this purchase. Plan the trimming, mounting and paint scheme before covering the shell in decals. The manual calls for polycarbonate-specific paint; ordinary paint chosen only by its color is not equivalent. Follow the body and paint instructions and let the finish complete its required curing time before using it.",
+        "The photographs show one manufacturer-finished livery, not a paint result you receive automatically. A builder can choose another scheme, but must still retain adequate access, clearance and correct mounting. Check that the finished body and any wires beneath it do not foul the suspension or moving drivetrain. A carefully painted body does not repair an incorrectly installed body mount.",
+        "Once running, the build record becomes the service record. Keep the electronics identities, selected pinion, differential setup and manual revisions together. When a symptom appears, that record is more informative than ordering a part because another MT10 owner fitted it. Gold aluminum construction is a material choice, not evidence that the finished truck cannot wear or suffer impact damage."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "cost",
+      "nav": "Startup costs",
+      "heading": "The priced equipment example reaches $840.93 before finishing items",
+      "paragraphs": [
+        "Manufacturer US references checked 14 December 2026 give $359.99 for 20524,$44.99 for the 907 motor,$68.99 for the 27018 ESC,$37.99 for the 27152 servo,$66.99 for the 755 4500mAh 3S hardcase battery,$191.99 for the 27203 balance charger and $69.99 for the SLT3/SR315 radio. That totals $840.93. This is a dated equipment subtotal, not an Amazon quote or a delivered ready-to-run price.",
+        "The battery and Reedy ESC share the documented T-plug connection, and the recommended motor’s3300 Kv falls below that ESC’s published 3500 Kv3S motor limit. The charger supports 3S LiPo balance charging. Confirm the actual battery retention, charging lead and balance connection against the supplied components before operation; the budget does not certify an arbitrary alternative battery or adapter.",
+        "Still add the selected 48P pinion, paint, CA glue and thread-locking material specified by the manual, necessary assembly fluids/tools, four transmitter AAs, appropriate charging containment and any required charging leads. Obtain current quotes rather than hiding those items in an invented final total. The manufacturer page also gives an expected late-January 2027 date: check the actual delivery position before committing to a build deadline."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "table": {
+        "caption": "Dated USD startup basis ·14 December 2026 · manufacturer references; additional items identified in text",
+        "columns": [
+          "Item",
+          "Basis / contents",
+          "USD reference"
+        ],
+        "rows": [
+          [
+            "20524 body-inclusive kit",
+            "Manufacturer vehicle reference",
+            "$359.99"
+          ],
+          [
+            "Reedy 907 motor +27018 ESC",
+            "3300 Kv sensorless /60A2–3S",
+            "$44.99 +$68.99"
+          ],
+          [
+            "Reedy 27152 servo",
+            "Recommended2513MG",
+            "$37.99"
+          ],
+          [
+            "Reedy 755 battery",
+            "4500mAh 3S35C T-plug hardcase",
+            "$66.99"
+          ],
+          [
+            "Reedy 27203 charger",
+            "1416-C2L balance charger",
+            "$191.99"
+          ],
+          [
+            "SPMSLT300 radio",
+            "SLT3 transmitter +SR315 receiver",
+            "$69.99"
+          ],
+          [
+            "Priced equipment subtotal",
+            "Before finishing items, AAs, leads, containment and delivered costs",
+            "$840.93"
+          ],
+          [
+            "Remaining required items",
+            "48P pinion, paint, specified consumables/fluids/tools and charging accessories",
+            "Quote for the selected build"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternatives",
+      "nav": "Complete alternatives",
+      "heading": "Compare the RTR and Classic for the work they remove or add",
+      "paragraphs": [
+        "The Rival MT10 V2 RTR is the direct complete-vehicle alternative when the goal is driving rather than assembly. Its included electronics and finished body change the purchase substantially. Compare the whole first-run basket and the exact supplied battery arrangement in its review rather than assuming the cheapest vehicle-only figure wins.",
+        "The20519 Classic is the other body-inclusive kit named in the shared manual. Its white, dyeable plastics and wheel presentation are a legitimate reason to compare it, but those pieces are not silently transferred to the gray Factory Team20524. Make the decision around the exact kit contents, finish you want and components you intend to keep.",
+        "The ARRMA Gorgon223S is another complete monster-truck direction if a simpler rear-drive RTR better matches the budget and use. It is not a direct mechanical substitute for this three-differential 4WD project. Read the separate review and decide whether you want the finished car, the particular hardware or the experience of assembling it. Those are different reasons to spend the money."
+      ],
+      "sourceIndexes": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": "verdict",
+      "nav": "Buy or skip",
+      "heading": "Choose the project deliberately, not because the kit price looks low",
+      "paragraphs": [
+        "I would choose 20524 for someone who enjoys building, wants the Factory Team hardware and has already priced the missing equipment. Assemble the documented baseline, finish the clear body, and establish the completed vehicle gently before chasing more voltage or setup changes. The factory-recommended electronics provide a useful research starting point, while the exact component manuals remain the operating authority.",
+        "I would choose the RTR if the main objective is a first drive soon after opening the box. I would also check the expected delivery date before buying tools for a promised gift or fixed event. The existence of an active product page and an archived exact affiliate identity is not proof that any particular seller can supply the kit immediately.",
+        "Our score rewards the documented build specification and component freedom while accounting for the substantial startup work. It does not judge the handling, speed, runtime or impact resistance of a truck we have not built. For the right builder, the kit offers a clear project; for an impatient driver, the missing pieces are the central drawback."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    }
+  ],
+  "specs": [
+    [
+      "Official item number",
+      "20524"
+    ],
+    [
+      "Archived distributor identity",
+      "ASC20524"
+    ],
+    [
+      "Completion level",
+      "Unassembled body-inclusive kit"
+    ],
+    [
+      "Body",
+      "Clear polycarbonate with decal sheet"
+    ],
+    [
+      "Motor / ESC / servo / radio",
+      "Not included"
+    ],
+    [
+      "Scale / drive",
+      "1/10 · shaft-driven 4WD"
+    ],
+    [
+      "Differentials",
+      "Three sealed gear units"
+    ],
+    [
+      "Driveshafts",
+      "Front/rear CVA; steel center shaft"
+    ],
+    [
+      "Chassis colors",
+      "Factory Team gray / gold aluminum"
+    ],
+    [
+      "Suspension",
+      "Four-wheel independent"
+    ],
+    [
+      "Shocks",
+      "Threaded aluminum, oil-filled"
+    ],
+    [
+      "Links",
+      "4mm adjustable steel turnbuckles"
+    ],
+    [
+      "Wheel hex",
+      "12mm"
+    ],
+    [
+      "Length / width",
+      "507 /325mm"
+    ],
+    [
+      "Wheelbase",
+      "285mm"
+    ],
+    [
+      "Listed weight",
+      "2800g; manufacturer configuration not defined"
+    ],
+    [
+      "Internal ratio",
+      "2.85:1"
+    ],
+    [
+      "Motor format required",
+      "540 size"
+    ],
+    [
+      "Motor pinion required",
+      "48P; selection depends on power system"
+    ],
+    [
+      "Battery requirement",
+      "2–3S LiPo subject to installed electronics and fit"
+    ],
+    [
+      "Wheelie bar",
+      "Adjustable"
+    ],
+    [
+      "Paint / glue / finishing",
+      "Separate purchases"
+    ],
+    [
+      "Expected-date notice",
+      "Late January 2027 on 14 December 2026 manufacturer page"
+    ],
+    [
+      "Speed / runtime",
+      "Not measured; depends on completed build"
+    ]
+  ],
+  "faqs": [
+    {
+      "question": "Does20524 include a body?",
+      "answer": "Yes, a clear body and decal sheet are included. The painted manufacturer example does not mean paint or installed electronics are supplied."
+    },
+    {
+      "question": "Is the motor included?",
+      "answer": "No. The kit needs its own 540-size motor, ESC, steering servo, radio system, battery, charger and 48P pinion, plus the specified finishing supplies."
+    },
+    {
+      "question": "Why does the manual mention white plastics?",
+      "answer": "The assembly book covers the 20519 Classic and 20524 Factory Team kits. Identify the correct gray Factory Team parts at each branch rather than transferring Classic features."
+    },
+    {
+      "question": "Is $840.93 the finished driving cost?",
+      "answer": "No. It is the dated priced equipment subtotal. Pinion, paint, required consumables/tools, AAs, charging leads/containment, tax and shipping must still be accounted for."
+    },
+    {
+      "question": "Does the review rate a completed test build?",
+      "answer": "No. The editorial score assesses documented hardware, assembly information, component choice and project cost. We have not built or physically tested this truck."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Associated Electrics ·20524 Factory Team kit",
+      "url": "https://60years.associatedelectrics.com/rival-mt10-factory-team-kit/",
+      "kind": "Manufacturer exact kit, body inclusion, recommended electronics, dimensions, USD reference and expected-date notice",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Associated Electrics · Classic/FT assembly manual",
+      "url": "https://img2.associatedelectrics.com/pdf/cars_and_trucks/RIVAL_MT10_Factory_Team/Kit/MT10_Classic_and_FT_Kit_Manual.pdf",
+      "kind": "Manufacturer shared manual; gray/white parts, required 48P pinion, fluids and clear-body finishing",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Big Squid RC · Tim Mohr,27 April 2026 kit announcement",
+      "url": "https://www.bigsquidrc.com/team-associated-rival-mt10-factory-team-and-classic-kits/",
+      "kind": "Independent launch coverage for 20524/20519; no measured comparison adopted",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Reedy ·907 540-SL4 motor",
+      "url": "https://60years.associatedelectrics.com/reedy-540-sl4-sensorless-brushless-motor/",
+      "kind": "Manufacturer 3300 Kv motor identity,3.5mm connectors and dated USD reference",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Reedy ·27018 SC600-BL2 ESC",
+      "url": "https://60years.associatedelectrics.com/reedy-sc600-bl2-sensorless-brushless-esc/",
+      "kind": "Manufacturer 2S/3S and motor limits, T-plug,6V BEC and USD reference",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Reedy ·27152 2513MG servo",
+      "url": "https://60years.associatedelectrics.com/reedy-2513mg-digital-metal-gear-servo/",
+      "kind": "Manufacturer recommended servo and USD reference; voltage-specific ratings kept separate",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Reedy ·755 WolfPack4500mAh 3S battery",
+      "url": "https://60years.associatedelectrics.com/wolfpack-lipo-4500mah-35c-11-1v/",
+      "kind": "Manufacturer recommended hardcase T-plug pack and USD reference",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Reedy ·27203 1416-C2L charger",
+      "url": "https://60years.associatedelectrics.com/reedy-1416-c2l-dual-ac-dc-competition-balance-charger/",
+      "kind": "Manufacturer 3S LiPo balance-charging capability and dated USD reference",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Spektrum ·SPMSLT300 SLT3/SR315 radio",
+      "url": "https://www.horizonhobby.com/product/slt3-3-channel-slt-transmitter-with-sr315-receiver/SPMSLT300.html",
+      "kind": "Manufacturer transmitter/receiver package, four-AA requirement and dated USD reference",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "RC Car King · fastener identification",
+      "url": "https://rccarking.com/guides/rc-screws-size-head-thread-shoulder/",
+      "kind": "General assembly reference; exact kit manual remains authoritative",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "RC Car King · Rival MT10 V2 full review",
+      "url": "https://rccarking.com/team-associated/rival-mt10-v2/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "RC Car King · Gorgon 223S 2WD Brushless full review",
+      "url": "https://rccarking.com/arrma/gorgon-223s-2wd/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Archived Amazon Creators API ·B0H1NM39T8",
+      "url": "https://www.amazon.com/dp/B0H1NM39T8?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+      "kind": "Historical exact package identity; no current price or availability claim",
+      "checked": "2026-10-12",
+      "affiliate": true
+    }
+  ],
+  "power": "Electric",
+  "headlineLines": [
+    "RIVAL MT10 FACTORY TEAM KIT",
+    "THE BUYING CASE."
+  ],
+  "reviewType": "Research-led specification review",
+  "handsOn": false,
+  "vehicleScope": "Complete RC car",
+  "updated": "2026-12-14",
+  "published": "2026-12-14",
+  "updatedAt": "2026-12-14T13:43:05.665Z",
+  "publishedAt": "2026-12-14T13:43:05.665Z",
+  "status": "published",
+  "author": {
+    "name": "The Garage Editor",
+    "role": "RC Car King editorial voice",
+    "note": "Original research-led buying analysis; no physical testing or ownership experience is claimed."
+  },
+  "seo": {
+    "title": "Team Associated Rival MT10 Factory Team Kit Review | RC Car King",
+    "description": "Review of 20524: body-inclusive Rival MT10 Factory Team kit, three differentials, gray/gold hardware, assembly choices and complete startup requirements."
+  },
+  "amazon": {
+    "asin": "B0H1NM39T8",
+    "marketplace": "www.amazon.com",
+    "variant": "20524 body-inclusive unassembled Factory Team kit",
+    "sku": "20524",
+    "apiSku": "ASC20524",
+    "identityNote": "ASC20524 is the distributor-prefixed manufacturer 20524 kit. Archived UPC784695205246 matches current exact manufacturer product page. Clear body included; electronics and paint separate.",
+    "detailPageUrl": "https://www.amazon.com/dp/B0H1NM39T8?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+    "provider": "Amazon Creators API",
+    "verifiedAt": "2026-10-12T23:05:33.572Z",
+    "partnerTag": "coffeedant03-20"
+  },
+  "gallery": [
+    {
+      "image": "reviews/rival-mt10-ft-20261214-detail.jpg",
+      "alt": "Official Associated front view of a finished 20524 example; the kit body is supplied clear.",
+      "caption": "Official Associated front view of a finished 20524 example; the kit body is supplied clear.",
+      "source": "https://cdn11.bigcommerce.com/s-jl18qwfl9e/images/stencil/original/products/9489/17740/IMG_7482_lg__11874.1777317425.jpg",
+      "creditName": "Team Associated / Associated Electrics",
+      "credit": {
+        "name": "Team Associated / Associated Electrics",
+        "url": "https://cdn11.bigcommerce.com/s-jl18qwfl9e/images/stencil/original/products/9489/17740/IMG_7482_lg__11874.1777317425.jpg"
+      }
+    },
+    {
+      "image": "reviews/rival-mt10-ft-20261214-context.png",
+      "alt": "Official Associated chassis example showing optional electronics and battery, which are not included in 20524.",
+      "caption": "Official Associated chassis example showing optional electronics and battery, which are not included in 20524.",
+      "source": "https://cdn11.bigcommerce.com/s-jl18qwfl9e/images/stencil/original/products/9489/17745/IMG_7456_lg__24396.1777317425.jpg",
+      "creditName": "Team Associated / Associated Electrics",
+      "credit": {
+        "name": "Team Associated / Associated Electrics",
+        "url": "https://cdn11.bigcommerce.com/s-jl18qwfl9e/images/stencil/original/products/9489/17745/IMG_7456_lg__24396.1777317425.jpg"
+      }
+    }
+  ],
+  "image": "reviews/rival-mt10-ft-20261214-front.png",
+  "imageCaption": "Official Associated completed 20524 example: paint and installed electronics shown are separate from the clear-body kit.",
+  "imageAlt": "Official Associated completed 20524 example: paint and installed electronics shown are separate from the clear-body kit.",
+  "imageCredit": {
+    "name": "Team Associated / Associated Electrics",
+    "url": "https://cdn11.bigcommerce.com/s-jl18qwfl9e/images/stencil/original/products/9489/17739/20524.ps_lg__49482.1777317425.jpg",
+    "kind": "Official manufacturer photography"
+  },
+  "evidenceNote": "Current exact manufacturer documents establish the package and operating limits. Independent coverage is attributed with generation and testing limits stated. The affiliate identity is reused from the dated archived complete-product record; no new catalog verification, retail price or stock check is claimed. Manufacturer media are credited; completed kit examples may show separately purchased paint/electronics. Editorial ratings assess documented equipment and buyer fit, with no physical measurements, ownership or crash tests.",
+  "revisionNote": "First published 14 December 2026 with current manufacturer research and a transparently historical exact-product affiliate identity. No backdating or catch-up quota."
+}

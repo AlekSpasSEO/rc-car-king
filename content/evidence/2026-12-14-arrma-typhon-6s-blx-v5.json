@@ -1,0 +1,147 @@
+{
+  "vehicle": {
+    "brand": "ARRMA",
+    "model": "Typhon 6S BLX V5",
+    "sku": "ARA8606V5",
+    "variant": "Black/red complete ARA8606V5 RTR"
+  },
+  "checked": "2026-12-14",
+  "publishedAt": "2026-12-14T13:43:05.665Z",
+  "baselineCommit": "da3fd0ceda01e0f2563c475f1c77c7bf2d289ea4",
+  "baselineProductionDeployment": "8dd2c76c-e7c1-43ce-8994-0191084129fc",
+  "quotaBefore": 0,
+  "coreProseWords": 1886,
+  "archivedIdentity": {
+    "provider": "Amazon Creators API",
+    "checkedAt": "2026-10-12T23:04:57.672Z",
+    "asin": "B08N5NN58Q",
+    "title": "ARRMA RC Car 1/8 Typhon 6S V5 4WD BLX Buggy with Spektrum Firma RTR (Ready-to-Run), Black and Red, ARA8606V5",
+    "brand": "ARRMA",
+    "partNumber": "ARA8606V5",
+    "model": "ARA8606V5",
+    "marketplace": "www.amazon.com",
+    "detailPageUrl": "https://www.amazon.com/dp/B08N5NN58Q?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+    "mapping": "Archived exact PartNumber and modelARA8606V5 match the manufacturer complete V5 vehicle. No fresh catalog or offer claim."
+  },
+  "manuals": [
+    {
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw765272c6/Manuals/ARRMA-6SV5-Manual-MULTI.pdf",
+      "sha256": "e0e845156868a606318122b0671b42928afb3046096967a98eb2813eacfe1d09"
+    }
+  ],
+  "media": [
+    {
+      "file": "public/assets/reviews/typhon-v5-20261214-front.jpg",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw09ca1eb0/Images/ARA/ARA8606V5_A00_UIRS6W20.jpg",
+      "bytes": 278819,
+      "sha256": "a59f27d42eb6daffa597c5d95d2ee456801aec97b02896ce2976d12ad26cc8a9"
+    },
+    {
+      "file": "public/assets/reviews/typhon-v5-20261214-detail.jpg",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw898055c3/Images/ARA/ARA8606V5_A93_UIRS6W20.jpg",
+      "bytes": 132447,
+      "sha256": "f0d0abc3c1cdf115be19a1e1c299184d1899c9a8497631b29508c7f0759d8fda"
+    },
+    {
+      "file": "public/assets/reviews/typhon-v5-20261214-context.jpg",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw2ccbb188/Images/ARA/ARA8606V5_A04_UIRS6W20.jpg",
+      "bytes": 714304,
+      "sha256": "ca78d4797acfb1055b2460d8e1ef5d4bd065f66a8a902873eb9240fac5b79a6e"
+    }
+  ],
+  "sources": [
+    {
+      "name": "ARRMA /Horizon Hobby · current ARA8606V5",
+      "url": "https://www.horizonhobby.com/product/arrma-1-8-typhon-6s-4x4-rtr-brushless-buggy-black/ARA8606V5.html",
+      "kind": "Manufacturer exact V5 package, softpack restriction, specs, media and dated USD references",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "ARRMA ·6S V5 multilingual manual",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw765272c6/Manuals/ARRMA-6SV5-Manual-MULTI.pdf",
+      "kind": "Manufacturer exact-generation battery diagrams,35C5000mAh minimum, controls and Typhon-specific service entries",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Big Squid RC · Tim Mohr,5 November 2020 V5 line-up",
+      "url": "https://www.bigsquidrc.com/arrma-announces-updated-2020-6s-blx-line-up/",
+      "kind": "Independent launch context identifying the Typhon V5 and Spektrum update; no physical results transferred",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Spektrum ·SPMX56S50 single 6S softpack",
+      "url": "https://www.horizonhobby.com/product/22.2v-5000mah-6s-50c-smart-g2-lipo-battery-ic5/SPMX56S50.html",
+      "kind": "Manufacturer 5000mAh50C G2 IC5 soft-case identity and dated USD reference",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Spektrum ·SPMXC2020 S1200 G2 charger",
+      "url": "https://www.horizonhobby.com/product/s1200-g2-ac-1x200w-smart-charger/SPMXC2020.html",
+      "kind": "Manufacturer G2/6S support, AC input, IC5 output and dated USD reference",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "RC Car King · differential explanation",
+      "url": "https://rccarking.com/guides/rc-car-differentials-open-locked-center/",
+      "kind": "General drivetrain reference, distinct from model-specific service instructions",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "RC Car King · TLR Tuned Typhon 6S RTR full review",
+      "url": "https://rccarking.com/arrma/tlr-tuned-typhon-6s-rtr/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "RC Car King · Typhon 223S DSC 4X4 full review",
+      "url": "https://rccarking.com/arrma/typhon-223s/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Archived Amazon Creators API ·B08N5NN58Q",
+      "url": "https://www.amazon.com/dp/B08N5NN58Q?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+      "kind": "Historical exact package identity; no current price or availability claim",
+      "checked": "2026-10-12",
+      "affiliate": true
+    }
+  ],
+  "findings": [
+    "Current correct canonical product route resolved; obsolete slug redirects to homepage and is not used.",
+    "Generic V5 manual35C5000mAh minimum distinct from newer30C manuals.",
+    "Single6S softpack restriction verified; manufacturer-listed SPMX56S50 G2 softpack priced.",
+    "Standard6061 chassis and KATAR tires not confused with TLR7075/EXABYTE package."
+  ],
+  "validation": {
+    "productionBuild": "passed",
+    "productionCheck": "passed",
+    "previewBuild": "passed",
+    "previewCheck": "passed",
+    "counts": {
+      "publishedReviews": 111,
+      "articles": 31,
+      "contentRecords": 112,
+      "pages": 159,
+      "sitemapUrls": 158
+    },
+    "desktopMobile": {
+      "status": "passed",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 1100
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "report": "All three reviews: six quick specs, five score categories, five FAQs, three loaded official photographs and exact sponsored/nofollow affiliate links. No horizontal page overflow. Cost tables remain focusable and scrollable on mobile.",
+      "browserChecks": 6,
+      "tableChecks": 6,
+      "scrollChecks": 3,
+      "visualInspection": "Product boxes, overview, fit, rating reasoning, cost tables, specifications and FAQs inspected; completed MT10 manufacturer examples explicitly labeled."
+    },
+    "deployment": "Publication requires matching successful production commit and check:live -- --date 2026-12-14 for production and GitHub preview."
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "vehicle": {
+    "brand": "Team Associated",
+    "model": "Rival MT10 Factory Team Kit",
+    "sku": "20524",
+    "variant": "20524 body-inclusive unassembled Factory Team kit"
+  },
+  "checked": "2026-12-14",
+  "publishedAt": "2026-12-14T13:43:05.665Z",
+  "baselineCommit": "da3fd0ceda01e0f2563c475f1c77c7bf2d289ea4",
+  "baselineProductionDeployment": "8dd2c76c-e7c1-43ce-8994-0191084129fc",
+  "quotaBefore": 0,
+  "coreProseWords": 1797,
+  "archivedIdentity": {
+    "provider": "Amazon Creators API",
+    "checkedAt": "2026-10-12T23:05:33.572Z",
+    "asin": "B0H1NM39T8",
+    "title": "Team Associated 20524 Rival MT10 Monster Truck Factory Team Kit 1/10 Scale 4WD Off-Road RC - Requires Assembly",
+    "brand": "Team Associated",
+    "partNumber": "ASC20524",
+    "model": "ASC20524",
+    "marketplace": "www.amazon.com",
+    "detailPageUrl": "https://www.amazon.com/dp/B0H1NM39T8?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+    "mapping": "ASC20524 is the distributor-prefixed manufacturer20524 kit. Archived UPC784695205246 matches current exact manufacturer product page. Clear body included; electronics and paint separate."
+  },
+  "manuals": [
+    {
+      "url": "https://img2.associatedelectrics.com/pdf/cars_and_trucks/RIVAL_MT10_Factory_Team/Kit/MT10_Classic_and_FT_Kit_Manual.pdf",
+      "sha256": "bfb4f79e1b6d80da8de1837956a26fa0890dcbec0cffd70b5edb7ce4cba539c1"
+    }
+  ],
+  "media": [
+    {
+      "file": "public/assets/reviews/rival-mt10-ft-20261214-front.png",
+      "url": "https://cdn11.bigcommerce.com/s-jl18qwfl9e/images/stencil/original/products/9489/17739/20524.ps_lg__49482.1777317425.jpg",
+      "bytes": 982550,
+      "sha256": "3e2103f36e4286ee7b2e1f6831706ae62f02ffc2f4ab5fc5d561544aa71f98a8",
+      "encodingNote": "Manufacturer URL returned WebP under jpg suffix; lossless PNG conversion verified pixel-identical for static generator metadata."
+    },
+    {
+      "file": "public/assets/reviews/rival-mt10-ft-20261214-detail.jpg",
+      "url": "https://cdn11.bigcommerce.com/s-jl18qwfl9e/images/stencil/original/products/9489/17740/IMG_7482_lg__11874.1777317425.jpg",
+      "bytes": 82732,
+      "sha256": "83ee86d6045303a07c1ab5f443c3ae9c6373884f44d7b5bde5f9b193408d4cd4"
+    },
+    {
+      "file": "public/assets/reviews/rival-mt10-ft-20261214-context.png",
+      "url": "https://cdn11.bigcommerce.com/s-jl18qwfl9e/images/stencil/original/products/9489/17745/IMG_7456_lg__24396.1777317425.jpg",
+      "bytes": 1308199,
+      "sha256": "c0b47561ddd2269cc964dd9d08dbd07a6d14bb5c1377626a6af79332b9a8ca54",
+      "encodingNote": "Manufacturer URL returned WebP under jpg suffix; lossless PNG conversion verified pixel-identical for static generator metadata."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Associated Electrics ·20524 Factory Team kit",
+      "url": "https://60years.associatedelectrics.com/rival-mt10-factory-team-kit/",
+      "kind": "Manufacturer exact kit, body inclusion, recommended electronics, dimensions, USD reference and expected-date notice",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Associated Electrics · Classic/FT assembly manual",
+      "url": "https://img2.associatedelectrics.com/pdf/cars_and_trucks/RIVAL_MT10_Factory_Team/Kit/MT10_Classic_and_FT_Kit_Manual.pdf",
+      "kind": "Manufacturer shared manual; gray/white parts, required 48P pinion, fluids and clear-body finishing",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Big Squid RC · Tim Mohr,27 April 2026 kit announcement",
+      "url": "https://www.bigsquidrc.com/team-associated-rival-mt10-factory-team-and-classic-kits/",
+      "kind": "Independent launch coverage for 20524/20519; no measured comparison adopted",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Reedy ·907 540-SL4 motor",
+      "url": "https://60years.associatedelectrics.com/reedy-540-sl4-sensorless-brushless-motor/",
+      "kind": "Manufacturer 3300 Kv motor identity,3.5mm connectors and dated USD reference",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Reedy ·27018 SC600-BL2 ESC",
+      "url": "https://60years.associatedelectrics.com/reedy-sc600-bl2-sensorless-brushless-esc/",
+      "kind": "Manufacturer 2S/3S and motor limits, T-plug,6V BEC and USD reference",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Reedy ·27152 2513MG servo",
+      "url": "https://60years.associatedelectrics.com/reedy-2513mg-digital-metal-gear-servo/",
+      "kind": "Manufacturer recommended servo and USD reference; voltage-specific ratings kept separate",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Reedy ·755 WolfPack4500mAh 3S battery",
+      "url": "https://60years.associatedelectrics.com/wolfpack-lipo-4500mah-35c-11-1v/",
+      "kind": "Manufacturer recommended hardcase T-plug pack and USD reference",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Reedy ·27203 1416-C2L charger",
+      "url": "https://60years.associatedelectrics.com/reedy-1416-c2l-dual-ac-dc-competition-balance-charger/",
+      "kind": "Manufacturer 3S LiPo balance-charging capability and dated USD reference",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Spektrum ·SPMSLT300 SLT3/SR315 radio",
+      "url": "https://www.horizonhobby.com/product/slt3-3-channel-slt-transmitter-with-sr315-receiver/SPMSLT300.html",
+      "kind": "Manufacturer transmitter/receiver package, four-AA requirement and dated USD reference",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "RC Car King · fastener identification",
+      "url": "https://rccarking.com/guides/rc-screws-size-head-thread-shoulder/",
+      "kind": "General assembly reference; exact kit manual remains authoritative",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "RC Car King · Rival MT10 V2 full review",
+      "url": "https://rccarking.com/team-associated/rival-mt10-v2/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "RC Car King · Gorgon 223S 2WD Brushless full review",
+      "url": "https://rccarking.com/arrma/gorgon-223s-2wd/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Archived Amazon Creators API ·B0H1NM39T8",
+      "url": "https://www.amazon.com/dp/B0H1NM39T8?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+      "kind": "Historical exact package identity; no current price or availability claim",
+      "checked": "2026-10-12",
+      "affiliate": true
+    }
+  ],
+  "findings": [
+    "Clear body/decal sheet confirmed in exact20524 product and shared manual.",
+    "ASC20524 prefix mapped with exact title and UPC784695205246. Manufacturer press-release UPC differs; product page and archive used.",
+    "Shared manual white Classic features not assigned to gray Factory Team.",
+    "Manufacturer expected date lateJanuary2027 disclosed; price not stock guarantee.",
+    "Motor9073300Kv below ESC270183S3500Kv limit; battery755T-plug matches ESC; charger3S supported. Pinion/finishing/leads require final selected-build quote."
+  ],
+  "validation": {
+    "productionBuild": "passed",
+    "productionCheck": "passed",
+    "previewBuild": "passed",
+    "previewCheck": "passed",
+    "counts": {
+      "publishedReviews": 111,
+      "articles": 31,
+      "contentRecords": 112,
+      "pages": 159,
+      "sitemapUrls": 158
+    },
+    "desktopMobile": {
+      "status": "passed",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 1100
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "report": "All three reviews: six quick specs, five score categories, five FAQs, three loaded official photographs and exact sponsored/nofollow affiliate links. No horizontal page overflow. Cost tables remain focusable and scrollable on mobile.",
+      "browserChecks": 6,
+      "tableChecks": 6,
+      "scrollChecks": 3,
+      "visualInspection": "Product boxes, overview, fit, rating reasoning, cost tables, specifications and FAQs inspected; completed MT10 manufacturer examples explicitly labeled."
+    },
+    "deployment": "Publication requires matching successful production commit and check:live -- --date 2026-12-14 for production and GitHub preview."
+  }
+}

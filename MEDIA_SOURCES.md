@@ -198,3 +198,16 @@ The [dated media manifest](content/evidence/2026-12-04-review-media.json) credit
 - public/assets/reviews/trx4-blazer79-20261210-front.jpg — Traxxas official product-page media, checked 10 December 2026. Source: https://traxxas.com/media/catalog/product/B/l/Blazer-studio-3qtr-black_54127466.jpg
 - public/assets/reviews/trx4-blazer79-20261210-side.jpg — Traxxas official product-page media, checked 10 December 2026. Source: https://traxxas.com/media/catalog/product/B/l/Blazer-studio-side-black_54127468.jpg
 - public/assets/reviews/trx4-blazer79-20261210-action.jpg — Traxxas official product-page media, checked 10 December 2026. Source: https://traxxas.com/media/catalog/product/8/2/82276-4-Blazer-Action-Black-E-6485_54127470.jpg
+
+
+## 14 December 2026 review batch
+
+- public/assets/reviews/slash-modified-20261214-front.jpg — Traxxas official product photography/illustration, checked14December2026. Source: https://traxxas.com/media/catalog/product/1/0/104354-74-Slash-Modified-3qtr-Front-2026-RED_79500302.jpg
+- public/assets/reviews/slash-modified-20261214-detail.jpg — Traxxas official product photography/illustration, checked14December2026. Source: https://traxxas.com/media/catalog/product/1/0/104354-74-Slash-Modified-Side-R-L-2026-RED_79500292.jpg
+- public/assets/reviews/slash-modified-20261214-context.jpg — Traxxas official product photography/illustration, checked14December2026. Source: https://traxxas.com/media/catalog/product/1/0/104354-74-Slash-Modified-Frontview-2026-RED_79500282.jpg
+- public/assets/reviews/rival-mt10-ft-20261214-front.png — Team Associated / Associated Electrics official product photography/illustration, checked14December2026. Source: https://cdn11.bigcommerce.com/s-jl18qwfl9e/images/stencil/original/products/9489/17739/20524.ps_lg__49482.1777317425.jpg
+- public/assets/reviews/rival-mt10-ft-20261214-detail.jpg — Team Associated / Associated Electrics official product photography/illustration, checked14December2026. Source: https://cdn11.bigcommerce.com/s-jl18qwfl9e/images/stencil/original/products/9489/17740/IMG_7482_lg__11874.1777317425.jpg
+- public/assets/reviews/rival-mt10-ft-20261214-context.png — Team Associated / Associated Electrics official product photography/illustration, checked14December2026. Source: https://cdn11.bigcommerce.com/s-jl18qwfl9e/images/stencil/original/products/9489/17745/IMG_7456_lg__24396.1777317425.jpg
+- public/assets/reviews/typhon-v5-20261214-front.jpg — ARRMA / Horizon Hobby official product photography/illustration, checked14December2026. Source: https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw09ca1eb0/Images/ARA/ARA8606V5_A00_UIRS6W20.jpg
+- public/assets/reviews/typhon-v5-20261214-detail.jpg — ARRMA / Horizon Hobby official product photography/illustration, checked14December2026. Source: https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw898055c3/Images/ARA/ARA8606V5_A93_UIRS6W20.jpg
+- public/assets/reviews/typhon-v5-20261214-context.jpg — ARRMA / Horizon Hobby official product photography/illustration, checked14December2026. Source: https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw2ccbb188/Images/ARA/ARA8606V5_A04_UIRS6W20.jpg

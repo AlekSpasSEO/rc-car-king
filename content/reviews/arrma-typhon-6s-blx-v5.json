@@ -1,0 +1,533 @@
+{
+  "brand": "ARRMA",
+  "brandSlug": "arrma",
+  "model": "Typhon 6S BLX V5",
+  "modelSlug": "typhon-6s-blx-v5",
+  "sku": "ARA8606V5",
+  "type": "Buggy",
+  "use": "Bashing",
+  "terrain": [
+    "Off-road",
+    "On-road"
+  ],
+  "motor": "Brushless",
+  "drive": "4WD",
+  "scale": "1/8",
+  "format": "Ready-to-run",
+  "skill": "Experienced electric-RC driver wanting a low 1/8 bashing buggy",
+  "title": "ARRMA Typhon 6S BLX V5 review: the low buggy still needs a big running plan",
+  "dek": "ARA8606V5 combines a 6061-T6 aluminum chassis, three gear differentials and a Firma 2050 Kv/150A system. Choose it for the full-size buggy format, with battery arrangement, space and charging equipment settled first.",
+  "price": {
+    "amount": 579.99,
+    "currency": "USD",
+    "basis": "Horizon Hobby US manufacturer reference for complete ARA8606V5; drive battery, charger and transmitter AAs separate",
+    "source": "https://www.horizonhobby.com/product/arrma-1-8-typhon-6s-4x4-rtr-brushless-buggy-black/ARA8606V5.html",
+    "checked": "2026-12-14"
+  },
+  "purchaseNote": "Exact reviewed vehicle: black/red ARA8606V5 complete RTR. The archived Amazon identity is reused without a new stock or price check. Single-pack 6S use is specified as softpack only by the manufacturer.",
+  "overview": "The V5 Typhon is the standard black/red 6S bashing buggy, not the TLR Tuned RTR or a 223S. A 3mm 6061-T6 chassis, three gear differentials, independent suspension, KATAR tires and factory Spektrum electronics define it. I would buy it for a suitable open driving area and its serviceable large-buggy layout, rather than treat 6S as the first target a new driver must reach.",
+  "verdict": "A clear large-buggy choice if you budget the whole operating package",
+  "verdictText": "Buy the V5 for its documented aluminum-chassis bashing format and installed 2050 Kv system. Compare the TLR Tuned hardware before planning expensive conversions. Skip it for cramped shared spaces, deep vegetation or a vehicle-only budget that leaves no compatible charging plan.",
+  "pros": [
+    "Firma 4074 2050 Kv motor and 150A Smart ESC installed",
+    "6061-T6 aluminum chassis with steel driveline and three gear differentials",
+    "Four-bolt center-differential removal and sliding motor mount",
+    "SLT3 throttle limiting and a separate dual-protocol SR315 receiver"
+  ],
+  "cons": [
+    "Drive batteries, charger and four transmitter AAs are separate",
+    "Manufacturer specifies softpack for a single 6S arrangement",
+    "No stabilization gyro or sensored motor supplied",
+    "Low buggy clearance and substantial power require appropriate terrain and space"
+  ],
+  "bestFor": [
+    "Experienced drivers choosing a full-size independent-suspension buggy",
+    "Owners who value accessible differential and motor service",
+    "Buyers comparing the standard V5 with the TLR Tuned complete package"
+  ],
+  "avoidIf": [
+    "Your venue is a narrow shared driveway or deep grass",
+    "You expect 223S electronics or a small GROM package",
+    "You want to buy the car before working out its battery arrangement"
+  ],
+  "quickSpecs": [
+    [
+      "Exact RTR",
+      "ARA8606V5 · black/red"
+    ],
+    [
+      "Motor / ESC",
+      "4074 2050 Kv · Firma 150A"
+    ],
+    [
+      "Chassis",
+      "3mm 6061-T6 aluminum"
+    ],
+    [
+      "Drive",
+      "4WD · three gear diffs"
+    ],
+    [
+      "Radio / receiver",
+      "SLT3 /SR315"
+    ],
+    [
+      "Size",
+      "510×310×190mm ·328mm wheelbase"
+    ]
+  ],
+  "rating": {
+    "audience": "Experienced electric-RC driver wanting a low 1/8 bashing buggy",
+    "disclosure": "Research-led editorial buying assessment. Five equally weighted category scores determine the overall rating. No speed, handling, runtime, impact resistance or long-term reliability was measured.",
+    "dimensions": [
+      {
+        "label": "Bashing hardware",
+        "score": 8.5,
+        "reason": "The aluminum chassis, steel driveline and three gear differentials form a defined full-size buggy package."
+      },
+      {
+        "label": "Installed power system",
+        "score": 8,
+        "reason": "The2050 Kv/150A combination is clearly documented for 4S/6S, with battery restrictions that deserve attention."
+      },
+      {
+        "label": "Controls",
+        "score": 7.5,
+        "reason": "SLT3 gives throttle limits and receiver upgrade options without including stabilization or an advanced radio."
+      },
+      {
+        "label": "Service layout",
+        "score": 8.5,
+        "reason": "The sliding motor mount, four-bolt center differential and model-specific exploded views aid ownership."
+      },
+      {
+        "label": "Complete-basket value",
+        "score": 7.5,
+        "reason": "The $909.97 manufacturer-listed 6S equipment subtotal precedes AAs and containment, so actual venue and use must justify it."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "overview",
+      "nav": "The buying case",
+      "heading": "The V5 is a full-size bashing buggy with its own identity",
+      "paragraphs": [
+        "The Typhon name now covers several very different buying propositions. ARA8606V5 is the black/red aluminum-chassis 6S BLX RTR, using factory Spektrum electronics and a conventional low 1/8 buggy layout. It is not the 223S composite-chassis car, a compact GROM or the TLR Tuned model. Those distinctions change the budget, batteries, service assemblies and driving space you should plan around.",
+        "The V5’s appeal is straightforward: substantial installed power, independent suspension, three gear differentials and a defined service layout, without buying a roller and selecting all the electronics. That suits an owner who already understands electric RC and wants a large buggy for appropriate bashing terrain. A buyer interested mainly in a small practice course should establish whether the vehicle’s physical size and power package solve the right problem.",
+        "Big Squid RC’s November 2020 launch coverage explicitly included the V5 Typhon in ARRMA’s updated 6S range, identifying the SLT3 radio and Firma power-system update. That establishes the generation context. It is not evidence that we have driven this example or measured the performance of another Typhon under the V5 name."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "package",
+      "nav": "Exact package",
+      "heading": "Factory installed electronics, separately purchased energy",
+      "paragraphs": [
+        "The official inventory includes the Firma 4074 2050 Kv motor, Firma 150A Smart ESC, S652 metal-geared steering servo, SR315 receiver and SLT3 transmitter. The body is finished and the wheels and tires are supplied as part of the vehicle. A reader comparing an RTR with a bare chassis should credit those installed items rather than look only at the chassis material.",
+        "Four AA transmitter batteries, drive batteries and a compatible charger are separate. The manufacturer’s photograph marked Needed to Complete shows two drive packs as one option. The exact manual also illustrates single-pack 4S/6S use with a bridge connector, so that image should not be read as a universal requirement to buy two batteries. Establish the intended arrangement before ordering charging equipment.",
+        "The retained Amazon record matches ARA8606V5 and the black/red complete vehicle. We do not infer that a current seller has fresh stock, an unchanged box or a particular production date from that historical match. For an older-generation model, inspect the delivered identity, contents and applicable instructions as carefully as the purchase price."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "drivetrain",
+      "nav": "Motor and driveline",
+      "heading": "The2050 Kv system, three differentials and the battery arrangement",
+      "paragraphs": [
+        "The vehicle uses a sensorless 2050 Kv motor with a 150A Smart controller. The exact 6S V5 manual specifies 4S or6S operation and a 5000mAh35C minimum battery requirement, with 5000mAh100C recommended. Those values belong to this documentation; they should not be replaced by the 30C figure from another ARRMA manual or by the limit of a separately sold controller.",
+        "The manual’s required-equipment diagram supports one 4S or6S pack or matched pairs of 2S or3S packs. The product page specifically restricts the single 6S choice to a soft pack. Follow the supplied bridge and wiring arrangement for one-pack use, secure the battery correctly and keep leads clear. A large hardcase 6S pack should not be ordered merely because its connector matches.",
+        "The advertised maximum-speed figure depends on setup and conditions. It is not our measured stock-gearing speed. Motor Kv is also not vehicle speed: gearing, tire diameter, load and voltage remain part of the system. Treat higher voltage and speed gearing as decisions for an appropriate venue and operating plan, rather than a required graduation exercise after the first pack.",
+        "The standard V5 chassis is a 3mm 6061-T6 aluminum plate, supported by composite side pods and front/rear braces. Its material specification differs from the 7075-T6 TLR Tuned package. That is a useful comparison of included hardware, not a laboratory ranking of how the two cars will survive a particular landing. We have no impact-test data behind this review.",
+        "Steel driveshafts and metal gearbox internals connect front, center and rear gear differentials. The center unit permits front and rear drivetrain speeds to differ. It is not a fixed torque split or a locker, and seeing different wheel speeds does not by itself prove a fault. Use the differential guide for the mechanism, then the exact V5 instructions when working on this vehicle.",
+        "The product page lists a 16T pinion,50T spur and Mod1 gears. Keep gear identity, pitch and the final-drive calculation separate. Before changing the motor mount or gearing, record what is actually installed and why a change is needed. A factory speed-related accessory, if present, does not establish that it is appropriate for long grass, repeated low-speed loading or every battery configuration."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "controls",
+      "nav": "Controls",
+      "heading": "SLT3 provides a useful restraint without a gyro",
+      "paragraphs": [
+        "The SLT3 transmitter has 50%,75% and full throttle limits. The lower limit is useful while an owner learns the vehicle and available stopping space, although it does not impose a guaranteed road speed or make a crowded route appropriate. Establish a clear area and control response before increasing the available throttle.",
+        "The separate SR315 receiver supports SLT and DSMR protocols, giving a documented transmitter upgrade path. That is different from saying an advanced transmitter is included. Likewise, the Smart ESC contains compatible technology, but the supplied radio does not automatically display every telemetry value discussed in promotional copy. A stability-control gyro is not included in this package.",
+        "The ESC can be programmed for several response and braking characteristics. Leave those settings at the documented baseline until you have a repeatable reason to change one. The exact V5 troubleshooting table distinguishes low-voltage and thermal shutdown indications; protection should prompt a check of charge, load or temperature, not a bypass. Diagnose a warning before asking the car for another loaded run."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "steering",
+      "nav": "Suspension and steering",
+      "heading": "Steering and dampers deserve a consistent baseline",
+      "paragraphs": [
+        "The S652 metal-geared digital servo works through an aluminum servo-saver arrangement and front pivot-ball suspension. Set steering travel under the exact instructions and inspect free movement before increasing travel to overcome a bind. A stronger servo specification is not a reason to leave a tire wedged against an obstacle.",
+        "The standard V5 dampers use aluminum bodies, caps and protectors on black aluminum towers. Check consistent loaded ride height and unimpeded travel before changing the springs or fluids. TLR Tuned shock hardware and hanger inserts belong to another package; they should not be assumed present because both cars carry Typhon branding.",
+        "Record an actual steering or suspension symptom before shopping for upgrades. A loose wheel interface, damaged rod end or inconsistent tire condition can create a problem that an electronics change will not solve. The front pivot-ball layout and the model-specific drawing are the useful starting points for service."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "terrain",
+      "nav": "Terrain",
+      "heading": "The low chassis and KATAR tires set the terrain question",
+      "paragraphs": [
+        "dBoots KATAR tires,17mm wheel hexes and low-drag buggy wheels give the V5 a recognizable full-size buggy stance. ARRMA describes multi-surface use, but a tire that can run on several surfaces will not necessarily be ideal for every prepared track or loose field. Check the local surface and the actual tire condition before buying extra wheel sets.",
+        "The listed 510mm length and 310mm width make this substantially different from a miniature buggy. Plan transport, an unobstructed driving area and a way to recover the car safely. Tall grass and large loose stones can impose loads or catch points that a taller monster truck might meet differently. A broad off-road label does not remove the need to examine actual ground clearance and vegetation.",
+        "If you intend to visit a track, confirm that the exact vehicle, battery arrangement and tires are allowed. The V5 is marketed as a bashing buggy; a race organizer’s decision is separate from its 1/8 label. For general driving, a consistent route and modest early inputs will teach you more about the car than an immediate attempt to reproduce a dramatic promotional jump."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "body",
+      "nav": "Body and ownership",
+      "heading": "Service access is a real part of the ownership case",
+      "paragraphs": [
+        "ARRMA specifies a sliding motor mount and center-differential access through four bolts. Those details matter when you need to inspect or maintain a complete drivetrain rather than replace the whole car. The supplied exploded drawing identifies the V5 assemblies; use it to establish the actual part and fastening sequence before assuming a later Typhon component is a direct replacement.",
+        "The oil-filled shocks have aluminum bodies and adjustable spring collars. Establish the loaded ride height and free suspension movement before changing oil or adding preload. The manual includes model-specific fluid and assembly information within a shared 6S book, so follow the Typhon entries instead of copying a Kraton or Mojave value from the same page.",
+        "The black/red body and wing are finished items, not an unpainted kit task. Keep their mounts and supports in good condition and check clearance when securing the shell over the battery. After permitted wet use, the extra drying and bearing/driveline care in the manual remain necessary. Water-resistant electronics do not establish that the transmitter or entire vehicle can be submerged."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": "cost",
+      "nav": "Startup costs",
+      "heading": "The manufacturer-listed 6S example totals $909.97 before AAs and a bag",
+      "paragraphs": [
+        "On 14 December 2026, the US manufacturer page shows $579.99 for ARA8606V5, a $149.99 SPMX56S50 single 6S 5000mAh 50C Smart G2 soft pack, and a $179.99 SPMXC2020 S1200 G2 AC charger. The dated equipment subtotal is $909.97. These references do not assert an Amazon price, current seller stock or delivered checkout total.",
+        "The softpack example follows the product page’s single 6S restriction, meets the manual’s5000mAh35C minimum and uses the documented IC5 connection. The named G2 charger supports the battery technology. Confirm retention and lead clearance on the actual car and follow the battery/charger instructions for setup. No charge-rate value is improvised from an inconsistent catalog field.",
+        "Add four transmitter AAs, the manual’s LiPo charging bag, tax, shipping and any venue needs at current local quotes. A4S plan may be the better driving choice for an owner’s available area; price its exact fitting pack separately rather than assuming the 6S shopping example is a beginner recommendation. Existing batteries and chargers only reduce the bill when the full compatibility check passes."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "table": {
+        "caption": "Dated USD startup basis ·14 December 2026 · manufacturer references; additional items identified in text",
+        "columns": [
+          "Item",
+          "Basis / contents",
+          "USD reference"
+        ],
+        "rows": [
+          [
+            "ARA8606V5 complete RTR",
+            "Batteries and charger separate",
+            "$579.99"
+          ],
+          [
+            "SPMX56S50",
+            "5000mAh6S50C G2 IC5 softpack",
+            "$149.99"
+          ],
+          [
+            "SPMXC2020 S1200 G2",
+            "AC Smart G2 charger",
+            "$179.99"
+          ],
+          [
+            "Priced6S equipment subtotal",
+            "Before four AAs, charging bag, tax/shipping and venue costs",
+            "$909.97"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternatives",
+      "nav": "Complete alternatives",
+      "heading": "Compare the TLR Tuned package before planning a conversion",
+      "paragraphs": [
+        "The TLR Tuned Typhon RTR ARA8406 is the obvious complete alternative when adjustable suspension hangers,7075 hardware and a track-oriented setup path are important. Our full review explains that package. Compare the additions you actually want before buying the V5 and assembling an expensive list of changes. The motor names alone do not describe the difference between the complete cars.",
+        "The Typhon223S is another complete comparison for someone who wants the buggy idea with a different chassis, electronics and battery proposition. It should not be described as this V5 with a smaller pack. Read the exact review and check the required equipment, then decide which car fits the available space and ownership budget.",
+        "A GROM makes sense only if the smaller format is itself the answer. It cannot reproduce the physical ride-over ability or service scale of a full-size buggy simply by carrying the same name. Choose the chassis format and intended route first. Brand-family familiarity is useful for research, but it does not establish parts interchangeability or identical operating limits."
+      ],
+      "sourceIndexes": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "verdict",
+      "nav": "Buy or skip",
+      "heading": "The sensible purchase is a complete running plan",
+      "paragraphs": [
+        "I would buy the V5 when its installed power system, large low-buggy format and accessible drivetrain are the things I want to keep. Check the battery arrangement first, establish a suitable venue and retain a documented setup baseline. The standard chassis can be the correct choice without pretending it has every TLR Tuned adjustment or that a material label predicts every outcome.",
+        "I would pass when the venue is cramped, the ground is mostly deep vegetation or the budget stops at the car. I would also compare complete alternatives before treating a long upgrade list as inevitable. Choosing an appropriate factory configuration can save both money and the uncertainty of mixing generations.",
+        "The editorial rating evaluates documented hardware, controls, service layout and startup value. There are no measured speed, runtime, handling or reliability results behind it. ARA8606V5 remains a clear proposition for an informed buyer, provided the 6S label starts a compatibility and venue discussion rather than ending it."
+      ],
+      "sourceIndexes": [
+        0,
+        1
+      ]
+    }
+  ],
+  "specs": [
+    [
+      "Exact model",
+      "ARA8606V5"
+    ],
+    [
+      "Variant",
+      "Black/red complete V5 RTR"
+    ],
+    [
+      "Scale / drive",
+      "1/8 ·4WD"
+    ],
+    [
+      "Motor",
+      "Firma 4074 2050 Kv sensorless"
+    ],
+    [
+      "ESC",
+      "Firma 150A Smart"
+    ],
+    [
+      "Radio / receiver",
+      "SLT3 /SR315 SLT-DSMR"
+    ],
+    [
+      "Steering servo",
+      "S652 metal gear digital"
+    ],
+    [
+      "Stabilization",
+      "No gyro included"
+    ],
+    [
+      "Chassis",
+      "3mm 6061-T6 aluminum"
+    ],
+    [
+      "Differentials",
+      "Three gear units"
+    ],
+    [
+      "Suspension",
+      "Independent"
+    ],
+    [
+      "Shocks",
+      "Aluminum body, oil-filled adjustable"
+    ],
+    [
+      "Length / width / height",
+      "510 /310 /190mm"
+    ],
+    [
+      "Wheelbase",
+      "328mm"
+    ],
+    [
+      "Listed weight",
+      "3.42kg; manufacturer"
+    ],
+    [
+      "Pinion / spur",
+      "16T /50T ·Mod1"
+    ],
+    [
+      "Tires",
+      "dBoots KATAR"
+    ],
+    [
+      "Wheel hex",
+      "17mm"
+    ],
+    [
+      "Battery arrangements",
+      "1×4S,1×6S,2×2S or2×3S LiPo"
+    ],
+    [
+      "Single6S restriction",
+      "Soft pack only; manufacturer"
+    ],
+    [
+      "Manual battery requirement",
+      "5000mAh35C minimum;100C recommended"
+    ],
+    [
+      "Battery connector",
+      "IC5 /EC5-compatible"
+    ],
+    [
+      "Battery / charger / AAs",
+      "Not supplied"
+    ],
+    [
+      "Speed / runtime",
+      "Not measured here"
+    ]
+  ],
+  "faqs": [
+    {
+      "question": "Is this the TLR Tuned Typhon?",
+      "answer": "No. ARA8606V5 is the standard black/red 6S BLX V5 with a 6061-T6 chassis. ARA8406 is the separately reviewed TLR Tuned RTR with different tuning hardware."
+    },
+    {
+      "question": "Can I use a single battery?",
+      "answer": "The exact manual illustrates one 4S or6S pack as well as paired 2S/3S arrangements. Follow its bridge-connector diagram; the product page specifies a soft pack for a single 6S battery."
+    },
+    {
+      "question": "Are transmitter batteries included?",
+      "answer": "No. Four AAs are listed among the required items, together with drive batteries and charging equipment."
+    },
+    {
+      "question": "Does it include a stability gyro?",
+      "answer": "No. The SLT3/SR315 package supplies throttle limiting and receiver protocol options, not an included stabilization gyro."
+    },
+    {
+      "question": "Is the $909.97 example a first-driver 6S recommendation?",
+      "answer": "No. It prices a manufacturer-listed compatible 6S route. A4S plan can be more appropriate for the driver and venue; confirm and price the exact pack separately."
+    }
+  ],
+  "sources": [
+    {
+      "name": "ARRMA /Horizon Hobby · current ARA8606V5",
+      "url": "https://www.horizonhobby.com/product/arrma-1-8-typhon-6s-4x4-rtr-brushless-buggy-black/ARA8606V5.html",
+      "kind": "Manufacturer exact V5 package, softpack restriction, specs, media and dated USD references",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "ARRMA ·6S V5 multilingual manual",
+      "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw765272c6/Manuals/ARRMA-6SV5-Manual-MULTI.pdf",
+      "kind": "Manufacturer exact-generation battery diagrams,35C5000mAh minimum, controls and Typhon-specific service entries",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Big Squid RC · Tim Mohr,5 November 2020 V5 line-up",
+      "url": "https://www.bigsquidrc.com/arrma-announces-updated-2020-6s-blx-line-up/",
+      "kind": "Independent launch context identifying the Typhon V5 and Spektrum update; no physical results transferred",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Spektrum ·SPMX56S50 single 6S softpack",
+      "url": "https://www.horizonhobby.com/product/22.2v-5000mah-6s-50c-smart-g2-lipo-battery-ic5/SPMX56S50.html",
+      "kind": "Manufacturer 5000mAh50C G2 IC5 soft-case identity and dated USD reference",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Spektrum ·SPMXC2020 S1200 G2 charger",
+      "url": "https://www.horizonhobby.com/product/s1200-g2-ac-1x200w-smart-charger/SPMXC2020.html",
+      "kind": "Manufacturer G2/6S support, AC input, IC5 output and dated USD reference",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "RC Car King · differential explanation",
+      "url": "https://rccarking.com/guides/rc-car-differentials-open-locked-center/",
+      "kind": "General drivetrain reference, distinct from model-specific service instructions",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "RC Car King · TLR Tuned Typhon 6S RTR full review",
+      "url": "https://rccarking.com/arrma/tlr-tuned-typhon-6s-rtr/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "RC Car King · Typhon 223S DSC 4X4 full review",
+      "url": "https://rccarking.com/arrma/typhon-223s/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-14"
+    },
+    {
+      "name": "Archived Amazon Creators API ·B08N5NN58Q",
+      "url": "https://www.amazon.com/dp/B08N5NN58Q?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+      "kind": "Historical exact package identity; no current price or availability claim",
+      "checked": "2026-10-12",
+      "affiliate": true
+    }
+  ],
+  "power": "Electric",
+  "headlineLines": [
+    "TYPHON 6S BLX V5",
+    "THE BUYING CASE."
+  ],
+  "reviewType": "Research-led specification review",
+  "handsOn": false,
+  "vehicleScope": "Complete RC car",
+  "updated": "2026-12-14",
+  "published": "2026-12-14",
+  "updatedAt": "2026-12-14T13:43:05.665Z",
+  "publishedAt": "2026-12-14T13:43:05.665Z",
+  "status": "published",
+  "author": {
+    "name": "The Garage Editor",
+    "role": "RC Car King editorial voice",
+    "note": "Original research-led buying analysis; no physical testing or ownership experience is claimed."
+  },
+  "seo": {
+    "title": "ARRMA Typhon 6S BLX V5 Review | RC Car King",
+    "description": "Review of ARA8606V5:2050 Kv Firma power,6061 chassis, exact 4S/6S arrangements, single 6S softpack rule, service layout and startup costs."
+  },
+  "amazon": {
+    "asin": "B08N5NN58Q",
+    "marketplace": "www.amazon.com",
+    "variant": "Black/red complete ARA8606V5 RTR",
+    "sku": "ARA8606V5",
+    "apiSku": "ARA8606V5",
+    "identityNote": "Archived exact PartNumber and modelARA8606V5 match the manufacturer complete V5 vehicle. No fresh catalog or offer claim.",
+    "detailPageUrl": "https://www.amazon.com/dp/B08N5NN58Q?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+    "provider": "Amazon Creators API",
+    "verifiedAt": "2026-10-12T23:04:57.672Z",
+    "partnerTag": "coffeedant03-20"
+  },
+  "gallery": [
+    {
+      "image": "reviews/typhon-v5-20261214-detail.jpg",
+      "alt": "Official ARRMA required-equipment diagram; the exact manual also permits a single pack using its bridge arrangement.",
+      "caption": "Official ARRMA required-equipment diagram; the exact manual also permits a single pack using its bridge arrangement.",
+      "source": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw898055c3/Images/ARA/ARA8606V5_A93_UIRS6W20.jpg",
+      "creditName": "ARRMA / Horizon Hobby",
+      "credit": {
+        "name": "ARRMA / Horizon Hobby",
+        "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw898055c3/Images/ARA/ARA8606V5_A93_UIRS6W20.jpg"
+      }
+    },
+    {
+      "image": "reviews/typhon-v5-20261214-context.jpg",
+      "alt": "ARRMA promotional V5 photograph on gravel; not an RC Car King demonstration.",
+      "caption": "ARRMA promotional V5 photograph on gravel; not an RC Car King demonstration.",
+      "source": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw2ccbb188/Images/ARA/ARA8606V5_A04_UIRS6W20.jpg",
+      "creditName": "ARRMA / Horizon Hobby",
+      "credit": {
+        "name": "ARRMA / Horizon Hobby",
+        "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw2ccbb188/Images/ARA/ARA8606V5_A04_UIRS6W20.jpg"
+      }
+    }
+  ],
+  "image": "reviews/typhon-v5-20261214-front.jpg",
+  "imageCaption": "Official ARRMA black/red ARA8606V5 complete RTR photograph.",
+  "imageAlt": "Official ARRMA black/red ARA8606V5 complete RTR photograph.",
+  "imageCredit": {
+    "name": "ARRMA / Horizon Hobby",
+    "url": "https://www.horizonhobby.com/on/demandware.static/-/Sites-horizon-master/default/dw09ca1eb0/Images/ARA/ARA8606V5_A00_UIRS6W20.jpg",
+    "kind": "Official manufacturer photography"
+  },
+  "evidenceNote": "Current exact manufacturer documents establish the package and operating limits. Independent coverage is attributed with generation and testing limits stated. The affiliate identity is reused from the dated archived complete-product record; no new catalog verification, retail price or stock check is claimed. Manufacturer media are credited; completed kit examples may show separately purchased paint/electronics. Editorial ratings assess documented equipment and buyer fit, with no physical measurements, ownership or crash tests.",
+  "revisionNote": "First published 14 December 2026 with current manufacturer research and a transparently historical exact-product affiliate identity. No backdating or catch-up quota."
+}

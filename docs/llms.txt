@@ -16,12 +16,12 @@ Current reviews cover complete cars and body-inclusive kits. Editorial ratings d
 
 ## Brand archives
 - [ARRMA](https://alekspasseo.github.io/rc-car-king/arrma/)
-- [Losi](https://alekspasseo.github.io/rc-car-king/losi/)
+- [Team Associated](https://alekspasseo.github.io/rc-car-king/team-associated/)
 - [Traxxas](https://alekspasseo.github.io/rc-car-king/traxxas/)
+- [Losi](https://alekspasseo.github.io/rc-car-king/losi/)
 - [Tamiya](https://alekspasseo.github.io/rc-car-king/tamiya/)
 - [Axial](https://alekspasseo.github.io/rc-car-king/axial/)
 - [Kyosho](https://alekspasseo.github.io/rc-car-king/kyosho/)
-- [Team Associated](https://alekspasseo.github.io/rc-car-king/team-associated/)
 - [Redcat Racing](https://alekspasseo.github.io/rc-car-king/redcat/)
 
 ## Guides and listicles
@@ -60,6 +60,9 @@ Current reviews cover complete cars and body-inclusive kits. Editorial ratings d
 - [RC steering trim, dual rate and gyro: a first-run setup guide](https://alekspasseo.github.io/rc-car-king/guides/rc-steering-trim-dual-rate-gyro/): Set up RC steering in the right order: direction, trim, dual rate and gyro. Includes exact-model examples, troubleshooting and a first-run checklist.
 
 ## Reviews
+- [ARRMA Typhon 6S BLX V5](https://alekspasseo.github.io/rc-car-king/arrma/typhon-6s-blx-v5/): Review of ARA8606V5:2050 Kv Firma power,6061 chassis, exact 4S/6S arrangements, single 6S softpack rule, service layout and startup costs.
+- [Team Associated Rival MT10 Factory Team Kit](https://alekspasseo.github.io/rc-car-king/team-associated/rival-mt10-factory-team-kit/): Review of 20524: body-inclusive Rival MT10 Factory Team kit, three differentials, gray/gold hardware, assembly choices and complete startup requirements.
+- [Traxxas Slash Modified BL-2s](https://alekspasseo.github.io/rc-car-king/traxxas/slash-modified-bl-2s/): Review of red 104354-74:2S BL-2s power, GTR shocks,272R transmission, race eligibility, retention revisions and a dated startup basket.
 - [ARRMA TLR Tuned Typhon 6S RTR](https://alekspasseo.github.io/rc-car-king/arrma/tlr-tuned-typhon-6s-rtr/): Review of ARA8406: TLR Tuned hardware, 2050Kv brushless power, exact 4S/6S battery arrangements, track fit and a dated startup budget.
 - [Losi Mini LMT Son Uva Digger](https://alekspasseo.github.io/rc-car-king/losi/mini-lmt-son-uva-digger/): Review of blue LOS01026T2: solid axles, 2S brushed power, supplied battery and charger, USB power requirements, terrain and ownership.
 - [Traxxas TRX-4 1979 Chevrolet Blazer](https://alekspasseo.github.io/rc-car-king/traxxas/trx-4-1979-chevrolet-blazer/): Review of black 82276-4: clipless K5 body, portal axles, T-Lock differentials, two-speed gearing, exact battery limits and startup costs.
