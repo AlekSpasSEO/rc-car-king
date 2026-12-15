@@ -1,0 +1,553 @@
+{
+  "brand": "Kyosho",
+  "brandSlug": "kyosho",
+  "model": "Fazer Mk2 1970 Chevy Chevelle Supercharged VE Dark Blue",
+  "modelSlug": "fazer-mk2-chevelle-supercharged-ve",
+  "sku": "34494T1",
+  "title": "Kyosho Chevelle Supercharged VE review: the brushless street-cruiser case",
+  "dek": "The dark-blue 34494T1 puts TORX 10E brushless power beneath a finished Chevelle body. Here is the exact road-car package, its low-clearance limits and a properly costed NiMH starting route.",
+  "type": "Touring car",
+  "use": "Bashing",
+  "terrain": [
+    "On-road"
+  ],
+  "motor": "Brushless",
+  "drive": "4WD",
+  "scale": "1/10",
+  "format": "Ready-to-run",
+  "skill": "Scale-road enthusiast with room for a brushless touring car",
+  "price": {
+    "amount": 349.99,
+    "currency": "USD",
+    "basis": "Kyosho America manufacturer reference · complete Readyset; drive battery and charger separate",
+    "checked": "2026-12-15",
+    "source": "https://kyoshoamerica.com/products/34494t1"
+  },
+  "overview": "My shortlist would include this Chevelle for its finished muscle-car body and the specific VE hardware beneath it. The long FZ02L chassis has TORX 10E brushless power, a BRAINZ 10 V2 controller, oil shocks and a reinforced center shaft. Its purpose is smooth-road enjoyment, not grass or gravel bashing. At the dated $349.99 car reference, the quoted NiMH example totals $409.91 before tax, shipping and any missing tools.",
+  "verdict": "A finished brushless muscle car for suitable pavement",
+  "verdictText": "Choose 34494T1 for the blue supercharged Chevelle identity and a complete installed brushless system. Buy the battery, matching charger and its power source deliberately. Pass if the available surface is rough, the goal is a dedicated RWD drifter or the supplied electronics would immediately be replaced.",
+  "pros": [
+    "Factory-finished licensed Chevelle body and supplied KT-231P+ radio",
+    "TORX 10E brushless motor with fan-cooled BRAINZ 10 V2 ESC",
+    "HD aluminum center shaft and sintered 32T pinion fitted",
+    "Full bearings, oil shocks and model-specific parts documentation"
+  ],
+  "cons": [
+    "Drive pack, charger, USB charger power source and four AAs are extra",
+    "Roughly 15 mm listed chassis height limits rough-surface suitability",
+    "Light buckets do not include the optional LED installation",
+    "Manufacturer speed marketing is not a measured result for the quoted NiMH basket"
+  ],
+  "bestFor": [
+    "Chevelle fans seeking a finished scale road car",
+    "Drivers with clean pavement and generous stopping room",
+    "Owners who want the installed VE system rather than a motor conversion"
+  ],
+  "avoidIf": [
+    "Your normal venue is lawn, loose gravel or broken pavement",
+    "You are shopping for a gyro-equipped RWD drift car",
+    "You want an included drive battery and charger"
+  ],
+  "quickSpecs": [
+    [
+      "Exact package",
+      "34494T1 · dark-blue complete VE Readyset"
+    ],
+    [
+      "Motor / ESC",
+      "TORX 10E brushless · BRAINZ 10 V2 60A"
+    ],
+    [
+      "Drive / chassis",
+      "Shaft-driven 4WD · FZ02L VE"
+    ],
+    [
+      "Wheelbase / body width",
+      "274 mm · 208 mm excluding mirrors"
+    ],
+    [
+      "Stock gearing",
+      "32T pinion / 68T spur · listed 6.54:1 overall"
+    ],
+    [
+      "Required equipment",
+      "Drive pack, charger, four AAs · separate"
+    ]
+  ],
+  "rating": {
+    "basis": "Research-led editorial buying assessment",
+    "audience": "Scale-muscle-car buyer with a suitable paved venue",
+    "disclosure": "The score evaluates supplied equipment, documentation, road-use fit and the complete purchase. It does not rate measured speed or crash durability.",
+    "dimensions": [
+      {
+        "label": "Finished muscle-car package",
+        "score": 8.5,
+        "reason": "The assembled Chevelle, transmitter and decorative supercharger create a recognizable complete package without painting or body assembly."
+      },
+      {
+        "label": "Road-car equipment",
+        "score": 8,
+        "reason": "Brushless power, the HD shaft, sintered pinion, bearings and oil shocks form a documented VE specification suited to its intended road setting."
+      },
+      {
+        "label": "Setup accessibility",
+        "score": 7.5,
+        "reason": "Preset motor positions simplify correct stock gear mesh, while battery selection and controller setup still require reading the exact instructions."
+      },
+      {
+        "label": "Service information",
+        "score": 8,
+        "reason": "The linked platform manual and Chevelle supplement explain the chassis and model-specific settings, avoiding a generic Fazer parts assumption."
+      },
+      {
+        "label": "Complete-purchase value",
+        "score": 7.5,
+        "reason": "The $409.91 dated NiMH basket makes the missing power equipment visible; optional lights and regional delivery costs remain additional."
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "overview",
+      "heading": "This is the VE Chevelle, not the brushed lookalike",
+      "paragraphs": [
+        "The part number is the first useful specification: 34494T1 identifies the dark-blue 1970 Chevy Chevelle Supercharged VE complete Readyset. It is distinct from brushed Fazer Chevelles, a clear replacement shell and the gray Dodge Charger VE. The body, electronics and chassis configuration must agree before a lower price is meaningful.",
+        "Kyosho’s appeal here is a finished street machine rather than a blank tuning project. The modeled supercharger and side exhausts are visual details; propulsion comes from an electric brushless motor. I would buy it because that combination is the desired car, not because an ornamental engine tells us anything about the power system’s measured output.",
+        "Tim Mohr’s 10 January 2024 Big Squid RC launch report identifies this exact Chevelle, its TORX motor and KT-231P+ radio. It provides attributable release context, not a road test. The conclusions here are based on current manufacturer pages, the linked instructions and a separately priced startup basket, with no invented firsthand handling account."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "nav": "Overview"
+    },
+    {
+      "id": "package",
+      "heading": "Readyset settles the installation, not every purchase",
+      "paragraphs": [
+        "The car includes the completed chassis, fitted radio gear, factory-finished body and Syncro KT-231P+ transmitter. Kyosho also lists a hex wrench, spanner and setting-change parts. You are not required to source and install a motor, ESC or steering servo as though this were a body-inclusive assembly kit.",
+        "The missing items are a drive battery, a suitable charger and four AA transmitter cells. The current Japan product page recommends 7.2 V NiMH packs and matching charging equipment. Our quoted example follows that chemistry rather than introducing a 3S battery because a different Fazer or another controller can use it.",
+        "Look for the complete vehicle in the box, including the transmitter and finished shell. The retained historical Amazon record matches 34494T1, the Kyosho brand and the complete dark-blue car, including its product identifier. That past identity match is not a new check of seller stock, a current discount or evidence that a charger has since been bundled."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ],
+      "nav": "In the box"
+    },
+    {
+      "id": "drivetrain",
+      "heading": "The brushless upgrade includes the parts around the motor",
+      "paragraphs": [
+        "The TORX 10E drives all four wheels through the FZ02L’s shaft system. Kyosho fits an HD aluminum center shaft and a sintered 32-tooth pinion in this VE package. Those are specific supporting components, not a claim that putting any brushless motor into a brushed Fazer produces the same finished vehicle.",
+        "The manufacturer lists a 68T spur, 32T pinion and 6.54:1 gear ratio. The external spur-to-pinion calculation is 68 divided by 32, or 2.125:1; that is not the same as the listed overall reduction. Keep those figures separate when discussing gearing, and do not label the external calculation as the complete final drive.",
+        "Kyosho advertises about 65 km/h for the VE model, but the checked marketing copy does not establish the battery and conditions for our costed NiMH example. We have not speed-tested this car. I would choose the drivetrain for a coherent installed brushless setup, then learn it within the available space rather than purchase a promised number."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ],
+      "nav": "Power and drive"
+    },
+    {
+      "id": "controls",
+      "heading": "BRAINZ programming is a setup task, not a mystery button",
+      "paragraphs": [
+        "The BRAINZ 10 V2 is a 60A brushless controller with a cooling fan. The linked manual distinguishes running mode, drag brake, low-voltage cutoff, punch and braking power. Those settings affect different behaviors. A missing reverse response, for example, should not be addressed by changing unrelated protection settings at random.",
+        "The stock radio installation is intended to be usable as supplied, but the correct battery chemistry and controller configuration must be established before driving. Use the current manual’s sequence if calibration or a documented setting change is actually required. This review does not transplant a Traxxas EZ-Set procedure or a Spektrum menu into the Kyosho electronics.",
+        "The KT-231P+ offers documented steering trim, steering response adjustments and throttle travel settings. Confirm normal direction and neutral behavior using the manufacturer’s checks. There is no reason to begin with maximum trigger travel on a crowded surface, and no fitted drift-assistance system is identified as part of this complete road-car specification."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ],
+      "nav": "Controls"
+    },
+    {
+      "id": "steering",
+      "heading": "Factory gear positions help; geometry still has to be right",
+      "paragraphs": [
+        "Kyosho identifies the fitted steering servo as KS4031-06W. The chassis uses independent suspension, ball-connected steering components and oil shocks. These explain the car’s conventional touring layout, but they do not give us measured steering precision or permission to quote a torque figure at an unspecified receiver voltage.",
+        "The motor mount provides designated positions for pinion counts from 29T to 37T. Use the position that matches the installed gear. The convenience is avoiding an arbitrary sliding-mount guess, not a license to use another pinion’s hole or ignore whether the gears turn freely. Our fixed-versus-adjustable gear-mesh guide covers that general distinction.",
+        "Leave the model-specific ride-height pieces and body-post settings at their documented baseline until the completed car has been checked. The Chevelle supplement identifies its FZ02L configuration and body setup. A diagram from a rally Fazer or another shell may share the platform name while specifying different positions, so a familiar-looking part is not sufficient evidence."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2,
+        12
+      ],
+      "nav": "Steering and setup"
+    },
+    {
+      "id": "terrain",
+      "heading": "The pavement matters more than the dramatic body",
+      "paragraphs": [
+        "The published chassis height is approximately 15 mm, with 64 × 27.7 mm tires. That puts small stones, sharp driveway joins and rough patches into the purchase decision. I would look for clean, broad pavement with smooth transitions and a clear stopping area. A realistic touring body is poorly matched to treating a littered parking lot as an off-road venue.",
+        "Kyosho’s copy alternates VTC and VTA wording for the vintage-style tire equipment, while the images show the period wheel treatment. We retain the general vintage-touring description and the published tire dimensions rather than infer a competition-class approval or an independently measured compound advantage. The Chevelle’s body width is 208 mm excluding mirrors; the supplement separately labels a 195 mm chassis width.",
+        "The manufacturer describes waterproof ESC equipment, but that should not turn rain into the preferred first session. The entire car, radio, mechanical parts and maintenance requirements have to be considered. Wet pavement also changes the available grip. Establish the car’s controls in dry conditions and follow the actual water-use and care instructions rather than infer whole-vehicle submersion capability."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ],
+      "nav": "Terrain"
+    },
+    {
+      "id": "body",
+      "heading": "The supercharger is supplied; the LEDs are not",
+      "paragraphs": [
+        "The finished dark-blue body has a matte stripe, molded supercharger appearance and side exhaust details. Those are reasons to choose this particular Chevelle over another Fazer. They also create places worth inspecting after handling or contact. The review does not assign a crash-survival score to decorative components that we have not tested.",
+        "Front and rear light buckets can accept the specified optional LED equipment. Buckets are not the same thing as an installed light system, and the word supercharged does not imply a functional mechanical blower. Read the contents list rather than infer extra electronics from illuminated promotional photography or from accessories displayed beside the vehicle.",
+        "The body comes off for access to the battery and chassis. The open upper layout and full ball-bearing specification make the service arrangement understandable, while the exact manual and exploded parts remain more reliable than a guessed generic Fazer order. Confirm the Chevelle supplement when replacing body mounts, bumpers or finish-specific details."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ],
+      "nav": "Body and ownership"
+    },
+    {
+      "id": "cost",
+      "heading": "A complete NiMH hardware example is $409.91",
+      "paragraphs": [
+        "The dated US references checked on 15 December 2026 are $349.99 for the car from Kyosho America, $19.99 for RC World’s 7.2 V 3000 mAh NiMH Deans/T-style stick pack, $14.99 for Kyosho 72204 and $19.99 for the 72202B USB supply. Add the $4.95 four-AA retailer reference and the example equipment total is $409.91 before delivery and tax.",
+        "The third-party battery is a shopping example, not a Kyosho-endorsed package: its seller specifies 137 × 45 × 23 mm, six-cell NiMH and the matching T-style connection. Confirm retention and wire clearance on the actual car before purchase. The 72204 is a NiMH charger, and Kyosho’s official blog identifies the separate 5 V/2 A 72202B supply; the charger price alone omits that power source.",
+        "Use the battery and charger instructions for charging limits and confirm the ESC’s chemistry-appropriate setup. This NiMH basket is not a LiPo charging arrangement and cannot be relabeled as one by changing the battery row. Add any absent tools and local venue costs, then quote optional lighting separately. No current Amazon price or availability has been inserted into the total."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "nav": "Startup cost",
+      "table": {
+        "caption": "USD startup hardware example checked 15 December 2026; third-party NiMH fit/retention requires checking on the actual car.",
+        "columns": [
+          "Item",
+          "Basis",
+          "USD"
+        ],
+        "rows": [
+          [
+            "Complete 34494T1 Readyset",
+            "Kyosho America",
+            "349.99"
+          ],
+          [
+            "RC World 7.2 V 3000 mAh NiMH",
+            "137×45×23 mm stick pack · Deans/T-style",
+            "19.99"
+          ],
+          [
+            "Kyosho 72204 NiMH charger",
+            "USB charger only",
+            "14.99"
+          ],
+          [
+            "Kyosho 72202B power supply",
+            "Separate 5 V/2 A supply",
+            "19.99"
+          ],
+          [
+            "Four alkaline AAs",
+            "RC Hobby Shop 2914 example",
+            "4.95"
+          ],
+          [
+            "Equipment subtotal",
+            "Before tax, shipping and absent tools",
+            "409.91"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "alternatives",
+      "heading": "Compare complete road cars with the right expectations",
+      "paragraphs": [
+        "The gray Fazer Mk2 Dodge Charger Supercharged VE 34492T1C is the closest body-led alternative in our archive. Its case is another installed VE road-car package with a different muscle-car identity. Choose between them because you want the actual shell and verified variant, not because one product photograph proves a handling advantage.",
+        "The complete brushed Fazer El Camino SS396 34419T2 is relevant when a calmer stock power brief and a pickup silhouette are more attractive. Its different motor package should remain visible in the comparison. A lower brushed-car price is not evidence that the Chevelle’s brushless equipment was unnecessary for a buyer who specifically wanted it.",
+        "Traxxas’s complete 4-Tec 2.0 Nissan 240SX VX3 AWD is another road-car route, with a different body, electronics and parts system. It is distinct from the RWD 4-Tec Drift. Match driving purpose first: a road-grip 4WD purchase and a dedicated rear-drive drift package solve different problems even if both have attractive finished bodies."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        9,
+        10,
+        11
+      ],
+      "nav": "Alternatives"
+    },
+    {
+      "id": "verdict",
+      "heading": "Buy it because the blue Chevelle is the road car you want",
+      "paragraphs": [
+        "The strongest argument for 34494T1 is the joined-up package: the licensed finished body, the installed brushless system and the supporting VE driveline parts. It avoids turning a decorative body purchase into a separate electronics build. The main reservations are equally concrete: low road-car clearance, the missing power gear and the space needed to learn the stock car.",
+        "I would spend the first budget on the correct pack and charging arrangement before adding LEDs or a faster-looking accessory. Keep the stock gearing and establish steering, braking and reverse in a suitable permitted area. Changing several settings and mechanical parts before a baseline exists makes an ownership problem harder to identify.",
+        "Shortlist the Chevelle when smooth pavement, vintage appearance and a complete brushless installation are joint priorities. Skip it for rough-ground driving, or when the actual goal is a dedicated RWD drift car. The editorial score reflects that buying fit and the documented hardware, while leaving measured speed, stopping distance and long-term durability unclaimed."
+      ],
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ],
+      "nav": "Buy or skip"
+    }
+  ],
+  "specs": [
+    [
+      "Exact SKU / finish",
+      "34494T1 · dark blue · finished complete Readyset"
+    ],
+    [
+      "Platform / drive",
+      "Fazer Mk2 FZ02L VE · shaft-driven 4WD"
+    ],
+    [
+      "Motor",
+      "TORX 10E · brushless"
+    ],
+    [
+      "Controller",
+      "BRAINZ 10 V2 · 60A · cooling fan"
+    ],
+    [
+      "Steering servo / radio",
+      "KS4031-06W · Syncro KT-231P+"
+    ],
+    [
+      "Stock pinion / spur",
+      "32T sintered / 68T"
+    ],
+    [
+      "Listed overall ratio",
+      "6.54:1; external 68/32 reduction is 2.125:1"
+    ],
+    [
+      "Length / body width / height",
+      "490 / 208 / 138 mm; body width excludes mirrors"
+    ],
+    [
+      "Chassis width / wheelbase",
+      "195 / 274 mm · exact supplement"
+    ],
+    [
+      "Listed chassis height",
+      "Approximately 15 mm"
+    ],
+    [
+      "Tires",
+      "64 × 27.7 mm · vintage-touring equipment"
+    ],
+    [
+      "Listed weight",
+      "Approximately 1680 g; configuration must be checked against actual pack"
+    ],
+    [
+      "Suspension / bearings",
+      "Independent · oil shocks · full bearings"
+    ],
+    [
+      "Drive power requirement",
+      "Manufacturer recommends 7.2 V NiMH; supplied pack/charger absent"
+    ],
+    [
+      "Transmitter power",
+      "Four AA · not supplied"
+    ],
+    [
+      "Lighting",
+      "Compatible buckets; LED installation separate"
+    ]
+  ],
+  "faqs": [
+    {
+      "question": "Is the 34494T1 Chevelle brushless?",
+      "answer": "Yes. Kyosho identifies a TORX 10E brushless motor and BRAINZ 10 V2 60A controller. The complete VE car also includes the HD center shaft and sintered 32T pinion; it is not a brushed Chevelle with a similar-looking shell."
+    },
+    {
+      "question": "Does Readyset include a drive battery and charger?",
+      "answer": "No. The completed car and KT-231P+ radio are supplied, while the drive pack, charger and four transmitter AAs are separate. A USB charger also needs its appropriate power source, which is included separately in the $409.91 example basket."
+    },
+    {
+      "question": "Is 65 km/h the speed of the NiMH startup example?",
+      "answer": "We have not established that. The number is Kyosho marketing, and the checked copy does not define the conditions for the quoted third-party NiMH basket. No speed or runtime was measured for this review."
+    },
+    {
+      "question": "Are the lights fitted out of the box?",
+      "answer": "Kyosho specifies light buckets compatible with optional LED equipment. Do not assume the LED unit is included. The modeled supercharger and side exhausts are supplied visual body details."
+    },
+    {
+      "question": "Why are two width figures listed?",
+      "answer": "The product page gives a 208 mm body width excluding mirrors, while the Chevelle supplement labels a 195 mm chassis width. Those describe different parts of the car and should not be silently substituted for each other."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Kyosho America · 34494T1 complete Readyset",
+      "url": "https://kyoshoamerica.com/products/34494t1",
+      "kind": "Manufacturer US exact car, fitted hardware, photographs and dated USD reference",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Kyosho · 34494T1 Japan/English technical page",
+      "url": "https://rc.kyosho.com/en/34494t1.html",
+      "kind": "Manufacturer exact-model dimensions, gearing, equipment and required NiMH battery route",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Kyosho · linked FZ02/FZ02L VE T02 manual",
+      "url": "https://www.kyosho.com/jpn/support/instructionmanual/pureten_fazer/pdf/FZ02_FZ02L_VE-T02_im.pdf",
+      "kind": "Manufacturer chassis, BRAINZ 10 V2 controls, radio and safety authority; relevant pages visually inspected",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Big Squid RC · Tim Mohr, Chevelle VE launch, 10 January 2024",
+      "url": "https://www.bigsquidrc.com/kyosho-1-10-1970-chevy-chevelle-supercharged-ve-readyset/",
+      "kind": "Independent exact-model launch context; no test results transferred",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "RC World · 7.2 V 3000 mAh NiMH Deans pack",
+      "url": "https://rcworld.us/rc-world-7-2v-battery-3000mah-ni-mh-power-cells-w-dean-plug/",
+      "kind": "First-party battery seller: dated USD reference, 137×45×23 mm and connector; not a Kyosho recommendation",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Kyosho America · NiMH USB charger 72204",
+      "url": "https://kyoshoamerica.com/products/72204",
+      "kind": "Manufacturer 7.2 V NiMH charger and dated USD reference",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Kyosho America · USB supply 72202B",
+      "url": "https://kyoshoamerica.com/products/72202b",
+      "kind": "Manufacturer 5 V/2 A supply and dated USD reference",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Kyosho official RC blog · charger introduction, 15 December 2023",
+      "url": "https://kyosho.amebaownd.com/posts/50213976/",
+      "kind": "Manufacturer 72204 NiMH-only use and separate 72202B supply; no charging-time claim transferred to a third-party pack",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "RC Hobby Shop · Traxxas 2914 four alkaline AAs",
+      "url": "https://www.rchobbyshop.com/products/traxxas-2914-aa-power-cell-alkaline-batteries-4",
+      "kind": "First-party US retailer dated four-AA price example",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "RC Car King · complete Charger VE",
+      "url": "https://rccarking.com/kyosho/fazer-mk2-dodge-charger-ve/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "RC Car King · complete El Camino SS396",
+      "url": "https://rccarking.com/kyosho/fazer-mk2-el-camino-ss396/",
+      "kind": "Alternative complete brushed road-car review",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "RC Car King · complete Nissan 240SX VX3 AWD",
+      "url": "https://rccarking.com/traxxas/4-tec-2-0-nissan-240sx-vx3-awd/",
+      "kind": "Alternative complete road-grip AWD vehicle review",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Kyosho · exact 34494T1 model supplement",
+      "url": "https://www.kyosho.com/jpn/support/instructionmanual/pureten_fazer/pdf/34494T1_1970_Chevy_Chevelle_Supercharged_VE_op.pdf",
+      "kind": "Manufacturer exact Chevelle setup, chassis width and parts reference",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Archived Amazon Creators API · B0CSFF3MCP",
+      "url": "https://www.amazon.com/dp/B0CSFF3MCP?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+      "kind": "Historical exact complete-package identity only; no current offer or price claim",
+      "checked": "2026-10-12",
+      "affiliate": true
+    }
+  ],
+  "evidenceNote": "Exact current Kyosho sources and visually inspected linked manuals define the VE package. The historical affiliate identity is retained without new retail claims. The startup basket distinguishes manufacturer references from a first-party third-party battery quote and requires actual retention checks. VTC/VTA copy variation and body/chassis widths are disclosed. Independent coverage is launch context, not an RC Car King drive test.",
+  "seo": {
+    "title": "Kyosho Chevelle Supercharged VE Review | RC Car King",
+    "description": "Review of dark-blue 34494T1: TORX brushless power, FZ02L 4WD, exact gearing, body details, pavement limits and a dated NiMH startup-equipment basket."
+  },
+  "headlineLines": [
+    "CHEVELLE VE",
+    "BRUSHLESS MUSCLE."
+  ],
+  "power": "Electric",
+  "reviewType": "Research-led specification review",
+  "handsOn": false,
+  "vehicleScope": "Complete RC car",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "publishedAt": "2026-12-15T08:24:18.420Z",
+  "updatedAt": "2026-12-15T08:24:18.420Z",
+  "status": "published",
+  "author": {
+    "name": "The Garage Editor",
+    "role": "RC Car King editorial voice",
+    "note": "Original research-led buying analysis; no physical testing or personal ownership is claimed."
+  },
+  "revisionNote": "First published 15 December 2026 with current public research and the explicitly historical complete-product affiliate identity.",
+  "amazon": {
+    "asin": "B0CSFF3MCP",
+    "marketplace": "www.amazon.com",
+    "variant": "Dark-blue 34494T1 complete Supercharged VE Readyset",
+    "sku": "34494T1",
+    "apiSku": "34494T1",
+    "identityNote": "Exact archived PartNumber and model match this complete package. Historical identity retained; no fresh catalog, offer or inventory claim.",
+    "detailPageUrl": "https://www.amazon.com/dp/B0CSFF3MCP?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+    "provider": "Amazon Creators API",
+    "verifiedAt": "2026-10-12T23:07:12.341Z",
+    "partnerTag": "coffeedant03-20"
+  },
+  "image": "reviews/chevelle-ve-20261215-front.jpg",
+  "imageAlt": "Official Kyosho dark-blue 34494T1 Chevelle with supplied KT-231P+ transmitter.",
+  "imageCaption": "Official Kyosho dark-blue 34494T1 Chevelle with supplied KT-231P+ transmitter.",
+  "imageCredit": {
+    "name": "Kyosho official product photography",
+    "url": "https://cdn.shopify.com/s/files/1/0786/9264/6987/files/2023_1031kyosho_RC-090.jpg?v=1796939228",
+    "kind": "Official manufacturer photography"
+  },
+  "gallery": [
+    {
+      "image": "reviews/chevelle-ve-20261215-chassis.jpg",
+      "alt": "Official Kyosho FZ02L VE chassis illustration for 34494T1; drive battery is not included.",
+      "caption": "Official Kyosho FZ02L VE chassis illustration for 34494T1; drive battery is not included.",
+      "source": "https://cdn.shopify.com/s/files/1/0786/9264/6987/files/WYSIWYG2-34494T1_600_1_1DF.jpg",
+      "creditName": "Kyosho official product photography",
+      "credit": {
+        "name": "Kyosho official product photography",
+        "url": "https://cdn.shopify.com/s/files/1/0786/9264/6987/files/WYSIWYG2-34494T1_600_1_1DF.jpg"
+      }
+    },
+    {
+      "image": "reviews/chevelle-ve-20261215-detail.jpg",
+      "alt": "Official Kyosho Chevelle front/body detail photograph showing the decorative supercharger.",
+      "caption": "Official Kyosho Chevelle front/body detail photograph showing the decorative supercharger.",
+      "source": "https://cdn.shopify.com/s/files/1/0786/9264/6987/files/WYSIWYG2-34494T1_600_8_1DF.jpg",
+      "creditName": "Kyosho official product photography",
+      "credit": {
+        "name": "Kyosho official product photography",
+        "url": "https://cdn.shopify.com/s/files/1/0786/9264/6987/files/WYSIWYG2-34494T1_600_8_1DF.jpg"
+      }
+    }
+  ]
+}

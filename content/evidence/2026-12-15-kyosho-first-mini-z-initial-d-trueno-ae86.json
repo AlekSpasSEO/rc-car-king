@@ -1,0 +1,298 @@
+{
+  "review": "kyosho-first-mini-z-initial-d-trueno-ae86",
+  "checked": "2026-12-15",
+  "baselineCommit": "da6d2b1e41be66cfd863575043fbe7afbc5df815",
+  "baselineProductionDeployment": "290b77d4-e700-4b58-8bbf-adfb2cac287e",
+  "quotaBefore": 0,
+  "archivedIdentity": {
+    "provider": "Amazon Creators API",
+    "cache": "output/batch-tamiya-kyosho/kyosho-ae86.json",
+    "verifiedAt": "2026-10-12T23:07:12.341Z",
+    "asin": "B0C5D97PHF",
+    "brand": "Kyosho",
+    "partNumber": "66601L",
+    "model": "66601L",
+    "title": "Kyosho 66601L First Mini-Z Initial D Trueno",
+    "features": [
+      "Set Includes: Main unit, 6 pyrons, controller with stopwatch, trim adjuster, battery holder, instruction manual (English language not guaranteed)",
+      "Batteries: Main unit: 2 x AA alkaline batteries (sold separately); Transmitter: 2 x AA alkaline batteries (sold separately)",
+      "Frequency: 2.4GHz",
+      "Travel time: Approx. 60 minutes, Distance range: Approx. 98.4 ft (30 m)",
+      "(R) KODANSHA (C) Shuichi Shigno / Kodansha, 2016 New Movie Version \"Initial D\" L3 Production Committee. (C) Shuichi Shigeno/Kodansha, 2016 \"Initial D\" L3Film Committee"
+    ],
+    "detailPageUrl": "https://www.amazon.com/dp/B0C5D97PHF?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+    "note": "Sanitized historical product identity only; offers and credentials were not read or refreshed."
+  },
+  "documents": [
+    {
+      "file": "mini-catalog.pdf",
+      "bytes": 27828585,
+      "sha256": "1780c47a0078cd9eadfea465d978e658b45f402996afdf3d0b566fca553b9648"
+    },
+    {
+      "file": "mini-price-catalog.pdf",
+      "bytes": 139638,
+      "sha256": "a78fce01e753b830256d0523b33153fbe3a359a413e7aaad1c36e1bc325ed474"
+    }
+  ],
+  "images": [
+    {
+      "file": "public/assets/reviews/first-mini-z-ae86-20261215-front.jpg",
+      "source": "https://toy.kyosho.com/media/catalog/product/6/6/66601l_1.jpg",
+      "caption": "Official Kyosho 66601L-named AE86 and stopwatch-controller photograph, also retained on the later 66601Z page; appearance reference.",
+      "credit": "Kyosho",
+      "bytes": 117618,
+      "sha256": "5ebd63662a4dde161377f8792242116558fbf357333eb2ca6792310cffceab74"
+    },
+    {
+      "file": "public/assets/reviews/first-mini-z-ae86-20261215-detail.jpg",
+      "source": "https://toy.kyosho.com/media/catalog/product/6/6/66601l_900_1_1.jpg",
+      "caption": "Official Kyosho 66601L-named AE86 body photograph; not evidence of identical L/Z internal revisions.",
+      "credit": "Kyosho",
+      "bytes": 103465,
+      "sha256": "6a64fb59000857cb5a4b82254030f8afadcbb5ed38a1b54ffbe4f13fa96885a9"
+    },
+    {
+      "file": "public/assets/reviews/first-mini-z-ae86-20261215-lights.jpg",
+      "source": "https://toy.kyosho.com/media/catalog/product/6/6/66601l_light1_1.jpg",
+      "caption": "Official Kyosho 66601L-named headlight photograph; the archived L catalog separately confirms headlight equipment.",
+      "credit": "Kyosho",
+      "bytes": 68644,
+      "sha256": "69d836ae2a3cbda5fda70f704c86d06fba8b81fc0c7d4dcd8c799ca6ca29375f"
+    }
+  ],
+  "findings": [
+    "Archived2023 manufacturer p33 identifies66601L headlightAE86/productcode4548565439768;2024 notice cross-checks identity. Current66601Z is separately named and not substituted.",
+    "Exact L primary operation manual not available; no calibration or charging procedure generalized. Motor model/type not established, filterUnknown. RWD is secondary FirstMiniZ AE86 identification, not borrowed from hobbyAWD.",
+    "Kenon49.99 plus4AA4.95=54.94 example. Kenon warns non-rebuildable/no separate spares. 130x70x35mm versus160x74x46mm retail dimensions remain unresolved. Manufacturer NoL-named standalone photo assets retained on laterZ page illustrate appearance only. Catalog photos marked reproduction prohibited were not copied."
+  ],
+  "sources": [
+    {
+      "name": "Kyosho · 2023 autumn/winter manufacturer catalog, page 33",
+      "url": "https://www.kyosho.com/rc/ja/event/pdf/BuyersGuideBook2023KyoshoAutumn%26Winter.pdf",
+      "kind": "Archived manufacturer exact 66601L headlight AE86, product code and First Mini-Z concept; catalog photographs not republished",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Kyosho · March 2024 Egg product/price notice",
+      "url": "https://www.kyosho.com/jpn/images/egginfo_20240301_2.pdf",
+      "kind": "Archived manufacturer exact L model and product-code cross-check; Japanese prices not converted to a US reference",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Kenon Hobby · exact 66601L complete package",
+      "url": "https://www.kenonhobby.com/first-mini-z-initial-d-toyota-sprinter-trueno-ae86-headlight-66601l",
+      "kind": "First-party US hobby-retailer price, equipment, size claim and explicit non-rebuildable warning; no current inventory assertion",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Suruga-ya · exact 66601L older headlight model",
+      "url": "https://www.suruga-ya.com/en/product/771037043",
+      "kind": "Independent retailer exact variant and separate 2+2 AA requirements; speed/runtime remain attributed claims",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Hobby Cantina · First Mini-Z AE86 video, 14 November 2024",
+      "url": "https://www.youtube.com/watch?v=3UeiZsN7HQU",
+      "kind": "Independent family-level indoor-play and rear-drive context from the creator’s description; no SKU-specific performance result transferred",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Kyosho · later 66601Z page retaining 66601L-named manufacturer photos",
+      "url": "https://toy.kyosho.com/ja/kyoshoegg/rccar/first-mini-z/66601z.html",
+      "kind": "Manufacturer photo provenance and explicit later-SKU distinction only; not authority to transfer Z hardware or procedures",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "RC Hobby Shop · 2914 four alkaline AAs",
+      "url": "https://www.rchobbyshop.com/products/traxxas-2914-aa-power-cell-alkaline-batteries-4",
+      "kind": "First-party US retailer dated four-AA cost example; brand choice is illustrative",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "RC Car King · complete hobby MINI-Z AWD AE86",
+      "url": "https://rccarking.com/kyosho/mini-z-awd-initial-d-toyota-ae86/",
+      "kind": "Different complete hobby platform, not an interchangeable chassis or substituted affiliate identity",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "RC Car King · complete RC28T Zoom",
+      "url": "https://rccarking.com/team-associated/rc28t-zoom/",
+      "kind": "Alternative complete small vehicle with its own power arrangement",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "RC Car King · return-pass steering practice",
+      "url": "https://rccarking.com/guides/rc-car-steering-toward-you-practice/",
+      "kind": "General driving-viewpoint practice only, not 66601L programming instructions",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "RC Car King · complete Losi Micro-B",
+      "url": "https://rccarking.com/losi/micro-b/",
+      "kind": "Alternative complete micro-buggy with a different service and battery system",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Rakuten Toy Stadium · exact 66601L product description",
+      "url": "https://item.rakuten.co.jp/o-kawaya/4548565439768/",
+      "kind": "Exact older-L product code and conflicting 160×74×46 mm size statement; conflict retained, not silently corrected",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Archived Amazon Creators API · B0C5D97PHF",
+      "url": "https://www.amazon.com/dp/B0C5D97PHF?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+      "kind": "Historical exact complete-package identity only; no current offer or price claim",
+      "checked": "2026-10-12",
+      "affiliate": true
+    }
+  ],
+  "validation": {
+    "productionBuild": "passed",
+    "productionCheck": "passed",
+    "previewBuild": "passed",
+    "previewCheck": "passed",
+    "counts": {
+      "publishedReviews": 114,
+      "articles": 32,
+      "contentRecords": 115,
+      "pages": 163,
+      "sitemapUrls": 162
+    },
+    "desktopMobile": {
+      "status": "passed",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 1100
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "reports": [
+        {
+          "route": "kyosho/first-mini-z-initial-d-trueno-ae86/",
+          "viewport": "desktop",
+          "title": "Kyosho First Mini-Z Initial D Toyota Sprinter Trueno AE86 Headlight review",
+          "width": 1440,
+          "scrollWidth": 1425,
+          "quickSpecs": 6,
+          "scores": 5,
+          "faqs": 6,
+          "sections": 14,
+          "photos": [
+            {
+              "src": "/rc-car-king/assets/reviews/first-mini-z-ae86-20261215-front.jpg",
+              "complete": true,
+              "width": 1200
+            },
+            {
+              "src": "/rc-car-king/assets/reviews/first-mini-z-ae86-20261215-detail.jpg",
+              "complete": true,
+              "width": 1200
+            },
+            {
+              "src": "/rc-car-king/assets/reviews/first-mini-z-ae86-20261215-lights.jpg",
+              "complete": true,
+              "width": 1200
+            }
+          ],
+          "affiliate": [
+            {
+              "tag": "coffeedant03-20",
+              "sponsored": true,
+              "nofollow": true
+            },
+            {
+              "tag": "coffeedant03-20",
+              "sponsored": true,
+              "nofollow": true
+            },
+            {
+              "tag": "coffeedant03-20",
+              "sponsored": true,
+              "nofollow": true
+            },
+            {
+              "tag": "coffeedant03-20",
+              "sponsored": true,
+              "nofollow": true
+            }
+          ],
+          "tables": [
+            {
+              "width": 848,
+              "full": 848,
+              "left": 0,
+              "focusable": true,
+              "focused": true
+            }
+          ]
+        },
+        {
+          "route": "kyosho/first-mini-z-initial-d-trueno-ae86/",
+          "viewport": "mobile",
+          "title": "Kyosho First Mini-Z Initial D Toyota Sprinter Trueno AE86 Headlight review",
+          "width": 390,
+          "scrollWidth": 390,
+          "quickSpecs": 6,
+          "scores": 5,
+          "faqs": 6,
+          "sections": 14,
+          "photos": [
+            {
+              "src": "/rc-car-king/assets/reviews/first-mini-z-ae86-20261215-front.jpg",
+              "complete": true,
+              "width": 1200
+            },
+            {
+              "src": "/rc-car-king/assets/reviews/first-mini-z-ae86-20261215-detail.jpg",
+              "complete": true,
+              "width": 1200
+            },
+            {
+              "src": "/rc-car-king/assets/reviews/first-mini-z-ae86-20261215-lights.jpg",
+              "complete": true,
+              "width": 1200
+            }
+          ],
+          "affiliate": [
+            {
+              "tag": "coffeedant03-20",
+              "sponsored": true,
+              "nofollow": true
+            },
+            {
+              "tag": "coffeedant03-20",
+              "sponsored": true,
+              "nofollow": true
+            },
+            {
+              "tag": "coffeedant03-20",
+              "sponsored": true,
+              "nofollow": true
+            },
+            {
+              "tag": "coffeedant03-20",
+              "sponsored": true,
+              "nofollow": true
+            }
+          ],
+          "tables": [
+            {
+              "width": 348,
+              "full": 530,
+              "left": 182,
+              "focusable": true,
+              "focused": true
+            }
+          ]
+        }
+      ],
+      "visualInspection": "Desktop product boxes, mobile overview/buy-skip treatment, rating reasoning, FAQ and right-hand mobile cost columns inspected. Three official photos loaded per review; exact ASIN/tag and sponsored/nofollow links confirmed. No horizontal page overflow; tables scroll and accept focus."
+    },
+    "deployment": "Publication requires matching successful production commit and check:live for 2026-12-15 production and GitHub preview."
+  }
+}

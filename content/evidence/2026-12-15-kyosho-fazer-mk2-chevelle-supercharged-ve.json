@@ -1,0 +1,303 @@
+{
+  "review": "kyosho-fazer-mk2-chevelle-supercharged-ve",
+  "checked": "2026-12-15",
+  "baselineCommit": "da6d2b1e41be66cfd863575043fbe7afbc5df815",
+  "baselineProductionDeployment": "290b77d4-e700-4b58-8bbf-adfb2cac287e",
+  "quotaBefore": 0,
+  "archivedIdentity": {
+    "provider": "Amazon Creators API",
+    "cache": "output/batch-tamiya-kyosho/kyosho-ae86.json",
+    "verifiedAt": "2026-10-12T23:07:12.341Z",
+    "asin": "B0CSFF3MCP",
+    "brand": "Kyosho",
+    "partNumber": "34494T1",
+    "model": "34494T1",
+    "title": "Kyosho 34494T1 Fazer Mk2 Ve 1970 Chevelle Supercharged Dark Blue RC Car",
+    "features": [
+      "Kyosho brand RC car for serious hobbyists",
+      "UPC: 4548565464456 - Part Number: KYO34494T1",
+      "Recreates a 1970 Chevelle Supercharged with supercharger and mufflers preinstalled",
+      "Powerful TORX10E brushless motor reaching up to 65 km/h (40 mph)",
+      "Compatible with Kyosho Fazer Electric models"
+    ],
+    "detailPageUrl": "https://www.amazon.com/dp/B0CSFF3MCP?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+    "note": "Sanitized historical product identity only; offers and credentials were not read or refreshed."
+  },
+  "documents": [
+    {
+      "file": "chevelle-manual.pdf",
+      "bytes": 41933829,
+      "sha256": "8c4cb5bdf6cc07898d83da0c87b7271802449c715e761b572fca5ef4d6887cd8"
+    },
+    {
+      "file": "chevelle-parts.pdf",
+      "bytes": 8263666,
+      "sha256": "ccfcdeb2de8a9aa2b75187daf8a706cdf2dc4a3c253af2cadeeff53d964e3e42"
+    }
+  ],
+  "images": [
+    {
+      "file": "public/assets/reviews/chevelle-ve-20261215-front.jpg",
+      "source": "https://cdn.shopify.com/s/files/1/0786/9264/6987/files/2023_1031kyosho_RC-090.jpg?v=1796939228",
+      "caption": "Official Kyosho dark-blue 34494T1 Chevelle with supplied KT-231P+ transmitter.",
+      "credit": "Kyosho",
+      "bytes": 264954,
+      "sha256": "19299fad98ac467b9d7e148d4d27234aa84433e7167c9ffc9fbc09379dcd7857"
+    },
+    {
+      "file": "public/assets/reviews/chevelle-ve-20261215-chassis.jpg",
+      "source": "https://cdn.shopify.com/s/files/1/0786/9264/6987/files/WYSIWYG2-34494T1_600_1_1DF.jpg",
+      "caption": "Official Kyosho FZ02L VE chassis illustration for 34494T1; drive battery is not included.",
+      "credit": "Kyosho",
+      "bytes": 62472,
+      "sha256": "279002ffacb68d2d9da79bc7a2a31b6765b5966b04391bf38748b6ea6a084120"
+    },
+    {
+      "file": "public/assets/reviews/chevelle-ve-20261215-detail.jpg",
+      "source": "https://cdn.shopify.com/s/files/1/0786/9264/6987/files/WYSIWYG2-34494T1_600_8_1DF.jpg",
+      "caption": "Official Kyosho Chevelle front/body detail photograph showing the decorative supercharger.",
+      "credit": "Kyosho",
+      "bytes": 49890,
+      "sha256": "5a4780e9b73c0465c40c4d19b2a269468487a244ea423296e218732870d79eb5"
+    }
+  ],
+  "findings": [
+    "Exact 34494T1 dark-blue VE, TORX10E/BRAINZ10V2, 32/68 gearing, HD shaft and KS4031-06W. US current349.99. Model supplement p1 identifies274mm wheelbase/195mm chassis width; product208mm is body width excluding mirrors.",
+    "Linked47page multilingual manual is image based; control/gear pages rendered for inspection. Price source for RCWorld six-cell NiMH19.99 includes137x45x23mm andT-style plug; Kyosho72204 14.99 +72202B19.99 +AA4.95 gives409.91 before tax/delivery/tools. Actual retention and chemistry settings remain prerequisites."
+  ],
+  "sources": [
+    {
+      "name": "Kyosho America · 34494T1 complete Readyset",
+      "url": "https://kyoshoamerica.com/products/34494t1",
+      "kind": "Manufacturer US exact car, fitted hardware, photographs and dated USD reference",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Kyosho · 34494T1 Japan/English technical page",
+      "url": "https://rc.kyosho.com/en/34494t1.html",
+      "kind": "Manufacturer exact-model dimensions, gearing, equipment and required NiMH battery route",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Kyosho · linked FZ02/FZ02L VE T02 manual",
+      "url": "https://www.kyosho.com/jpn/support/instructionmanual/pureten_fazer/pdf/FZ02_FZ02L_VE-T02_im.pdf",
+      "kind": "Manufacturer chassis, BRAINZ 10 V2 controls, radio and safety authority; relevant pages visually inspected",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Big Squid RC · Tim Mohr, Chevelle VE launch, 10 January 2024",
+      "url": "https://www.bigsquidrc.com/kyosho-1-10-1970-chevy-chevelle-supercharged-ve-readyset/",
+      "kind": "Independent exact-model launch context; no test results transferred",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "RC World · 7.2 V 3000 mAh NiMH Deans pack",
+      "url": "https://rcworld.us/rc-world-7-2v-battery-3000mah-ni-mh-power-cells-w-dean-plug/",
+      "kind": "First-party battery seller: dated USD reference, 137×45×23 mm and connector; not a Kyosho recommendation",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Kyosho America · NiMH USB charger 72204",
+      "url": "https://kyoshoamerica.com/products/72204",
+      "kind": "Manufacturer 7.2 V NiMH charger and dated USD reference",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Kyosho America · USB supply 72202B",
+      "url": "https://kyoshoamerica.com/products/72202b",
+      "kind": "Manufacturer 5 V/2 A supply and dated USD reference",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Kyosho official RC blog · charger introduction, 15 December 2023",
+      "url": "https://kyosho.amebaownd.com/posts/50213976/",
+      "kind": "Manufacturer 72204 NiMH-only use and separate 72202B supply; no charging-time claim transferred to a third-party pack",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "RC Hobby Shop · Traxxas 2914 four alkaline AAs",
+      "url": "https://www.rchobbyshop.com/products/traxxas-2914-aa-power-cell-alkaline-batteries-4",
+      "kind": "First-party US retailer dated four-AA price example",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "RC Car King · complete Charger VE",
+      "url": "https://rccarking.com/kyosho/fazer-mk2-dodge-charger-ve/",
+      "kind": "Alternative complete-vehicle review",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "RC Car King · complete El Camino SS396",
+      "url": "https://rccarking.com/kyosho/fazer-mk2-el-camino-ss396/",
+      "kind": "Alternative complete brushed road-car review",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "RC Car King · complete Nissan 240SX VX3 AWD",
+      "url": "https://rccarking.com/traxxas/4-tec-2-0-nissan-240sx-vx3-awd/",
+      "kind": "Alternative complete road-grip AWD vehicle review",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Kyosho · exact 34494T1 model supplement",
+      "url": "https://www.kyosho.com/jpn/support/instructionmanual/pureten_fazer/pdf/34494T1_1970_Chevy_Chevelle_Supercharged_VE_op.pdf",
+      "kind": "Manufacturer exact Chevelle setup, chassis width and parts reference",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Archived Amazon Creators API · B0CSFF3MCP",
+      "url": "https://www.amazon.com/dp/B0CSFF3MCP?tag=coffeedant03-20&linkCode=osi&th=1&psc=1",
+      "kind": "Historical exact complete-package identity only; no current offer or price claim",
+      "checked": "2026-10-12",
+      "affiliate": true
+    }
+  ],
+  "validation": {
+    "productionBuild": "passed",
+    "productionCheck": "passed",
+    "previewBuild": "passed",
+    "previewCheck": "passed",
+    "counts": {
+      "publishedReviews": 114,
+      "articles": 32,
+      "contentRecords": 115,
+      "pages": 163,
+      "sitemapUrls": 162
+    },
+    "desktopMobile": {
+      "status": "passed",
+      "viewports": [
+        {
+          "width": 1440,
+          "height": 1100
+        },
+        {
+          "width": 390,
+          "height": 844
+        }
+      ],
+      "reports": [
+        {
+          "route": "kyosho/fazer-mk2-chevelle-supercharged-ve/",
+          "viewport": "desktop",
+          "title": "Kyosho Fazer Mk2 1970 Chevy Chevelle Supercharged VE Dark Blue review",
+          "width": 1440,
+          "scrollWidth": 1425,
+          "quickSpecs": 6,
+          "scores": 5,
+          "faqs": 5,
+          "sections": 14,
+          "photos": [
+            {
+              "src": "/rc-car-king/assets/reviews/chevelle-ve-20261215-front.jpg",
+              "complete": true,
+              "width": 2441
+            },
+            {
+              "src": "/rc-car-king/assets/reviews/chevelle-ve-20261215-chassis.jpg",
+              "complete": true,
+              "width": 1200
+            },
+            {
+              "src": "/rc-car-king/assets/reviews/chevelle-ve-20261215-detail.jpg",
+              "complete": true,
+              "width": 1200
+            }
+          ],
+          "affiliate": [
+            {
+              "tag": "coffeedant03-20",
+              "sponsored": true,
+              "nofollow": true
+            },
+            {
+              "tag": "coffeedant03-20",
+              "sponsored": true,
+              "nofollow": true
+            },
+            {
+              "tag": "coffeedant03-20",
+              "sponsored": true,
+              "nofollow": true
+            },
+            {
+              "tag": "coffeedant03-20",
+              "sponsored": true,
+              "nofollow": true
+            }
+          ],
+          "tables": [
+            {
+              "width": 848,
+              "full": 848,
+              "left": 0,
+              "focusable": true,
+              "focused": true
+            }
+          ]
+        },
+        {
+          "route": "kyosho/fazer-mk2-chevelle-supercharged-ve/",
+          "viewport": "mobile",
+          "title": "Kyosho Fazer Mk2 1970 Chevy Chevelle Supercharged VE Dark Blue review",
+          "width": 390,
+          "scrollWidth": 390,
+          "quickSpecs": 6,
+          "scores": 5,
+          "faqs": 5,
+          "sections": 14,
+          "photos": [
+            {
+              "src": "/rc-car-king/assets/reviews/chevelle-ve-20261215-front.jpg",
+              "complete": true,
+              "width": 2441
+            },
+            {
+              "src": "/rc-car-king/assets/reviews/chevelle-ve-20261215-chassis.jpg",
+              "complete": true,
+              "width": 1200
+            },
+            {
+              "src": "/rc-car-king/assets/reviews/chevelle-ve-20261215-detail.jpg",
+              "complete": true,
+              "width": 1200
+            }
+          ],
+          "affiliate": [
+            {
+              "tag": "coffeedant03-20",
+              "sponsored": true,
+              "nofollow": true
+            },
+            {
+              "tag": "coffeedant03-20",
+              "sponsored": true,
+              "nofollow": true
+            },
+            {
+              "tag": "coffeedant03-20",
+              "sponsored": true,
+              "nofollow": true
+            },
+            {
+              "tag": "coffeedant03-20",
+              "sponsored": true,
+              "nofollow": true
+            }
+          ],
+          "tables": [
+            {
+              "width": 348,
+              "full": 530,
+              "left": 182,
+              "focusable": true,
+              "focused": true
+            }
+          ]
+        }
+      ],
+      "visualInspection": "Desktop product boxes, mobile overview/buy-skip treatment, rating reasoning, FAQ and right-hand mobile cost columns inspected. Three official photos loaded per review; exact ASIN/tag and sponsored/nofollow links confirmed. No horizontal page overflow; tables scroll and accept focus."
+    },
+    "deployment": "Publication requires matching successful production commit and check:live for 2026-12-15 production and GitHub preview."
+  }
+}
