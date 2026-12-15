@@ -1,0 +1,246 @@
+{
+  "kind": "guide",
+  "slug": "trx-4-bronco-clipless-body-removal",
+  "intentKey": "remove-refit-and-inspect-stock-82246-4-clipless-bronco-body-outward-upward-even-lift",
+  "status": "published",
+  "title": "How to remove and refit the clipless TRX-4 Bronco body",
+  "dek": "Find the hidden latches on the 82246-4 Bronco, release them in the right direction, and check alignment before closing the body.",
+  "seo": {
+    "title": "TRX-4 Bronco Clipless Body Removal Guide | RC Car King",
+    "description": "Remove and refit the 82246-4 TRX-4 Bronco body with the correct latch sequence, alignment checks, wire clearance and fixes for reluctant clips."
+  },
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "publishedAt": "2026-12-15T10:06:57.322Z",
+  "updatedAt": "2026-12-15T10:06:57.322Z",
+  "answer": "On the clipless Traxxas TRX-4 1979 Ford Bronco 82246-4, reach beneath the front and rear inner fenders and pull the hidden latches outward. Push the latches upward to clear the inner fenders, then lift the front and rear of the body evenly, straight off the chassis. To refit it, align the sides with the rock sliders and the ends with the bumpers, then press at each latch location until it snaps into place. If one corner resists, stop and inspect its release or alignment instead of pulling harder.",
+  "scope": "This guide covers the factory clipless body and inner-fender mounts on the complete 82246-4 Bronco, using its English R02 owner manual checked 15 December 2026. Confirm the model number and actual installed hardware first. An older 1979 Bronco, another TRX-4 body, a TRX-4M or a modified mounting system may need different instructions. This is an unpowered body-access and retention check, not a body conversion, electrical installation or suspension adjustment. The steps are researched guidance; no physical demonstration or durability test is claimed.",
+  "prerequisites": [
+    "The exact 82246-4 truck with its original clipless mounts; owner manual open to page 14, with the safety and shutdown instructions available on pages 4 and 16.",
+    "A stable, well-lit bench with space for the entire body, plus a soft clean cloth to protect its finish and a small soft brush for loose dry grit.",
+    "The drive battery disconnected for inspection. If the connector is initially hidden by the body, shut the ESC off first and disconnect the battery as soon as body access permits.",
+    "A phone or notebook for recording any damaged latch, displaced mount or accessory wiring; no screwdriver or pry tool is needed for ordinary body release."
+  ],
+  "conceptCaption": "Original release sequence for the stock 82246-4 · read together with the page 14 latch illustrations",
+  "concepts": [
+    {
+      "name": "OUTWARD",
+      "description": "Reach under the inner fenders and pull each latch toward the outside of the body to release it."
+    },
+    {
+      "name": "UPWARD",
+      "description": "Push the released latches up until they fully disengage from the inner-fender slots."
+    },
+    {
+      "name": "EVEN LIFT",
+      "description": "Lift both ends together, straight upward. Recheck a corner that remains attached."
+    }
+  ],
+  "sections": [
+    {
+      "id": "identify-mounts",
+      "heading": "Identify the mount before touching the body",
+      "sourceIndexes": [
+        0,
+        1,
+        2
+      ],
+      "paragraphs": [
+        "The useful distinction is where the body is retained. On this Bronco, hidden latches engage slots at the inner fenders. The absence of visible roof clips does not mean the body simply lifts away. Find the release points beneath the front and rear wheel openings before applying any upward force to the shell.",
+        "Check the model number as well as the paint scheme. A photograph of a classic Bronco is not enough to establish which retention system is underneath it. Compare the actual truck with the R02 manual’s page 14 illustration. If exposed body posts, different catches or an aftermarket mount are fitted, use the instructions for that equipment rather than this sequence.",
+        "Tim Mohr’s July 2025 Big Squid RC article covers Traxxas footage of the clipless Bronco. It helps identify the version being discussed, but it is not an independent latch-life test or a substitute for the manual. Release direction, alignment and cleaning guidance below come from Traxxas; the bench routine and inspection order are our editorial organization of those instructions."
+      ]
+    },
+    {
+      "id": "prepare-access",
+      "heading": "Make body access a separate job from powered setup",
+      "sourceIndexes": [
+        1
+      ],
+      "paragraphs": [
+        "End the driving session on a stable surface, let the wheels stop and switch the XL-5 HV off before reaching under the body. Keep the transmitter on until the model is off, following the manual’s shutdown order. Disconnect the drive battery before inspection. If the body prevents connector access, release the body with the ESC already off, then disconnect the pack as soon as the connector is accessible.",
+        "The manual warns that the motor, battery and speed control can become hot. Allow hot components to cool before handling the chassis, and keep fingers clear of the drivetrain while gaining access. A dark ESC light is not a reason to leave the battery connected throughout a maintenance job. There is no need to power the truck to prove that a mechanical latch releases.",
+        "Prepare somewhere to place the removed body before lifting it. Leave room for the bumpers, mirrors and other scale details rather than balancing it on a small tool tray. A soft clean surface is a sensible workshop precaution. Take an underside photograph if accessory wiring has been added, because a wire joining the body and chassis changes how far they can safely separate."
+      ]
+    },
+    {
+      "id": "remove-body",
+      "heading": "Remove the body in three deliberate movements",
+      "sourceIndexes": [
+        1
+      ],
+      "paragraphs": [
+        "The page 14 sequence separates releasing a latch from moving it clear of its slot. Completing only the first movement can leave the body partly captured. Work through all the mounting positions and keep the shell supported while you check them. Do not use a bumper, mirror or the spare-wheel detail as a handle for levering a reluctant corner."
+      ],
+      "steps": [
+        {
+          "heading": "Pull the hidden latches outward",
+          "paragraphs": [
+            "Reach beneath the front and rear inner fenders and locate the latches shown in the manual. Pull them toward the outside of the truck body. Use the latch itself; pulling on the surrounding decorative parts does not release the engagement. If you cannot see or feel the correct component, improve the light and compare the illustration before continuing."
+          ]
+        },
+        {
+          "heading": "Push the latches upward and clear",
+          "paragraphs": [
+            "After releasing them outward, push the latches up to disengage them fully from the inner fenders. Check the remaining positions rather than assuming that freeing the first one has released the whole body. A corner that remains caught is a reason to revisit its latch, not a reason to twist the shell around the corners already free."
+          ]
+        },
+        {
+          "heading": "Lift the front and rear evenly",
+          "paragraphs": [
+            "Support both ends and lift the body straight upward from the chassis. Traxxas specifically notes that uneven front-to-rear lifting can make removal difficult. Raise it only far enough initially to confirm that everything is clear. If accessories connect body and chassis, stop before their wires become taut and follow that accessory’s own disconnection instructions. Place the freed body on the prepared surface."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inspect-open",
+      "heading": "Use the open view to check the mating surfaces",
+      "sourceIndexes": [
+        1
+      ],
+      "paragraphs": [
+        "With the pack disconnected, look at both halves of each mount: the latch carried by the body and the receiving slot at the inner fender. Traxxas calls for periodic inspection and cleaning here because accumulated dirt makes the system operate less smoothly. Look for packed grit and an obvious obstruction before deciding a mount has worn out.",
+        "For loose dry dirt, a small soft brush lets you clean the engagement area without turning this into a wet-cleaning job. Inspect afterward to confirm the debris is out of the slot. This guide does not prescribe solvents, lubricants, sanding or bending the catches. Those changes can hide an alignment problem and are not part of the manual’s routine removal procedure.",
+        "Check for visible cracks, a loose attachment or a mount that has moved relative to the others. Record which corner is affected. A photograph of the latch and its matching slot gives model-specific support a useful starting point. If the truck has recently rolled or received body work, compare its present arrangement with the correct parts diagram before changing screws or replacing components."
+      ]
+    },
+    {
+      "id": "refit-body",
+      "heading": "Align first, then close each latch",
+      "sourceIndexes": [
+        1
+      ],
+      "paragraphs": [
+        "Before lowering the shell, account for the battery connector and any added wiring. Page 14 separately warns against pinching battery wires or the connector. If a pack has been installed, its wires face the rear under the documented arrangement and its hold-down must be secured for the pack height. Battery fit remains a separate compatibility check; a body that needs force to close is not proof that the pack fits.",
+        "Position the body over the chassis with the left and right sides aligned to the rock sliders and the front and rear aligned to the bumpers. These are the manual’s reference points. Lower the shell squarely rather than catching one end and dragging the other into place. Look around the perimeter for a displaced wire or an edge sitting on top of a component.",
+        "Once alignment is correct, press down on the body at each latch location until that latch snaps into place. Work around the mounting points deliberately. Pressing in the middle of the roof is not the documented way to establish that every catch has engaged. If one point refuses to close, release and inspect the fit there instead of increasing pressure across the shell.",
+        "Finish with a visual check around both sides and both ends. Confirm each mounting point is seated and no wire is trapped. Do not treat one audible snap as confirmation of every latch, and do not lift the whole truck by the shell as a retention test. Leave the drive battery disconnected until the separate normal startup procedure is required."
+      ]
+    },
+    {
+      "id": "reluctant-latch",
+      "heading": "Trace the reluctant corner before changing hardware",
+      "sourceIndexes": [
+        1
+      ],
+      "paragraphs": [
+        "The location of the resistance is more useful than a general description that the body is tight. Note whether a latch will not release, whether the body catches after release, or whether it lifts freely but will not seat again. These observations point to different checks. They do not, by themselves, establish that a replacement part or adjustment is needed.",
+        "If dirt removal and correct alignment do not restore normal operation, stop at inspection. A cracked latch, distorted slot or loose mount needs model-specific service. Do not drive with a known missing engagement or improvise tape as the permanent retention method. Keep the removed body supported while arranging the appropriate repair rather than repeatedly forcing it through the same obstruction."
+      ],
+      "table": {
+        "caption": "Unpowered first checks for the stock clipless 82246-4 · no force or fit adjustment specified",
+        "columns": [
+          "Symptom",
+          "Check first",
+          "Next action"
+        ],
+        "rows": [
+          [
+            "Body stays attached after an outward pull",
+            "The latch may still be engaged vertically",
+            "Complete the upward release shown on page 14"
+          ],
+          [
+            "One end rises while the other catches",
+            "Remaining latch engagement or uneven lifting",
+            "Lower and support the shell; recheck the caught positions"
+          ],
+          [
+            "Previously smooth latch feels gritty",
+            "Dirt in the latch or inner-fender slot",
+            "Inspect and remove loose debris, then reassess"
+          ],
+          [
+            "One corner will not snap down",
+            "Side/bumpers misaligned, obstructing wire or debris",
+            "Lift clear, inspect the mating area and align again"
+          ],
+          [
+            "Visible crack, loose mount or persistent failure",
+            "Retention hardware may need service",
+            "Stop; use the exact diagram and manufacturer support"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "record-result",
+      "heading": "Keep the access check useful for the next run",
+      "sourceIndexes": [
+        1
+      ],
+      "paragraphs": [
+        "Record the exact corner and the action that solved the difficulty: a missed upward release, uneven lifting, debris removal or corrected alignment. If the same point repeatedly needs attention, that history is more useful than assuming the whole clipless system is unreliable. This guide makes no claim about latch lifespan, crash strength or the number of removal cycles a body will survive.",
+        "A successful result is simple: the shell comes off using the documented sequence, the engagement surfaces are clear, and every mounting point seats again without trapped wires. Return to the vehicle’s normal pre-run checks before driving. Body access does not replace the separate checks for battery compatibility, steering response, mechanical condition or a correctly configured radio system."
+      ]
+    }
+  ],
+  "checklist": {
+    "title": "Body-access check complete",
+    "items": [
+      "Model 82246-4 and original clipless mounts confirmed against the current manual.",
+      "ESC off before access; drive battery disconnected for inspection and hot components allowed to cool.",
+      "Outward release, upward disengagement and an even straight lift completed at all mounting positions.",
+      "Body latches and inner-fender slots inspected and clear of obstructing debris.",
+      "Battery and accessory wiring accounted for, with no pinched wires or strained connectors.",
+      "Sides aligned with rock sliders, ends aligned with bumpers, and every latch seated.",
+      "Any crack, loose mount or persistent failure recorded for exact-model service before driving."
+    ]
+  },
+  "reviewLinks": [
+    {
+      "route": "traxxas/trx-4-1979-ford-bronco/",
+      "title": "Traxxas TRX-4 1979 Ford Bronco · 82246-4",
+      "note": "Full review of the complete clipless truck used here, including chassis access, controls and the startup package."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Where are the body clips on the 82246-4 Bronco?",
+      "answer": "This version uses hidden clipless latches beneath the front and rear inner fenders. Follow its page 14 release illustration; there are no conventional external body clips to remove from the roof."
+    },
+    {
+      "question": "Why does the Bronco body still catch after I pull the latches outward?",
+      "answer": "The manual requires a second movement: push the latches upward to clear the inner fenders. Check all positions, then lift the front and rear evenly rather than levering one end."
+    },
+    {
+      "question": "Can I use these steps on any TRX-4?",
+      "answer": "No. Confirm the exact model and installed mount. Older bodies, other TRX-4 variants, TRX-4M models and aftermarket conversions may use different retention systems."
+    },
+    {
+      "question": "Should I oil a stiff clipless latch?",
+      "answer": "The cited routine instruction is to inspect and clean the body latches and inner-fender slots. This guide does not prescribe oil, solvents, bending or sanding. Persistent resistance needs exact-model inspection."
+    },
+    {
+      "question": "Is one snap enough to confirm the body is secure?",
+      "answer": "No. The manual says to press at each latch location until it snaps into place. Check the alignment and engagement around the entire body, including wire clearance."
+    },
+    {
+      "question": "Do I need to remove the battery to inspect the body mounts?",
+      "answer": "The drive battery must be disconnected for this unpowered inspection. If the body initially blocks the connector, turn the ESC off before release and disconnect the pack as soon as access permits. Battery removal or installation must follow its own manual instructions."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Traxxas · TRX-4 1979 Ford Bronco 82246-4",
+      "url": "https://traxxas.com/trx-4-1979-ford-bronco-82246-4",
+      "kind": "Manufacturer exact complete-vehicle identity and clipless mounting version",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Traxxas · 82246-4 owner manual R02, pages 4, 14 and 16",
+      "url": "https://traxxas.com/media/productattach/C-82246-4/2/82246-4-OM-EN-R02.pdf",
+      "kind": "Manufacturer authority: hot components and battery disconnection, outward/upward release, even lifting, alignment, latch cleaning, wire clearance and shutdown order",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Big Squid RC · Tim Mohr, 30 July 2025 clipless Bronco video coverage",
+      "url": "https://www.bigsquidrc.com/traxxas-video-1979-ford-bronco-with-clipless-body/",
+      "kind": "Independent identification/context for manufacturer footage; no latch durability or hands-on comparison claimed",
+      "checked": "2026-12-15"
+    }
+  ],
+  "evidenceNote": "Research-led ownership guidance from the exact current manufacturer manual, with an original three-stage release map. The inspection order, soft-surface preparation and symptom table are editorial workshop guidance; no fabricated demonstration, measured retention force or physical wear test is claimed. Accessory wiring is explicitly outside the factory procedure and must follow its own installation instructions.",
+  "revisionNote": "First published 15 December 2026. Covers only the original 82246-4 clipless Bronco mounting system; no generic TRX-4 conversion or electrical setup instructions."
+}

@@ -1,0 +1,134 @@
+{
+  "article": "trx-4-bronco-clipless-body-removal",
+  "checked": "2026-12-15",
+  "baselineCommit": "de4dc39923f9b97f5e5ae152e796b1857d6ef853",
+  "baselineProductionDeployment": "81cca7fc-76b8-44a7-8909-e1a3eb65857f",
+  "quotaBefore": 0,
+  "archiveOverlapCheck": "Reviewed all 32 articles. Earlier pre/post-run checks cover broad inspection; Dec10 guide covers T-Lock/two-speed operation. No existing guide teaches clipless body release, seating and reluctant-latch diagnosis. This is access/retention, not replacement-body buying content.",
+  "manual": {
+    "url": "https://traxxas.com/media/productattach/C-82246-4/2/82246-4-OM-EN-R02.pdf",
+    "bytes": 13110443,
+    "sha256": "0c93a485720c097f4ca2a47e4ce4bf9c77415dd1e315bfede6466dd1bc3c6d0c",
+    "relevantPages": [
+      4,
+      14,
+      16
+    ],
+    "visualInspection": "Rendered page 14 read: outward release then upward disengagement; lift ends evenly; rock-slider/bumper alignment; press each latch; inspect/clean latch and slots; avoid pinching battery wiring."
+  },
+  "findings": [
+    {
+      "sourceIndexes": [
+        0,
+        1
+      ],
+      "verified": "Exact 82246-4 original factory clipless system; no older Bronco or TRX-4M procedure transferred."
+    },
+    {
+      "sourceIndexes": [
+        1
+      ],
+      "verified": "Page 4: disconnect battery when not in use and avoid hot ESC/motor. Page16: model off before transmitter. Initial body access explicitly allows disconnection once hidden connector is exposed."
+    },
+    {
+      "sourceIndexes": [
+        2
+      ],
+      "verified": "Tim Mohr July30 2025 report describes manufacturer footage, not an independent mounting-system test."
+    }
+  ],
+  "originalDiagram": "Accessible HTML description list: outward, upward, even lift. Conceptual instructions, not a fabricated demonstration photograph.",
+  "sources": [
+    {
+      "name": "Traxxas · TRX-4 1979 Ford Bronco 82246-4",
+      "url": "https://traxxas.com/trx-4-1979-ford-bronco-82246-4",
+      "kind": "Manufacturer exact complete-vehicle identity and clipless mounting version",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Traxxas · 82246-4 owner manual R02, pages 4, 14 and 16",
+      "url": "https://traxxas.com/media/productattach/C-82246-4/2/82246-4-OM-EN-R02.pdf",
+      "kind": "Manufacturer authority: hot components and battery disconnection, outward/upward release, even lifting, alignment, latch cleaning, wire clearance and shutdown order",
+      "checked": "2026-12-15"
+    },
+    {
+      "name": "Big Squid RC · Tim Mohr, 30 July 2025 clipless Bronco video coverage",
+      "url": "https://www.bigsquidrc.com/traxxas-video-1979-ford-bronco-with-clipless-body/",
+      "kind": "Independent identification/context for manufacturer footage; no latch durability or hands-on comparison claimed",
+      "checked": "2026-12-15"
+    }
+  ],
+  "commercialData": "No direct buying links or prices. Full review link serves exact-model context. No API calls, eligibility probes, credentials or offer refreshes.",
+  "validation": {
+    "articleCoreWords": 1450,
+    "build": {
+      "production": "npm run build && npm run check passed",
+      "preview": "npm run build && npm run check passed",
+      "publishedReviews": 114,
+      "articles": 33,
+      "htmlPages": 164,
+      "sitemapUrls": 163
+    },
+    "desktopMobile": {
+      "status": "passed",
+      "reports": [
+        {
+          "viewport": "desktop",
+          "title": "How to remove and refit the clipless TRX-4 Bronco body",
+          "width": 1440,
+          "scrollWidth": 1425,
+          "concepts": 3,
+          "steps": 3,
+          "rows": 5,
+          "faqs": 6,
+          "sources": 3,
+          "reviewLinks": 1,
+          "table": {
+            "width": 830,
+            "full": 830,
+            "left": 0,
+            "focusable": true
+          },
+          "tables": [
+            {
+              "width": 830,
+              "full": 830,
+              "left": 0,
+              "focusable": true,
+              "focused": true
+            }
+          ]
+        },
+        {
+          "viewport": "mobile",
+          "title": "How to remove and refit the clipless TRX-4 Bronco body",
+          "width": 390,
+          "scrollWidth": 390,
+          "concepts": 3,
+          "steps": 3,
+          "rows": 5,
+          "faqs": 6,
+          "sources": 3,
+          "reviewLinks": 1,
+          "table": {
+            "width": 350,
+            "full": 530,
+            "left": 180,
+            "focusable": true
+          },
+          "tables": [
+            {
+              "width": 350,
+              "full": 530,
+              "left": 180,
+              "focusable": true,
+              "focused": true
+            }
+          ]
+        }
+      ],
+      "visualInspection": "Desktop title/direct answer and troubleshooting table; mobile release map, ordered steps and refitting text inspected. No horizontal page overflow; table keyboard focus and horizontal scrolling pass."
+    },
+    "publication": "Requires matching commit deployment success and production/preview read-only live checks."
+  }
+}
